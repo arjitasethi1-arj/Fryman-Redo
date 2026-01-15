@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
+import { motion } from "framer-motion";
 import {
   Phone,
   Mail,
@@ -22,7 +23,23 @@ import {
   ChevronRight,
   ArrowRight,
   Quote,
+  CheckCircle,
+  Briefcase,
 } from "lucide-react";
+
+const fadeInUp = {
+  initial: { opacity: 0, y: 20 },
+  animate: { opacity: 1, y: 0 },
+  transition: { duration: 0.5 }
+};
+
+const staggerContainer = {
+  animate: {
+    transition: {
+      staggerChildren: 0.1
+    }
+  }
+};
 
 const navigation = [
   { name: "Home", href: "#home" },
@@ -119,30 +136,39 @@ const testimonials = [
 
 function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useState(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 20);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  });
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
+    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-background/95 backdrop-blur-md shadow-sm border-b border-border/50' : 'bg-transparent'}`}>
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Top">
-        <div className="flex h-16 items-center justify-between">
+        <div className="flex h-20 items-center justify-between">
           <div className="flex items-center">
-            <a href="#home" className="text-xl font-semibold text-foreground tracking-tight">
+            <a href="#home" className="text-2xl font-semibold text-foreground tracking-tight group">
               <span className="font-serif font-bold">FRYMAN</span>
-              <span className="text-primary font-light ml-1">PC</span>
+              <span className="text-primary font-light ml-1 group-hover:text-primary/80 transition-colors">PC</span>
             </a>
           </div>
           
-          <div className="hidden md:flex md:items-center md:gap-x-8">
+          <div className="hidden md:flex md:items-center md:gap-x-10">
             {navigation.map((item) => (
               <a
                 key={item.name}
                 href={item.href}
-                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full"
                 data-testid={`nav-link-${item.name.toLowerCase().replace(' ', '-')}`}
               >
                 {item.name}
               </a>
             ))}
-            <Button data-testid="button-schedule-call-header">
+            <Button className="shadow-lg shadow-primary/25" data-testid="button-schedule-call-header">
               Schedule a Call
             </Button>
           </div>
@@ -160,24 +186,28 @@ function Header() {
         </div>
         
         {mobileMenuOpen && (
-          <div className="md:hidden py-4 border-t border-border">
+          <motion.div 
+            initial={{ opacity: 0, y: -10 }}
+            animate={{ opacity: 1, y: 0 }}
+            className="md:hidden py-6 border-t border-border bg-background/95 backdrop-blur-md"
+          >
             <div className="flex flex-col gap-4">
               {navigation.map((item) => (
                 <a
                   key={item.name}
                   href={item.href}
-                  className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+                  className="text-base font-medium text-muted-foreground hover:text-foreground transition-colors py-2"
                   onClick={() => setMobileMenuOpen(false)}
                   data-testid={`nav-link-mobile-${item.name.toLowerCase().replace(' ', '-')}`}
                 >
                   {item.name}
                 </a>
               ))}
-              <Button className="w-full" data-testid="button-schedule-call-mobile">
+              <Button className="w-full mt-2" data-testid="button-schedule-call-mobile">
                 Schedule a Call
               </Button>
             </div>
-          </div>
+          </motion.div>
         )}
       </nav>
     </header>
@@ -186,34 +216,73 @@ function Header() {
 
 function Hero() {
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center pt-16">
-      <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-background to-accent/10" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent" />
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <div className="absolute inset-0 bg-gradient-to-br from-primary/8 via-background to-accent/5" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(59,130,246,0.15),transparent)]" />
+      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
+      <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
       
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-24 sm:py-32">
-        <div className="max-w-3xl mx-auto text-center">
-          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-tight tracking-tight" data-testid="text-hero-headline">
-            When a dispute threatens their business, founders call us.
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-32 sm:py-40">
+        <motion.div 
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="max-w-4xl mx-auto text-center"
+        >
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ delay: 0.2, duration: 0.5 }}
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium mb-8"
+          >
+            <Briefcase className="h-4 w-4" />
+            Boutique Commercial Litigation
+          </motion.div>
+          
+          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-foreground leading-[1.1] tracking-tight" data-testid="text-hero-headline">
+            When a dispute threatens their business,{" "}
+            <span className="text-primary">founders call us.</span>
           </h1>
-          <p className="mt-6 text-lg sm:text-xl text-muted-foreground italic font-serif" data-testid="text-hero-subheadline">
-            Commercial litigation for founders, entrepreneurs, and investors.
+          
+          <p className="mt-8 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed" data-testid="text-hero-subheadline">
+            Commercial litigation for founders, entrepreneurs, and investors. Results-driven specialists in New York.
           </p>
-          <div className="mt-4 flex flex-wrap justify-center gap-3 text-sm text-muted-foreground">
-            <span>Contract Disputes</span>
-            <span className="text-primary">|</span>
-            <span>Business Dissolution</span>
-            <span className="text-primary">|</span>
-            <span>Intellectual Property</span>
+          
+          <div className="mt-6 flex flex-wrap justify-center gap-4 text-sm text-muted-foreground">
+            <span className="flex items-center gap-2">
+              <CheckCircle className="h-4 w-4 text-primary" />
+              Contract Disputes
+            </span>
+            <span className="flex items-center gap-2">
+              <CheckCircle className="h-4 w-4 text-primary" />
+              Business Dissolution
+            </span>
+            <span className="flex items-center gap-2">
+              <CheckCircle className="h-4 w-4 text-primary" />
+              Intellectual Property
+            </span>
           </div>
-          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="text-base" data-testid="button-schedule-call-hero">
+          
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.4, duration: 0.5 }}
+            className="mt-12 flex flex-col sm:flex-row gap-4 justify-center"
+          >
+            <Button size="lg" className="text-base px-8 shadow-lg shadow-primary/25 hover:shadow-xl hover:shadow-primary/30 transition-all" data-testid="button-schedule-call-hero">
               Schedule a Call
               <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
-            <Button variant="outline" size="lg" className="text-base" data-testid="button-contact-hero">
+            <Button variant="outline" size="lg" className="text-base px-8" data-testid="button-contact-hero">
               <a href="#contact">Contact Us</a>
             </Button>
-          </div>
+          </motion.div>
+        </motion.div>
+      </div>
+      
+      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+        <div className="w-6 h-10 rounded-full border-2 border-muted-foreground/30 flex justify-center pt-2">
+          <div className="w-1 h-2 bg-muted-foreground/50 rounded-full" />
         </div>
       </div>
     </section>
@@ -222,18 +291,31 @@ function Hero() {
 
 function FeaturedTestimonial() {
   return (
-    <section className="py-16 sm:py-20 bg-primary/5">
+    <section className="py-20 sm:py-28 bg-gradient-to-b from-background to-muted/30">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <Card className="p-8 sm:p-12 bg-card border-none shadow-lg">
-          <Quote className="h-10 w-10 text-primary/30 mb-6" />
-          <blockquote className="text-lg sm:text-xl text-foreground leading-relaxed italic" data-testid="text-featured-testimonial">
-            "{testimonials[0].quote}"
-          </blockquote>
-          <div className="mt-6 pt-6 border-t border-border">
-            <p className="font-semibold text-foreground" data-testid="text-testimonial-author">{testimonials[0].author}</p>
-            <p className="text-sm text-muted-foreground">{testimonials[0].title}</p>
-          </div>
-        </Card>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
+          <Card className="p-10 sm:p-14 bg-card border border-border/50 shadow-xl relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-2xl -translate-y-1/2 translate-x-1/2" />
+            <Quote className="h-12 w-12 text-primary/20 mb-8" />
+            <blockquote className="text-xl sm:text-2xl text-foreground leading-relaxed font-serif" data-testid="text-featured-testimonial">
+              "{testimonials[0].quote}"
+            </blockquote>
+            <div className="mt-8 pt-8 border-t border-border/50 flex items-center gap-4">
+              <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                <span className="text-primary font-semibold text-lg">{testimonials[0].author.charAt(0)}</span>
+              </div>
+              <div>
+                <p className="font-semibold text-foreground" data-testid="text-testimonial-author">{testimonials[0].author}</p>
+                <p className="text-sm text-muted-foreground">{testimonials[0].title}</p>
+              </div>
+            </div>
+          </Card>
+        </motion.div>
       </div>
     </section>
   );
@@ -241,33 +323,50 @@ function FeaturedTestimonial() {
 
 function Statistics() {
   return (
-    <section className="py-16 sm:py-24 bg-background">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground" data-testid="text-stats-headline">
-            "But we have a contract. They can't do this!"
+    <section className="py-20 sm:py-28 bg-muted/30 relative overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent" />
+      
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
+        >
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground" data-testid="text-stats-headline">
+            "But we have a contract.{" "}
+            <span className="text-primary">They can't do this!"</span>
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground italic">
+          <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto">
             If you found yourself saying these words, you're not alone.
           </p>
-        </div>
+        </motion.div>
         
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
           {stats.map((stat, index) => (
-            <div key={index} className="text-center p-6" data-testid={`stat-card-${index}`}>
-              <p className="text-4xl sm:text-5xl font-bold text-primary" data-testid={`text-stat-value-${index}`}>
-                {stat.value}
-              </p>
-              <p className="mt-3 text-muted-foreground leading-relaxed">
-                {stat.label}
-              </p>
-            </div>
+            <motion.div
+              key={index}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+            >
+              <Card className="text-center p-8 lg:p-10 bg-card/80 backdrop-blur-sm border-border/50 hover:border-primary/30 transition-all duration-300" data-testid={`stat-card-${index}`}>
+                <p className="text-5xl sm:text-6xl font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent" data-testid={`text-stat-value-${index}`}>
+                  {stat.value}
+                </p>
+                <p className="mt-4 text-muted-foreground leading-relaxed">
+                  {stat.label}
+                </p>
+              </Card>
+            </motion.div>
           ))}
         </div>
         
-        <div className="mt-8 text-center text-xs text-muted-foreground">
-          <p>Sources: Rocket Lawyer, Forbes</p>
-        </div>
+        <p className="mt-10 text-center text-xs text-muted-foreground">
+          Sources: Rocket Lawyer, Forbes
+        </p>
       </div>
     </section>
   );
@@ -275,49 +374,86 @@ function Statistics() {
 
 function ProblemSolution() {
   return (
-    <section className="py-16 sm:py-24 bg-muted/30">
+    <section className="py-20 sm:py-28 bg-background">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground text-center mb-12" data-testid="text-problem-headline">
-          With the right legal team, your business can continue to thrive.
-        </h2>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
+        >
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground" data-testid="text-problem-headline">
+            With the right legal team, your business can{" "}
+            <span className="text-primary">continue to thrive.</span>
+          </h2>
+        </motion.div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
-          <Card className="p-8 hover-elevate">
-            <h3 className="text-xl font-semibold text-foreground mb-6 flex items-center gap-2" data-testid="text-wronged-header">
-              If you were <span className="text-primary font-bold">wronged</span>
-            </h3>
-            <ul className="space-y-4">
-              {wrongedReasons.map((reason, index) => (
-                <li key={index} className="flex items-start gap-3 text-muted-foreground" data-testid={`wronged-reason-${index}`}>
-                  <ChevronRight className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-                  <span>{reason}</span>
-                </li>
-              ))}
-            </ul>
-          </Card>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+          >
+            <Card className="p-8 lg:p-10 border-border/50 h-full hover:border-primary/30 hover:shadow-lg transition-all duration-300">
+              <div className="w-12 h-12 rounded-xl bg-red-500/10 flex items-center justify-center mb-6">
+                <Shield className="h-6 w-6 text-red-500" />
+              </div>
+              <h3 className="text-2xl font-semibold text-foreground mb-6" data-testid="text-wronged-header">
+                If you were <span className="text-red-500 font-bold">wronged</span>
+              </h3>
+              <ul className="space-y-4">
+                {wrongedReasons.map((reason, index) => (
+                  <li key={index} className="flex items-start gap-3 text-muted-foreground" data-testid={`wronged-reason-${index}`}>
+                    <ChevronRight className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                    <span>{reason}</span>
+                  </li>
+                ))}
+              </ul>
+            </Card>
+          </motion.div>
           
-          <Card className="p-8 hover-elevate">
-            <h3 className="text-xl font-semibold text-foreground mb-6 flex items-center gap-2" data-testid="text-threatened-header">
-              If you are <span className="text-primary font-bold">threatened or sued</span>
-            </h3>
-            <ul className="space-y-4">
-              {threatenedReasons.map((reason, index) => (
-                <li key={index} className="flex items-start gap-3 text-muted-foreground" data-testid={`threatened-reason-${index}`}>
-                  <ChevronRight className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-                  <span>{reason}</span>
-                </li>
-              ))}
-            </ul>
-          </Card>
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+          >
+            <Card className="p-8 lg:p-10 border-border/50 h-full hover:border-primary/30 hover:shadow-lg transition-all duration-300">
+              <div className="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center mb-6">
+                <Scale className="h-6 w-6 text-amber-500" />
+              </div>
+              <h3 className="text-2xl font-semibold text-foreground mb-6" data-testid="text-threatened-header">
+                If you are <span className="text-amber-500 font-bold">threatened or sued</span>
+              </h3>
+              <ul className="space-y-4">
+                {threatenedReasons.map((reason, index) => (
+                  <li key={index} className="flex items-start gap-3 text-muted-foreground" data-testid={`threatened-reason-${index}`}>
+                    <ChevronRight className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                    <span>{reason}</span>
+                  </li>
+                ))}
+              </ul>
+            </Card>
+          </motion.div>
         </div>
         
-        <div className="mt-12 text-center">
-          <h3 className="text-2xl font-bold text-primary mb-6" data-testid="text-cta-help">WE CAN HELP!</h3>
-          <Button size="lg" data-testid="button-book-consult">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="mt-16 text-center"
+        >
+          <p className="text-2xl font-bold text-foreground mb-6" data-testid="text-cta-help">
+            We can help.
+          </p>
+          <Button size="lg" className="shadow-lg shadow-primary/25" data-testid="button-book-consult">
             Book a Consult
             <ArrowRight className="ml-2 h-4 w-4" />
           </Button>
-        </div>
+        </motion.div>
       </div>
     </section>
   );
@@ -325,18 +461,29 @@ function ProblemSolution() {
 
 function GeneralCounsel() {
   return (
-    <section className="py-16 sm:py-24 bg-primary text-primary-foreground">
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
-        <h2 className="font-serif text-2xl sm:text-3xl font-bold mb-6" data-testid="text-gc-headline">
-          Are you an early-stage founder needing specific legal support?
-        </h2>
-        <p className="text-lg text-primary-foreground/90 mb-8">
-          We offer outside general counsel services specifically designed to meet your needs, giving you the expertise and availability of a full-time lawyer in a more affordable, accessible framework.
-        </p>
-        <Button variant="secondary" size="lg" data-testid="button-learn-more-gc">
-          Yes, I want to learn more
-          <ArrowRight className="ml-2 h-4 w-4" />
-        </Button>
+    <section className="py-20 sm:py-28 bg-gradient-to-br from-primary via-primary to-primary/90 text-primary-foreground relative overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-white/10 via-transparent to-transparent" />
+      <div className="absolute top-0 left-0 w-96 h-96 bg-white/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />
+      <div className="absolute bottom-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl translate-x-1/2 translate-y-1/2" />
+      
+      <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mb-8" data-testid="text-gc-headline">
+            Are you an early-stage founder needing specific legal support?
+          </h2>
+          <p className="text-lg sm:text-xl text-primary-foreground/90 mb-10 max-w-2xl mx-auto leading-relaxed">
+            We offer outside general counsel services specifically designed to meet your needs, giving you the expertise and availability of a full-time lawyer in a more affordable, accessible framework.
+          </p>
+          <Button variant="secondary" size="lg" className="shadow-lg" data-testid="button-learn-more-gc">
+            Yes, I want to learn more
+            <ArrowRight className="ml-2 h-4 w-4" />
+          </Button>
+        </motion.div>
       </div>
     </section>
   );
@@ -344,43 +491,60 @@ function GeneralCounsel() {
 
 function About() {
   return (
-    <section id="about" className="py-16 sm:py-24 bg-background scroll-mt-20">
+    <section id="about" className="py-20 sm:py-28 bg-muted/20 scroll-mt-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div className="relative">
-            <div className="aspect-[4/5] rounded-lg bg-gradient-to-br from-primary/20 to-accent/30 flex items-center justify-center overflow-hidden">
-              <div className="w-full h-full bg-gradient-to-br from-primary/10 to-primary/30 flex items-center justify-center">
-                <div className="text-center p-8">
-                  <div className="w-32 h-32 mx-auto rounded-full bg-primary/20 flex items-center justify-center mb-4">
-                    <Scale className="w-16 h-16 text-primary" />
-                  </div>
-                  <p className="text-lg font-serif text-foreground/80 italic">David Fryman</p>
-                  <p className="text-sm text-muted-foreground">Founder & Principal</p>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="relative"
+          >
+            <div className="aspect-[4/5] rounded-2xl bg-gradient-to-br from-primary/20 via-primary/10 to-accent/20 flex items-center justify-center overflow-hidden relative">
+              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent" />
+              <div className="relative text-center p-8">
+                <div className="w-40 h-40 mx-auto rounded-full bg-gradient-to-br from-primary/30 to-primary/10 flex items-center justify-center mb-6 border-4 border-white/10">
+                  <Scale className="w-20 h-20 text-primary" />
+                </div>
+                <p className="text-2xl font-serif text-foreground font-semibold">David Fryman</p>
+                <p className="text-muted-foreground mt-1">Founder & Principal</p>
+                <div className="mt-4 flex justify-center gap-2">
+                  <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium">NY</span>
+                  <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium">NJ</span>
+                  <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium">DE</span>
                 </div>
               </div>
             </div>
-          </div>
+            <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-primary/10 rounded-2xl blur-2xl" />
+          </motion.div>
           
-          <div>
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground mb-6" data-testid="text-about-headline">
-              We are Boutique commercial law specialists.
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <p className="text-primary font-medium mb-4">About Us</p>
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-8" data-testid="text-about-headline">
+              Boutique commercial law specialists.
             </h2>
-            <div className="space-y-4 text-muted-foreground leading-relaxed">
+            <div className="space-y-5 text-muted-foreground leading-relaxed text-lg">
               <p data-testid="text-about-intro">
-                I'm David Fryman, founder and principal at Fryman PC, a boutique New York firm specializing in commercial litigation for small to midsize enterprises. Based in Long Island, and licensed in NY and NJ, we've represented corporations and startups across the tristate area and beyond, often serving as local counsel for complex cross-state cases.
+                I'm David Fryman, founder and principal at Fryman PC, a boutique New York firm specializing in commercial litigation for small to midsize enterprises. Based in Long Island, and licensed in NY and NJ, we've represented corporations and startups across the tristate area and beyond.
               </p>
-              <p className="font-semibold text-foreground" data-testid="text-about-differentiator">
+              <p className="font-semibold text-foreground text-xl" data-testid="text-about-differentiator">
                 Clients choose us because they know they will get results-driven specialists.
               </p>
               <p>
                 For over a decade, we've helped companies reach favorable outcomes in thorny commercial disputes, when the stakes were high and significant sums at risk.
               </p>
             </div>
-            <Button variant="outline" className="mt-8" data-testid="button-meet-david">
+            <Button className="mt-10 shadow-lg shadow-primary/25" data-testid="button-meet-david">
               Meet David
               <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>
@@ -408,29 +572,53 @@ function SecondTestimonial() {
 
 function Expertise() {
   return (
-    <section id="expertise" className="py-16 sm:py-24 bg-background scroll-mt-20">
+    <section id="expertise" className="py-20 sm:py-28 bg-background scroll-mt-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground" data-testid="text-expertise-headline">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
+        >
+          <p className="text-primary font-medium mb-4">Practice Areas</p>
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground" data-testid="text-expertise-headline">
             Our Expertise
           </h2>
-        </div>
+        </motion.div>
         
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {expertiseAreas.map((area, index) => (
-            <Card key={index} className="p-6 hover-elevate" data-testid={`expertise-card-${index}`}>
-              <h3 className="text-lg font-semibold text-foreground mb-2">{area.title}</h3>
-              <p className="text-muted-foreground text-sm">{area.description}</p>
-            </Card>
+            <motion.div
+              key={index}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: index * 0.05 }}
+            >
+              <Card className="p-8 border-border/50 h-full hover:border-primary/30 hover:shadow-lg transition-all duration-300 group" data-testid={`expertise-card-${index}`}>
+                <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
+                  <Scale className="h-5 w-5 text-primary" />
+                </div>
+                <h3 className="text-xl font-semibold text-foreground mb-3">{area.title}</h3>
+                <p className="text-muted-foreground leading-relaxed">{area.description}</p>
+              </Card>
+            </motion.div>
           ))}
         </div>
         
-        <div className="mt-12 text-center">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.3 }}
+          className="mt-14 text-center"
+        >
           <Button variant="outline" size="lg" data-testid="button-learn-more-expertise">
-            Learn more
+            Learn more about our practice
             <ArrowRight className="ml-2 h-4 w-4" />
           </Button>
-        </div>
+        </motion.div>
       </div>
     </section>
   );
@@ -454,32 +642,55 @@ function ThirdTestimonial() {
 
 function StrategicAdvantages() {
   return (
-    <section id="advantages" className="py-16 sm:py-24 bg-background scroll-mt-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground" data-testid="text-advantages-headline">
+    <section id="advantages" className="py-20 sm:py-28 bg-muted/30 scroll-mt-20 relative overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent" />
+      
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
+        >
+          <p className="text-primary font-medium mb-4">Why Choose Us</p>
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground" data-testid="text-advantages-headline">
             Our Strategic Advantage
           </h2>
-        </div>
+        </motion.div>
         
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {advantages.map((advantage, index) => (
-            <Card key={index} className="p-6 hover-elevate" data-testid={`advantage-card-${index}`}>
-              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
-                <advantage.icon className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="text-lg font-semibold text-foreground mb-3">{advantage.title}</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed">{advantage.description}</p>
-            </Card>
+            <motion.div
+              key={index}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: index * 0.05 }}
+            >
+              <Card className="p-8 border-border/50 h-full bg-card/80 backdrop-blur-sm hover:border-primary/30 hover:shadow-xl transition-all duration-300 group" data-testid={`advantage-card-${index}`}>
+                <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/20 to-primary/10 flex items-center justify-center mb-6 group-hover:from-primary/30 group-hover:to-primary/20 transition-all">
+                  <advantage.icon className="h-7 w-7 text-primary" />
+                </div>
+                <h3 className="text-xl font-semibold text-foreground mb-4">{advantage.title}</h3>
+                <p className="text-muted-foreground leading-relaxed">{advantage.description}</p>
+              </Card>
+            </motion.div>
           ))}
         </div>
         
-        <div className="mt-12 text-center">
-          <Button size="lg" data-testid="button-schedule-call-advantages">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.3 }}
+          className="mt-14 text-center"
+        >
+          <Button size="lg" className="shadow-lg shadow-primary/25" data-testid="button-schedule-call-advantages">
             Schedule a Call
             <ArrowRight className="ml-2 h-4 w-4" />
           </Button>
-        </div>
+        </motion.div>
       </div>
     </section>
   );
@@ -506,24 +717,36 @@ function FourthTestimonial() {
 
 function FinalCTA() {
   return (
-    <section className="py-16 sm:py-24 bg-gradient-to-br from-primary/10 via-background to-accent/10">
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
-        <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground mb-6" data-testid="text-final-cta-headline">
-          When the stakes are high, <span className="italic">choose well.</span>
-        </h2>
-        <p className="text-lg text-muted-foreground mb-4">
-          Litigation is serious. Your entire business may be at risk. You need to secure the right partner.
-        </p>
-        <p className="text-lg text-foreground font-semibold italic mb-8">
-          But we're not the right fit for everyone.
-        </p>
-        <p className="text-muted-foreground mb-10">
-          We will only accept your case if we're confident in our ability to help.
-        </p>
-        <Button size="lg" data-testid="button-schedule-call-final">
-          Schedule a Call
-          <ArrowRight className="ml-2 h-4 w-4" />
-        </Button>
+    <section className="py-24 sm:py-32 bg-gradient-to-br from-foreground via-foreground to-foreground/95 text-background relative overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/20 via-transparent to-transparent" />
+      <div className="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
+      
+      <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mb-8" data-testid="text-final-cta-headline">
+            When the stakes are high,{" "}
+            <span className="italic text-primary">choose well.</span>
+          </h2>
+          <p className="text-xl text-background/80 mb-6 max-w-2xl mx-auto">
+            Litigation is serious. Your entire business may be at risk. You need to secure the right partner.
+          </p>
+          <p className="text-xl text-background font-semibold mb-8">
+            But we're not the right fit for everyone.
+          </p>
+          <p className="text-background/70 mb-12">
+            We will only accept your case if we're confident in our ability to help.
+          </p>
+          <Button size="lg" className="bg-primary hover:bg-primary/90 shadow-lg shadow-primary/30" data-testid="button-schedule-call-final">
+            Schedule a Call
+            <ArrowRight className="ml-2 h-4 w-4" />
+          </Button>
+        </motion.div>
       </div>
     </section>
   );
@@ -567,132 +790,156 @@ function Contact() {
 
   if (submitted) {
     return (
-      <section id="contact" className="py-16 sm:py-24 bg-muted/30 scroll-mt-20">
+      <section id="contact" className="py-20 sm:py-28 bg-background scroll-mt-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl mx-auto text-center">
-            <Card className="p-12">
-              <div className="w-16 h-16 mx-auto rounded-full bg-primary/10 flex items-center justify-center mb-6">
-                <Mail className="h-8 w-8 text-primary" />
+          <motion.div
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            className="max-w-2xl mx-auto text-center"
+          >
+            <Card className="p-14 border-border/50 shadow-xl">
+              <div className="w-20 h-20 mx-auto rounded-full bg-green-500/10 flex items-center justify-center mb-8">
+                <CheckCircle className="h-10 w-10 text-green-500" />
               </div>
-              <h2 className="font-serif text-3xl font-bold text-foreground mb-4" data-testid="text-success-headline">
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground mb-6" data-testid="text-success-headline">
                 Thank you for reaching out.
               </h2>
-              <p className="text-muted-foreground mb-6" data-testid="text-success-message">
+              <p className="text-lg text-muted-foreground mb-8" data-testid="text-success-message">
                 We have received your message and will be in touch shortly. In the meantime, feel free to call us directly at (516) 804-7040.
               </p>
-              <Button variant="outline" onClick={() => setSubmitted(false)} data-testid="button-send-another">
+              <Button variant="outline" size="lg" onClick={() => setSubmitted(false)} data-testid="button-send-another">
                 Send another message
               </Button>
             </Card>
-          </div>
+          </motion.div>
         </div>
       </section>
     );
   }
 
   return (
-    <section id="contact" className="py-16 sm:py-24 bg-muted/30 scroll-mt-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-          <div>
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground mb-6" data-testid="text-contact-headline">
+    <section id="contact" className="py-20 sm:py-28 bg-background scroll-mt-20 relative overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent" />
+      
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <p className="text-primary font-medium mb-4">Contact Us</p>
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-8" data-testid="text-contact-headline">
               Get in Touch
             </h2>
-            <p className="text-muted-foreground mb-8 leading-relaxed">
+            <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
               Ready to discuss your situation? Contact us to schedule a consultation. We'll listen carefully and give you an honest assessment of how we can help.
             </p>
             
             <div className="space-y-6">
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                  <Phone className="h-5 w-5 text-primary" />
+              <div className="flex items-start gap-4 group">
+                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/20 transition-colors">
+                  <Phone className="h-6 w-6 text-primary" />
                 </div>
                 <div>
-                  <p className="font-medium text-foreground">Phone</p>
+                  <p className="font-semibold text-foreground">Phone</p>
                   <p className="text-muted-foreground">(516) 804-7040</p>
                 </div>
               </div>
               
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                  <Mail className="h-5 w-5 text-primary" />
+              <div className="flex items-start gap-4 group">
+                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/20 transition-colors">
+                  <Mail className="h-6 w-6 text-primary" />
                 </div>
                 <div>
-                  <p className="font-medium text-foreground">Email</p>
+                  <p className="font-semibold text-foreground">Email</p>
                   <p className="text-muted-foreground">info@frymanpc.com</p>
                 </div>
               </div>
               
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                  <MapPin className="h-5 w-5 text-primary" />
+              <div className="flex items-start gap-4 group">
+                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/20 transition-colors">
+                  <MapPin className="h-6 w-6 text-primary" />
                 </div>
                 <div>
-                  <p className="font-medium text-foreground">Location</p>
+                  <p className="font-semibold text-foreground">Location</p>
                   <p className="text-muted-foreground">Long Island, New York</p>
                   <p className="text-sm text-muted-foreground mt-1">Licensed in NY, NJ, DE, CA, AZ, MD</p>
                 </div>
               </div>
             </div>
-          </div>
+          </motion.div>
           
-          <Card className="p-8">
-            <form onSubmit={handleSubmit} className="space-y-6">
-              <div className="space-y-2">
-                <Label htmlFor="name">Name</Label>
-                <Input
-                  id="name"
-                  value={formData.name}
-                  onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  placeholder="Your name"
-                  required
-                  data-testid="input-name"
-                />
-              </div>
-              
-              <div className="space-y-2">
-                <Label htmlFor="email">Email</Label>
-                <Input
-                  id="email"
-                  type="email"
-                  value={formData.email}
-                  onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  placeholder="your@email.com"
-                  required
-                  data-testid="input-email"
-                />
-              </div>
-              
-              <div className="space-y-2">
-                <Label htmlFor="phone">Phone (optional)</Label>
-                <Input
-                  id="phone"
-                  type="tel"
-                  value={formData.phone}
-                  onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                  placeholder="(555) 555-5555"
-                  data-testid="input-phone"
-                />
-              </div>
-              
-              <div className="space-y-2">
-                <Label htmlFor="message">How can we help?</Label>
-                <Textarea
-                  id="message"
-                  value={formData.message}
-                  onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  placeholder="Briefly describe your situation..."
-                  rows={4}
-                  required
-                  data-testid="input-message"
-                />
-              </div>
-              
-              <Button type="submit" className="w-full" disabled={mutation.isPending} data-testid="button-submit-contact">
-                {mutation.isPending ? "Sending..." : "Send Message"}
-              </Button>
-            </form>
-          </Card>
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <Card className="p-8 lg:p-10 border-border/50 shadow-xl">
+              <form onSubmit={handleSubmit} className="space-y-6">
+                <div className="space-y-2">
+                  <Label htmlFor="name" className="text-sm font-medium">Name</Label>
+                  <Input
+                    id="name"
+                    value={formData.name}
+                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                    placeholder="Your name"
+                    required
+                    className="h-12"
+                    data-testid="input-name"
+                  />
+                </div>
+                
+                <div className="space-y-2">
+                  <Label htmlFor="email" className="text-sm font-medium">Email</Label>
+                  <Input
+                    id="email"
+                    type="email"
+                    value={formData.email}
+                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                    placeholder="your@email.com"
+                    required
+                    className="h-12"
+                    data-testid="input-email"
+                  />
+                </div>
+                
+                <div className="space-y-2">
+                  <Label htmlFor="phone" className="text-sm font-medium">Phone (optional)</Label>
+                  <Input
+                    id="phone"
+                    type="tel"
+                    value={formData.phone}
+                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                    placeholder="(555) 555-5555"
+                    className="h-12"
+                    data-testid="input-phone"
+                  />
+                </div>
+                
+                <div className="space-y-2">
+                  <Label htmlFor="message" className="text-sm font-medium">How can we help?</Label>
+                  <Textarea
+                    id="message"
+                    value={formData.message}
+                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                    placeholder="Briefly describe your situation..."
+                    rows={4}
+                    required
+                    className="resize-none"
+                    data-testid="input-message"
+                  />
+                </div>
+                
+                <Button type="submit" size="lg" className="w-full shadow-lg shadow-primary/25" disabled={mutation.isPending} data-testid="button-submit-contact">
+                  {mutation.isPending ? "Sending..." : "Send Message"}
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Button>
+              </form>
+            </Card>
+          </motion.div>
         </div>
       </div>
     </section>
@@ -701,43 +948,60 @@ function Contact() {
 
 function Footer() {
   return (
-    <footer className="py-12 bg-foreground text-background">
+    <footer className="py-16 bg-foreground text-background">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div>
-            <a href="#home" className="text-xl font-semibold tracking-tight">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
+          <div className="md:col-span-2">
+            <a href="#home" className="text-2xl font-semibold tracking-tight">
               <span className="font-serif font-bold">FRYMAN</span>
-              <span className="text-primary-foreground/70 font-light ml-1">PC</span>
+              <span className="text-primary font-light ml-1">PC</span>
             </a>
-            <p className="mt-4 text-sm text-background/70 leading-relaxed">
-              Boutique commercial litigation for founders, entrepreneurs, and investors in New York and beyond.
+            <p className="mt-6 text-background/70 leading-relaxed max-w-md">
+              Boutique commercial litigation for founders, entrepreneurs, and investors. Results-driven specialists serving New York, New Jersey, and beyond.
             </p>
+            <div className="mt-6 flex gap-3">
+              <span className="px-3 py-1 rounded-full bg-background/10 text-background/80 text-xs font-medium">NY</span>
+              <span className="px-3 py-1 rounded-full bg-background/10 text-background/80 text-xs font-medium">NJ</span>
+              <span className="px-3 py-1 rounded-full bg-background/10 text-background/80 text-xs font-medium">DE</span>
+              <span className="px-3 py-1 rounded-full bg-background/10 text-background/80 text-xs font-medium">CA</span>
+            </div>
           </div>
           
           <div>
-            <h3 className="font-semibold mb-4">Practice Areas</h3>
-            <ul className="space-y-2 text-sm text-background/70">
-              <li>Contract Disputes</li>
-              <li>Business Dissolution</li>
-              <li>Founder Disputes</li>
-              <li>IP Litigation</li>
-              <li>General Counsel Services</li>
+            <h3 className="font-semibold mb-5 text-background/90">Practice Areas</h3>
+            <ul className="space-y-3 text-sm text-background/60">
+              <li className="hover:text-background/90 transition-colors cursor-pointer">Contract Disputes</li>
+              <li className="hover:text-background/90 transition-colors cursor-pointer">Business Dissolution</li>
+              <li className="hover:text-background/90 transition-colors cursor-pointer">Founder Disputes</li>
+              <li className="hover:text-background/90 transition-colors cursor-pointer">IP Litigation</li>
+              <li className="hover:text-background/90 transition-colors cursor-pointer">General Counsel</li>
             </ul>
           </div>
           
           <div>
-            <h3 className="font-semibold mb-4">Contact</h3>
-            <ul className="space-y-2 text-sm text-background/70">
-              <li>(516) 804-7040</li>
-              <li>info@frymanpc.com</li>
-              <li>Long Island, New York</li>
+            <h3 className="font-semibold mb-5 text-background/90">Contact</h3>
+            <ul className="space-y-3 text-sm text-background/60">
+              <li className="flex items-center gap-2">
+                <Phone className="h-4 w-4" />
+                (516) 804-7040
+              </li>
+              <li className="flex items-center gap-2">
+                <Mail className="h-4 w-4" />
+                info@frymanpc.com
+              </li>
+              <li className="flex items-center gap-2">
+                <MapPin className="h-4 w-4" />
+                Long Island, New York
+              </li>
             </ul>
           </div>
         </div>
         
-        <div className="mt-12 pt-8 border-t border-background/20 text-center text-sm text-background/50">
-          <p>Attorney Advertising. Prior results do not guarantee a similar outcome.</p>
-          <p className="mt-2">&copy; {new Date().getFullYear()} Fryman PC. All rights reserved.</p>
+        <div className="mt-14 pt-8 border-t border-background/10">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-background/40">
+            <p>Attorney Advertising. Prior results do not guarantee a similar outcome.</p>
+            <p>&copy; {new Date().getFullYear()} Fryman PC. All rights reserved.</p>
+          </div>
         </div>
       </div>
     </footer>
