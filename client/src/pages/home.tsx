@@ -149,12 +149,19 @@ function Header() {
   });
 
   return (
-    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-background/95 backdrop-blur-md shadow-sm border-b border-border/50' : 'bg-transparent'}`}>
+    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-background backdrop-blur-md shadow-sm border-b border-border/50' : ''}`}>
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Top">
         <div className="flex h-20 items-center justify-between">
           <div className="flex items-center">
-            <a href="#home" className="block">
-              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 w-auto mix-blend-multiply dark:mix-blend-screen dark:invert" />
+            <a href="#home" className="block text-foreground hover:opacity-80 transition-opacity">
+              <div className="flex items-center gap-1">
+                <span className="font-serif text-2xl font-bold tracking-tight">FRYMAN</span>
+                <span className="text-primary text-lg">&#x25C6;</span>
+                <span className="font-serif text-2xl font-bold tracking-tight">PC</span>
+              </div>
+              <div className="text-[10px] tracking-[0.3em] text-muted-foreground border-t border-primary/50 pt-0.5 text-center">
+                ATTORNEYS <span className="text-primary">&#x25C6;</span> AT <span className="text-primary">&#x25C6;</span> LAW
+              </div>
             </a>
           </div>
           
