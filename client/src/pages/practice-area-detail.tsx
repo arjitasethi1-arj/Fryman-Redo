@@ -280,31 +280,32 @@ const tiers = [
 function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md shadow-sm border-b border-border/50">
-      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Top">
-        <div className="flex h-20 items-center justify-between">
-          <div className="flex items-center">
+      <nav className="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8" aria-label="Top">
+        <div className="flex h-16 sm:h-20 items-center justify-between">
+          <div className="flex items-center min-w-0">
             <Link href="/" className="block text-foreground hover:opacity-80 transition-opacity">
               <div className="flex items-center gap-1">
-                <span className="font-serif text-2xl font-bold tracking-tight">FRYMAN</span>
-                <span className="text-primary text-lg">&#x25C6;</span>
-                <span className="font-serif text-2xl font-bold tracking-tight">PC</span>
+                <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight">FRYMAN</span>
+                <span className="text-primary text-base sm:text-lg">&#x25C6;</span>
+                <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight">PC</span>
               </div>
-              <div className="text-[10px] tracking-[0.3em] text-muted-foreground border-t border-primary/50 pt-0.5 text-center">
+              <div className="hidden sm:block text-[10px] tracking-[0.3em] text-muted-foreground border-t border-primary/50 pt-0.5 text-center">
                 ATTORNEYS <span className="text-primary">&#x25C6;</span> AT <span className="text-primary">&#x25C6;</span> LAW
               </div>
             </Link>
           </div>
           
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2 sm:gap-4">
             <Link href="/practice-areas">
-              <Button variant="ghost" className="gap-2">
+              <Button variant="ghost" size="sm" className="gap-1 sm:gap-2 px-2 sm:px-4">
                 <ArrowLeft className="h-4 w-4" />
-                All Practice Areas
+                <span className="hidden sm:inline">All Practice Areas</span>
               </Button>
             </Link>
-            <Button className="shadow-lg shadow-primary/25" asChild>
+            <Button size="sm" className="shadow-lg shadow-primary/25 text-xs sm:text-sm px-3 sm:px-4" asChild>
               <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
-                Schedule a Call
+                <span className="sm:hidden">Call</span>
+                <span className="hidden sm:inline">Schedule a Call</span>
               </a>
             </Button>
           </div>
