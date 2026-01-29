@@ -45,7 +45,6 @@ const staggerContainer = {
 
 const navigation = [
   { name: "Home", href: "#home" },
-  { name: "About", href: "#about" },
   { name: "Why Us", href: "#advantages" },
   { name: "Blog", href: "/blog" },
   { name: "Contact", href: "/contact-us" },
