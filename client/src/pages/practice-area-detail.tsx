@@ -184,6 +184,66 @@ const practiceAreasData: Record<string, {
       "Coordination with specialized counsel when needed",
     ],
   },
+  "trademarks": {
+    title: "Trademarks",
+    icon: Shield,
+    heroDescription: "Protecting your brand identity through strategic trademark counsel.",
+    overview: "Your brand is one of your most valuable business assets. We help founders and businesses protect their brand identity through trademark clearance, registration strategy, and enforcement—ensuring your marks are protected before problems arise.",
+    situations: [
+      "Launching a new brand or product name",
+      "Expanding into new markets or product categories",
+      "Receiving a cease and desist letter about your mark",
+      "Discovering infringement of your trademark",
+      "Preparing for funding rounds where IP ownership matters",
+    ],
+    approach: [
+      "Comprehensive trademark clearance searches",
+      "Strategic registration timing and filing",
+      "USPTO application prosecution and office action responses",
+      "Cease and desist letters and infringement response",
+      "Trademark licensing and assignment agreements",
+    ],
+  },
+  "startup-formation": {
+    title: "Startup Formation",
+    icon: Briefcase,
+    heroDescription: "Building the legal foundation for your new venture.",
+    overview: "Starting a business requires more than just a great idea—it requires a solid legal foundation. We help founders structure their companies properly from day one, avoiding costly mistakes that can derail growth or complicate future fundraising.",
+    situations: [
+      "Forming a new company and choosing the right entity type",
+      "Structuring equity among co-founders",
+      "Preparing for angel or seed funding",
+      "Establishing advisor and early employee equity programs",
+      "Creating foundational corporate documents",
+    ],
+    approach: [
+      "Entity selection and formation (LLC, C-Corp, S-Corp)",
+      "Founder agreements with vesting schedules",
+      "83(b) election guidance and filing",
+      "Initial equity allocation and cap table setup",
+      "Corporate governance documents and bylaws",
+    ],
+  },
+  "contracts-agreements": {
+    title: "Contracts & Agreements",
+    icon: FileText,
+    heroDescription: "Drafting and negotiating the agreements that power your business.",
+    overview: "Every business relationship is defined by its contracts. We help startups and growing companies draft, review, and negotiate the agreements that matter most—from customer contracts to vendor agreements to partnership deals.",
+    situations: [
+      "Entering into significant customer or vendor contracts",
+      "Negotiating partnership or joint venture agreements",
+      "Licensing intellectual property or technology",
+      "Creating terms of service and privacy policies",
+      "Reviewing contracts before signing",
+    ],
+    approach: [
+      "Contract drafting tailored to your business model",
+      "Negotiation strategy and redlining support",
+      "Risk identification and mitigation in proposed terms",
+      "Template creation for repeatable deal structures",
+      "Contract dispute prevention through clear drafting",
+    ],
+  },
 };
 
 const tiers = [

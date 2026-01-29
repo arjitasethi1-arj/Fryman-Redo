@@ -51,7 +51,7 @@ const navigation = [
   { name: "Contact", href: "/contact-us" },
 ];
 
-const practiceAreaLinks = [
+const litigationLinks = [
   { name: "Breach of Contract", href: "/practice-areas/breach-of-contract" },
   { name: "Business Dissolution", href: "/practice-areas/business-dissolution" },
   { name: "Breach of Fiduciary Duty", href: "/practice-areas/breach-of-fiduciary-duty" },
@@ -59,7 +59,13 @@ const practiceAreaLinks = [
   { name: "Franchise Law", href: "/practice-areas/franchise-law" },
   { name: "Intellectual Property", href: "/practice-areas/intellectual-property" },
   { name: "Civil RICO", href: "/practice-areas/civil-rico" },
+];
+
+const corporateLinks = [
   { name: "Fractional General Counsel", href: "/practice-areas/fractional-general-counsel" },
+  { name: "Trademarks", href: "/practice-areas/trademarks" },
+  { name: "Startup Formation", href: "/practice-areas/startup-formation" },
+  { name: "Contracts & Agreements", href: "/practice-areas/contracts-agreements" },
 ];
 
 const attorneyLinks = [
@@ -196,18 +202,17 @@ function Header() {
             ))}
             
             <div className="relative group">
-              <a
-                href="/practice-areas"
-                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full flex items-center gap-1"
-                data-testid="nav-link-practice-areas"
+              <span
+                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full flex items-center gap-1 cursor-pointer"
+                data-testid="nav-link-litigation"
               >
-                Practice Areas
+                Litigation
                 <ChevronRight className="h-3 w-3 rotate-90 transition-transform group-hover:rotate-[270deg]" />
-              </a>
+              </span>
               <div className="absolute top-full left-1/2 -translate-x-1/2 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
                 <div className="bg-background border border-border/50 rounded-xl shadow-xl p-4 min-w-[280px]">
                   <div className="grid gap-1">
-                    {practiceAreaLinks.map((area) => (
+                    {litigationLinks.map((area) => (
                       <a
                         key={area.name}
                         href={area.href}
@@ -218,13 +223,31 @@ function Header() {
                       </a>
                     ))}
                   </div>
-                  <div className="border-t border-border/50 mt-2 pt-2">
-                    <a
-                      href="/practice-areas"
-                      className="block px-4 py-2 text-sm font-medium text-primary hover:bg-primary/5 rounded-lg transition-colors"
-                    >
-                      View All Practice Areas
-                    </a>
+                </div>
+              </div>
+            </div>
+            
+            <div className="relative group">
+              <span
+                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full flex items-center gap-1 cursor-pointer"
+                data-testid="nav-link-corporate"
+              >
+                Corporate
+                <ChevronRight className="h-3 w-3 rotate-90 transition-transform group-hover:rotate-[270deg]" />
+              </span>
+              <div className="absolute top-full left-1/2 -translate-x-1/2 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                <div className="bg-background border border-border/50 rounded-xl shadow-xl p-4 min-w-[280px]">
+                  <div className="grid gap-1">
+                    {corporateLinks.map((area) => (
+                      <a
+                        key={area.name}
+                        href={area.href}
+                        className="block px-4 py-2.5 text-sm text-muted-foreground hover:text-foreground hover:bg-muted/50 rounded-lg transition-colors"
+                        data-testid={`nav-dropdown-${area.name.toLowerCase().replace(/ /g, '-')}`}
+                      >
+                        {area.name}
+                      </a>
+                    ))}
                   </div>
                 </div>
               </div>
@@ -304,15 +327,28 @@ function Header() {
                 </a>
               ))}
               <div className="py-2">
-                <a
-                  href="/practice-areas"
-                  className="text-base font-medium text-muted-foreground hover:text-foreground transition-colors"
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  Practice Areas
-                </a>
+                <span className="text-base font-medium text-muted-foreground">
+                  Litigation
+                </span>
                 <div className="ml-4 mt-2 flex flex-col gap-1">
-                  {practiceAreaLinks.map((area) => (
+                  {litigationLinks.map((area) => (
+                    <a
+                      key={area.name}
+                      href={area.href}
+                      className="text-sm text-muted-foreground hover:text-foreground transition-colors py-1"
+                      onClick={() => setMobileMenuOpen(false)}
+                    >
+                      {area.name}
+                    </a>
+                  ))}
+                </div>
+              </div>
+              <div className="py-2">
+                <span className="text-base font-medium text-muted-foreground">
+                  Corporate
+                </span>
+                <div className="ml-4 mt-2 flex flex-col gap-1">
+                  {corporateLinks.map((area) => (
                     <a
                       key={area.name}
                       href={area.href}
@@ -1132,13 +1168,18 @@ function Footer() {
           </div>
           
           <div>
-            <h3 className="font-semibold mb-5 text-background/90">Practice Areas</h3>
+            <h3 className="font-semibold mb-5 text-background/90">Litigation</h3>
             <ul className="space-y-3 text-sm text-background/60">
               <li><Link href="/practice-areas/breach-of-contract" className="hover:text-background/90 transition-colors">Breach of Contract</Link></li>
               <li><Link href="/practice-areas/business-dissolution" className="hover:text-background/90 transition-colors">Business Dissolution</Link></li>
               <li><Link href="/practice-areas/breach-of-fiduciary-duty" className="hover:text-background/90 transition-colors">Founder Dispute</Link></li>
               <li><Link href="/practice-areas/intellectual-property" className="hover:text-background/90 transition-colors">IP Litigation</Link></li>
+            </ul>
+            <h3 className="font-semibold mb-5 mt-6 text-background/90">Corporate</h3>
+            <ul className="space-y-3 text-sm text-background/60">
               <li><Link href="/practice-areas/fractional-general-counsel" className="hover:text-background/90 transition-colors">Fractional General Counsel</Link></li>
+              <li><Link href="/practice-areas/trademarks" className="hover:text-background/90 transition-colors">Trademarks</Link></li>
+              <li><Link href="/practice-areas/startup-formation" className="hover:text-background/90 transition-colors">Startup Formation</Link></li>
             </ul>
           </div>
           

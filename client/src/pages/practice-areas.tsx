@@ -15,7 +15,7 @@ import {
   Clock,
 } from "lucide-react";
 
-const practiceAreas = [
+const litigationAreas = [
   {
     title: "Breach of Contract",
     slug: "breach-of-contract",
@@ -58,11 +58,32 @@ const practiceAreas = [
     icon: Scale,
     description: "Complex litigation involving racketeering and fraud claims.",
   },
+];
+
+const corporateAreas = [
   {
     title: "Fractional General Counsel",
     slug: "fractional-general-counsel",
     icon: Clock,
     description: "Affordable ongoing legal support for startups and small businesses.",
+  },
+  {
+    title: "Trademarks",
+    slug: "trademarks",
+    icon: Shield,
+    description: "Protecting your brand identity through strategic trademark counsel.",
+  },
+  {
+    title: "Startup Formation",
+    slug: "startup-formation",
+    icon: Briefcase,
+    description: "Building the legal foundation for your new venture.",
+  },
+  {
+    title: "Contracts & Agreements",
+    slug: "contracts-agreements",
+    icon: FileText,
+    description: "Drafting and negotiating the agreements that power your business.",
   },
 ];
 
@@ -149,33 +170,74 @@ export default function PracticeAreas() {
               </p>
             </motion.div>
             
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              {practiceAreas.map((area, index) => (
-                <motion.div
-                  key={area.slug}
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: index * 0.05 }}
-                >
-                  <Link href={`/practice-areas/${area.slug}`}>
-                    <Card className="p-6 border-border/50 h-full hover:border-primary/30 hover:shadow-xl transition-all duration-300 cursor-pointer group">
-                      <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
-                        <area.icon className="h-6 w-6 text-primary" />
-                      </div>
-                      <h3 className="text-lg font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">
-                        {area.title}
-                      </h3>
-                      <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-                        {area.description}
-                      </p>
-                      <div className="flex items-center text-primary text-sm font-medium">
-                        Learn more
-                        <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                      </div>
-                    </Card>
-                  </Link>
-                </motion.div>
-              ))}
+            <div className="mb-16">
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-8 flex items-center gap-3">
+                <Scale className="h-8 w-8 text-primary" />
+                Litigation
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                {litigationAreas.map((area, index) => (
+                  <motion.div
+                    key={area.slug}
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5, delay: index * 0.05 }}
+                  >
+                    <Link href={`/practice-areas/${area.slug}`}>
+                      <Card className="p-6 border-border/50 h-full hover:border-primary/30 hover:shadow-xl transition-all duration-300 cursor-pointer group">
+                        <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
+                          <area.icon className="h-6 w-6 text-primary" />
+                        </div>
+                        <h3 className="text-lg font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">
+                          {area.title}
+                        </h3>
+                        <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+                          {area.description}
+                        </p>
+                        <div className="flex items-center text-primary text-sm font-medium">
+                          Learn more
+                          <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                        </div>
+                      </Card>
+                    </Link>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+            
+            <div className="mb-8">
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-8 flex items-center gap-3">
+                <Briefcase className="h-8 w-8 text-primary" />
+                Corporate
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                {corporateAreas.map((area, index) => (
+                  <motion.div
+                    key={area.slug}
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5, delay: index * 0.05 }}
+                  >
+                    <Link href={`/practice-areas/${area.slug}`}>
+                      <Card className="p-6 border-border/50 h-full hover:border-primary/30 hover:shadow-xl transition-all duration-300 cursor-pointer group">
+                        <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
+                          <area.icon className="h-6 w-6 text-primary" />
+                        </div>
+                        <h3 className="text-lg font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">
+                          {area.title}
+                        </h3>
+                        <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+                          {area.description}
+                        </p>
+                        <div className="flex items-center text-primary text-sm font-medium">
+                          Learn more
+                          <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                        </div>
+                      </Card>
+                    </Link>
+                  </motion.div>
+                ))}
+              </div>
             </div>
             
             <motion.div
@@ -203,4 +265,4 @@ export default function PracticeAreas() {
   );
 }
 
-export { practiceAreas };
+export { litigationAreas, corporateAreas };
