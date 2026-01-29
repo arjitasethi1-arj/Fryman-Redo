@@ -1114,7 +1114,7 @@ function Footer() {
     <footer className="py-16 bg-foreground text-background">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
-          <div className="md:col-span-2">
+          <div className="md:col-span-1">
             <a href="#home" className="block">
               <div className="flex items-center gap-1 text-background">
                 <span className="font-serif text-2xl font-bold tracking-tight">FRYMAN</span>
@@ -1125,25 +1125,30 @@ function Footer() {
                 ATTORNEYS <span className="text-primary">&#x25C6;</span> AT <span className="text-primary">&#x25C6;</span> LAW
               </div>
             </a>
-            <p className="mt-6 text-background/70 leading-relaxed max-w-md">
-              Boutique commercial litigation for founders, entrepreneurs, and investors. Results-driven specialists serving New York, New Jersey, and beyond.
+            <p className="mt-4 text-background/70 text-sm leading-relaxed">
+              Boutique commercial litigation for founders, entrepreneurs, and investors.
             </p>
-            <div className="mt-6 flex gap-3">
-              <span className="px-3 py-1 rounded-full bg-background/10 text-background/80 text-xs font-medium">NY</span>
-              <span className="px-3 py-1 rounded-full bg-background/10 text-background/80 text-xs font-medium">NJ</span>
-              <span className="px-3 py-1 rounded-full bg-background/10 text-background/80 text-xs font-medium">DE</span>
-              <span className="px-3 py-1 rounded-full bg-background/10 text-background/80 text-xs font-medium">CA</span>
-            </div>
           </div>
           
           <div>
             <h3 className="font-semibold mb-5 text-background/90">Practice Areas</h3>
             <ul className="space-y-3 text-sm text-background/60">
-              <li className="hover:text-background/90 transition-colors cursor-pointer">Contract Disputes</li>
-              <li className="hover:text-background/90 transition-colors cursor-pointer">Business Dissolution</li>
-              <li className="hover:text-background/90 transition-colors cursor-pointer">Founder Disputes</li>
-              <li className="hover:text-background/90 transition-colors cursor-pointer">IP Litigation</li>
-              <li className="hover:text-background/90 transition-colors cursor-pointer">General Counsel</li>
+              <li><Link href="/practice-areas/breach-of-contract" className="hover:text-background/90 transition-colors">Breach of Contract</Link></li>
+              <li><Link href="/practice-areas/business-dissolution" className="hover:text-background/90 transition-colors">Business Dissolution</Link></li>
+              <li><Link href="/practice-areas/breach-of-fiduciary-duty" className="hover:text-background/90 transition-colors">Founder Dispute</Link></li>
+              <li><Link href="/practice-areas/intellectual-property" className="hover:text-background/90 transition-colors">IP Litigation</Link></li>
+              <li><Link href="/practice-areas/fractional-general-counsel" className="hover:text-background/90 transition-colors">Fractional General Counsel</Link></li>
+            </ul>
+          </div>
+          
+          <div>
+            <h3 className="font-semibold mb-5 text-background/90">Quick Links</h3>
+            <ul className="space-y-3 text-sm text-background/60">
+              <li><Link href="/practice-areas" className="hover:text-background/90 transition-colors">All Practice Areas</Link></li>
+              <li><Link href="/attorneys/david-j-fryman" className="hover:text-background/90 transition-colors">Meet David Fryman</Link></li>
+              <li><Link href="/blog" className="hover:text-background/90 transition-colors">Blog</Link></li>
+              <li><Link href="/contact-us" className="hover:text-background/90 transition-colors">Contact Us</Link></li>
+              <li><a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer" className="hover:text-background/90 transition-colors">Schedule a Call</a></li>
             </ul>
           </div>
           
@@ -1163,6 +1168,11 @@ function Footer() {
                 Long Island, New York
               </li>
             </ul>
+            <Button className="mt-6 w-full" size="sm" asChild>
+              <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
+                Book a Consult
+              </a>
+            </Button>
           </div>
         </div>
         
