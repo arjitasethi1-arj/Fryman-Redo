@@ -9,6 +9,7 @@ import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
 import { motion } from "framer-motion";
 import davidHeadshot from "@assets/DavidBlue-web_1769717661579.jpeg";
+import frymanLogo from "@assets/fryman-law-pc-logo_1769717703107.jpeg";
 import {
   Phone,
   Mail,
@@ -152,9 +153,8 @@ function Header() {
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Top">
         <div className="flex h-20 items-center justify-between">
           <div className="flex items-center">
-            <a href="#home" className="text-2xl font-semibold text-foreground tracking-tight group">
-              <span className="font-serif font-bold">FRYMAN</span>
-              <span className="text-primary font-light ml-1 group-hover:text-primary/80 transition-colors">PC</span>
+            <a href="#home" className="block">
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 w-auto" />
             </a>
           </div>
           
@@ -955,9 +955,8 @@ function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
           <div className="md:col-span-2">
-            <a href="#home" className="text-2xl font-semibold tracking-tight">
-              <span className="font-serif font-bold">FRYMAN</span>
-              <span className="text-primary font-light ml-1">PC</span>
+            <a href="#home" className="block">
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-12 w-auto brightness-0 invert" />
             </a>
             <p className="mt-6 text-background/70 leading-relaxed max-w-md">
               Boutique commercial litigation for founders, entrepreneurs, and investors. Results-driven specialists serving New York, New Jersey, and beyond.
