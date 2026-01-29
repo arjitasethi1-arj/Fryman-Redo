@@ -202,16 +202,23 @@ function Header() {
             ))}
             
             <div className="relative group">
-              <span
-                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full flex items-center gap-1 cursor-pointer"
+              <Link
+                href="/litigation"
+                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full flex items-center gap-1"
                 data-testid="nav-link-litigation"
               >
                 Litigation
                 <ChevronRight className="h-3 w-3 rotate-90 transition-transform group-hover:rotate-[270deg]" />
-              </span>
+              </Link>
               <div className="absolute top-full left-1/2 -translate-x-1/2 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
                 <div className="bg-background border border-border/50 rounded-xl shadow-xl p-4 min-w-[280px]">
                   <div className="grid gap-1">
+                    <Link
+                      href="/litigation"
+                      className="block px-4 py-2.5 text-sm font-medium text-primary hover:bg-muted/50 rounded-lg transition-colors border-b border-border/50 mb-1"
+                    >
+                      View All Litigation
+                    </Link>
                     {litigationLinks.map((area) => (
                       <a
                         key={area.name}
@@ -228,16 +235,23 @@ function Header() {
             </div>
             
             <div className="relative group">
-              <span
-                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full flex items-center gap-1 cursor-pointer"
+              <Link
+                href="/corporate"
+                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full flex items-center gap-1"
                 data-testid="nav-link-corporate"
               >
                 Corporate
                 <ChevronRight className="h-3 w-3 rotate-90 transition-transform group-hover:rotate-[270deg]" />
-              </span>
+              </Link>
               <div className="absolute top-full left-1/2 -translate-x-1/2 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
                 <div className="bg-background border border-border/50 rounded-xl shadow-xl p-4 min-w-[280px]">
                   <div className="grid gap-1">
+                    <Link
+                      href="/corporate"
+                      className="block px-4 py-2.5 text-sm font-medium text-primary hover:bg-muted/50 rounded-lg transition-colors border-b border-border/50 mb-1"
+                    >
+                      View All Corporate
+                    </Link>
                     {corporateLinks.map((area) => (
                       <a
                         key={area.name}
@@ -327,9 +341,14 @@ function Header() {
                 </a>
               ))}
               <div className="py-2">
-                <span className="text-base font-medium text-muted-foreground">
+                <Link
+                  href="/litigation"
+                  className="text-base font-medium text-foreground hover:text-primary transition-colors flex items-center gap-2"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
                   Litigation
-                </span>
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
                 <div className="ml-4 mt-2 flex flex-col gap-1">
                   {litigationLinks.map((area) => (
                     <a
@@ -344,9 +363,14 @@ function Header() {
                 </div>
               </div>
               <div className="py-2">
-                <span className="text-base font-medium text-muted-foreground">
+                <Link
+                  href="/corporate"
+                  className="text-base font-medium text-foreground hover:text-primary transition-colors flex items-center gap-2"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
                   Corporate
-                </span>
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
                 <div className="ml-4 mt-2 flex flex-col gap-1">
                   {corporateLinks.map((area) => (
                     <a

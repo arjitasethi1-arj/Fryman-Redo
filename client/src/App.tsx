@@ -11,6 +11,8 @@ import PracticeAreaDetail from "@/pages/practice-area-detail";
 import AttorneyDetail from "@/pages/attorney-detail";
 import Blog from "@/pages/blog";
 import BlogPost from "@/pages/blog-post";
+import Litigation from "@/pages/litigation";
+import Corporate from "@/pages/corporate";
 
 function Router() {
   return (
@@ -18,6 +20,8 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/contact" component={Contact} />
       <Route path="/contact-us" component={Contact} />
+      <Route path="/litigation" component={Litigation} />
+      <Route path="/corporate" component={Corporate} />
       <Route path="/practice-areas" component={PracticeAreas} />
       <Route path="/practice-areas/:slug" component={PracticeAreaDetail} />
       <Route path="/attorneys/:slug" component={AttorneyDetail} />
