@@ -176,8 +176,10 @@ function Header() {
                 {item.name}
               </a>
             ))}
-            <Button className="shadow-lg shadow-primary/25" data-testid="button-schedule-call-header">
-              Schedule a Call
+            <Button className="shadow-lg shadow-primary/25" asChild data-testid="button-schedule-call-header">
+              <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
+                Schedule a Call
+              </a>
             </Button>
           </div>
           
@@ -211,8 +213,10 @@ function Header() {
                   {item.name}
                 </a>
               ))}
-              <Button className="w-full mt-2" data-testid="button-schedule-call-mobile">
-                Schedule a Call
+              <Button className="w-full mt-2" asChild data-testid="button-schedule-call-mobile">
+                <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
+                  Schedule a Call
+                </a>
               </Button>
             </div>
           </motion.div>
@@ -277,9 +281,11 @@ function Hero() {
             transition={{ delay: 0.4, duration: 0.5 }}
             className="mt-12 flex flex-col sm:flex-row gap-4 justify-center"
           >
-            <Button size="lg" className="text-base px-8 shadow-lg shadow-primary/25 hover:shadow-xl hover:shadow-primary/30 transition-all" data-testid="button-schedule-call-hero">
-              Schedule a Call
-              <ArrowRight className="ml-2 h-4 w-4" />
+            <Button size="lg" className="text-base px-8 shadow-lg shadow-primary/25 hover:shadow-xl hover:shadow-primary/30 transition-all" asChild data-testid="button-schedule-call-hero">
+              <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
+                Schedule a Call
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </a>
             </Button>
             <Button variant="outline" size="lg" className="text-base px-8" data-testid="button-contact-hero">
               <a href="#contact">Contact Us</a>
@@ -457,9 +463,11 @@ function ProblemSolution() {
           <p className="text-2xl font-bold text-foreground mb-6" data-testid="text-cta-help">
             We can help.
           </p>
-          <Button size="lg" className="shadow-lg shadow-primary/25" data-testid="button-book-consult">
-            Book a Consult
-            <ArrowRight className="ml-2 h-4 w-4" />
+          <Button size="lg" className="shadow-lg shadow-primary/25" asChild data-testid="button-book-consult">
+            <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
+              Book a Consult
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </a>
           </Button>
         </motion.div>
       </div>
@@ -487,9 +495,11 @@ function GeneralCounsel() {
           <p className="text-lg sm:text-xl text-primary-foreground/90 mb-10 max-w-2xl mx-auto leading-relaxed">
             We offer outside general counsel services specifically designed to meet your needs, giving you the expertise and availability of a full-time lawyer in a more affordable, accessible framework.
           </p>
-          <Button variant="secondary" size="lg" className="shadow-lg" data-testid="button-learn-more-gc">
-            Yes, I want to learn more
-            <ArrowRight className="ml-2 h-4 w-4" />
+          <Button variant="secondary" size="lg" className="shadow-lg" asChild data-testid="button-learn-more-gc">
+            <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
+              Yes, I want to learn more
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </a>
           </Button>
         </motion.div>
       </div>
@@ -697,9 +707,11 @@ function StrategicAdvantages() {
           transition={{ duration: 0.5, delay: 0.3 }}
           className="mt-14 text-center"
         >
-          <Button size="lg" className="shadow-lg shadow-primary/25" data-testid="button-schedule-call-advantages">
-            Schedule a Call
-            <ArrowRight className="ml-2 h-4 w-4" />
+          <Button size="lg" className="shadow-lg shadow-primary/25" asChild data-testid="button-schedule-call-advantages">
+            <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
+              Schedule a Call
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </a>
           </Button>
         </motion.div>
       </div>
@@ -753,9 +765,11 @@ function FinalCTA() {
           <p className="text-background/70 mb-12">
             We will only accept your case if we're confident in our ability to help.
           </p>
-          <Button size="lg" className="bg-primary hover:bg-primary/90 shadow-lg shadow-primary/30" data-testid="button-schedule-call-final">
-            Schedule a Call
-            <ArrowRight className="ml-2 h-4 w-4" />
+          <Button size="lg" className="bg-primary hover:bg-primary/90 shadow-lg shadow-primary/30" asChild data-testid="button-schedule-call-final">
+            <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
+              Schedule a Call
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </a>
           </Button>
         </motion.div>
       </div>
