@@ -154,7 +154,7 @@ function Header() {
         <div className="flex h-20 items-center justify-between">
           <div className="flex items-center">
             <a href="#home" className="block">
-              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 w-auto" />
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 w-auto mix-blend-multiply dark:mix-blend-screen dark:invert" />
             </a>
           </div>
           
