@@ -61,6 +61,13 @@ const practiceAreaLinks = [
   { name: "Fractional General Counsel", href: "/practice-areas/fractional-general-counsel" },
 ];
 
+const attorneyLinks = [
+  { name: "David J. Fryman", href: "/attorneys/david-j-fryman" },
+  { name: "David Yeger", href: "/attorneys/david-yeger" },
+  { name: "Sarah Ratner", href: "/attorneys/sarah-ratner" },
+  { name: "Matthew Holt", href: "/attorneys/matthew-holt" },
+];
+
 const stats = [
   { value: "90%", label: "of all businesses are engaged in litigation at any given time" },
   { value: "36-53%", label: "of small businesses are involved in litigation at least once a year" },
@@ -222,6 +229,32 @@ function Header() {
               </div>
             </div>
             
+            <div className="relative group">
+              <span
+                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full flex items-center gap-1 cursor-pointer"
+                data-testid="nav-link-attorneys"
+              >
+                Attorneys
+                <ChevronRight className="h-3 w-3 rotate-90 transition-transform group-hover:rotate-[270deg]" />
+              </span>
+              <div className="absolute top-full left-1/2 -translate-x-1/2 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                <div className="bg-background border border-border/50 rounded-xl shadow-xl p-4 min-w-[200px]">
+                  <div className="grid gap-1">
+                    {attorneyLinks.map((attorney) => (
+                      <a
+                        key={attorney.name}
+                        href={attorney.href}
+                        className="block px-4 py-2.5 text-sm text-muted-foreground hover:text-foreground hover:bg-muted/50 rounded-lg transition-colors"
+                        data-testid={`nav-dropdown-${attorney.name.toLowerCase().replace(/ /g, '-').replace(/\./g, '')}`}
+                      >
+                        {attorney.name}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+            
             {navigation.slice(2).map((item) => (
               <a
                 key={item.name}
@@ -286,6 +319,23 @@ function Header() {
                       onClick={() => setMobileMenuOpen(false)}
                     >
                       {area.name}
+                    </a>
+                  ))}
+                </div>
+              </div>
+              <div className="py-2">
+                <span className="text-base font-medium text-muted-foreground">
+                  Attorneys
+                </span>
+                <div className="ml-4 mt-2 flex flex-col gap-1">
+                  {attorneyLinks.map((attorney) => (
+                    <a
+                      key={attorney.name}
+                      href={attorney.href}
+                      className="text-sm text-muted-foreground hover:text-foreground transition-colors py-1"
+                      onClick={() => setMobileMenuOpen(false)}
+                    >
+                      {attorney.name}
                     </a>
                   ))}
                 </div>

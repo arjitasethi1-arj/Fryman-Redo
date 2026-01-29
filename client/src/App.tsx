@@ -8,6 +8,7 @@ import Home from "@/pages/home";
 import Contact from "@/pages/contact";
 import PracticeAreas from "@/pages/practice-areas";
 import PracticeAreaDetail from "@/pages/practice-area-detail";
+import AttorneyDetail from "@/pages/attorney-detail";
 
 function Router() {
   return (
@@ -16,6 +17,7 @@ function Router() {
       <Route path="/contact-us" component={Contact} />
       <Route path="/practice-areas" component={PracticeAreas} />
       <Route path="/practice-areas/:slug" component={PracticeAreaDetail} />
+      <Route path="/attorneys/:slug" component={AttorneyDetail} />
       <Route component={NotFound} />
     </Switch>
   );
