@@ -8,6 +8,7 @@ import { useToast } from "@/hooks/use-toast";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
 import { motion } from "framer-motion";
+import davidHeadshot from "@assets/DavidBlue-web_1769717661579.jpeg";
 import {
   Phone,
   Mail,
@@ -501,18 +502,20 @@ function About() {
             transition={{ duration: 0.6 }}
             className="relative"
           >
-            <div className="aspect-[4/5] rounded-2xl bg-gradient-to-br from-primary/20 via-primary/10 to-accent/20 flex items-center justify-center overflow-hidden relative">
-              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent" />
-              <div className="relative text-center p-8">
-                <div className="w-40 h-40 mx-auto rounded-full bg-gradient-to-br from-primary/30 to-primary/10 flex items-center justify-center mb-6 border-4 border-white/10">
-                  <Scale className="w-20 h-20 text-primary" />
-                </div>
-                <p className="text-2xl font-serif text-foreground font-semibold">David Fryman</p>
-                <p className="text-muted-foreground mt-1">Founder & Principal</p>
-                <div className="mt-4 flex justify-center gap-2">
-                  <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium">NY</span>
-                  <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium">NJ</span>
-                  <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium">DE</span>
+            <div className="aspect-[4/5] rounded-2xl overflow-hidden relative shadow-2xl">
+              <img 
+                src={davidHeadshot} 
+                alt="David Fryman - Founder & Principal" 
+                className="w-full h-full object-cover object-top"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-transparent to-transparent" />
+              <div className="absolute bottom-0 left-0 right-0 p-6 text-background">
+                <p className="text-2xl font-serif font-semibold">David Fryman</p>
+                <p className="text-background/80 mt-1">Founder & Principal</p>
+                <div className="mt-3 flex gap-2">
+                  <span className="px-3 py-1 rounded-full bg-background/20 text-background text-xs font-medium backdrop-blur-sm">NY</span>
+                  <span className="px-3 py-1 rounded-full bg-background/20 text-background text-xs font-medium backdrop-blur-sm">NJ</span>
+                  <span className="px-3 py-1 rounded-full bg-background/20 text-background text-xs font-medium backdrop-blur-sm">DE</span>
                 </div>
               </div>
             </div>
