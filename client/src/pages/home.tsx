@@ -46,9 +46,19 @@ const staggerContainer = {
 const navigation = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#about" },
-  { name: "Practice Areas", href: "#expertise" },
   { name: "Why Us", href: "#advantages" },
-  { name: "Contact", href: "#contact" },
+  { name: "Contact", href: "/contact-us" },
+];
+
+const practiceAreaLinks = [
+  { name: "Breach of Contract", href: "/practice-areas/breach-of-contract" },
+  { name: "Business Dissolution", href: "/practice-areas/business-dissolution" },
+  { name: "Breach of Fiduciary Duty", href: "/practice-areas/breach-of-fiduciary-duty" },
+  { name: "Employment", href: "/practice-areas/employment" },
+  { name: "Franchise Law", href: "/practice-areas/franchise-law" },
+  { name: "Intellectual Property", href: "/practice-areas/intellectual-property" },
+  { name: "Civil RICO", href: "/practice-areas/civil-rico" },
+  { name: "Fractional General Counsel", href: "/practice-areas/fractional-general-counsel" },
 ];
 
 const stats = [
@@ -165,8 +175,54 @@ function Header() {
             </a>
           </div>
           
-          <div className="hidden md:flex md:items-center md:gap-x-10">
-            {navigation.map((item) => (
+          <div className="hidden md:flex md:items-center md:gap-x-8">
+            {navigation.slice(0, 2).map((item) => (
+              <a
+                key={item.name}
+                href={item.href}
+                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full"
+                data-testid={`nav-link-${item.name.toLowerCase().replace(' ', '-')}`}
+              >
+                {item.name}
+              </a>
+            ))}
+            
+            <div className="relative group">
+              <a
+                href="/practice-areas"
+                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full flex items-center gap-1"
+                data-testid="nav-link-practice-areas"
+              >
+                Practice Areas
+                <ChevronRight className="h-3 w-3 rotate-90 transition-transform group-hover:rotate-[270deg]" />
+              </a>
+              <div className="absolute top-full left-1/2 -translate-x-1/2 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                <div className="bg-background border border-border/50 rounded-xl shadow-xl p-4 min-w-[280px]">
+                  <div className="grid gap-1">
+                    {practiceAreaLinks.map((area) => (
+                      <a
+                        key={area.name}
+                        href={area.href}
+                        className="block px-4 py-2.5 text-sm text-muted-foreground hover:text-foreground hover:bg-muted/50 rounded-lg transition-colors"
+                        data-testid={`nav-dropdown-${area.name.toLowerCase().replace(/ /g, '-')}`}
+                      >
+                        {area.name}
+                      </a>
+                    ))}
+                  </div>
+                  <div className="border-t border-border/50 mt-2 pt-2">
+                    <a
+                      href="/practice-areas"
+                      className="block px-4 py-2 text-sm font-medium text-primary hover:bg-primary/5 rounded-lg transition-colors"
+                    >
+                      View All Practice Areas
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {navigation.slice(2).map((item) => (
               <a
                 key={item.name}
                 href={item.href}
@@ -201,8 +257,8 @@ function Header() {
             animate={{ opacity: 1, y: 0 }}
             className="md:hidden py-6 border-t border-border bg-background/95 backdrop-blur-md"
           >
-            <div className="flex flex-col gap-4">
-              {navigation.map((item) => (
+            <div className="flex flex-col gap-2">
+              {navigation.slice(0, 2).map((item) => (
                 <a
                   key={item.name}
                   href={item.href}
@@ -213,7 +269,39 @@ function Header() {
                   {item.name}
                 </a>
               ))}
-              <Button className="w-full mt-2" asChild data-testid="button-schedule-call-mobile">
+              <div className="py-2">
+                <a
+                  href="/practice-areas"
+                  className="text-base font-medium text-muted-foreground hover:text-foreground transition-colors"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  Practice Areas
+                </a>
+                <div className="ml-4 mt-2 flex flex-col gap-1">
+                  {practiceAreaLinks.map((area) => (
+                    <a
+                      key={area.name}
+                      href={area.href}
+                      className="text-sm text-muted-foreground hover:text-foreground transition-colors py-1"
+                      onClick={() => setMobileMenuOpen(false)}
+                    >
+                      {area.name}
+                    </a>
+                  ))}
+                </div>
+              </div>
+              {navigation.slice(2).map((item) => (
+                <a
+                  key={item.name}
+                  href={item.href}
+                  className="text-base font-medium text-muted-foreground hover:text-foreground transition-colors py-2"
+                  onClick={() => setMobileMenuOpen(false)}
+                  data-testid={`nav-link-mobile-${item.name.toLowerCase().replace(' ', '-')}`}
+                >
+                  {item.name}
+                </a>
+              ))}
+              <Button className="w-full mt-4" asChild data-testid="button-schedule-call-mobile">
                 <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
                   Schedule a Call
                 </a>

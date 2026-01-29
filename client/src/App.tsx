@@ -6,12 +6,16 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import Contact from "@/pages/contact";
+import PracticeAreas from "@/pages/practice-areas";
+import PracticeAreaDetail from "@/pages/practice-area-detail";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/contact-us" component={Contact} />
+      <Route path="/practice-areas" component={PracticeAreas} />
+      <Route path="/practice-areas/:slug" component={PracticeAreaDetail} />
       <Route component={NotFound} />
     </Switch>
   );
