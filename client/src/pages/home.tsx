@@ -1116,7 +1116,14 @@ function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
           <div className="md:col-span-2">
             <a href="#home" className="block">
-              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-12 w-auto brightness-0 invert" />
+              <div className="flex items-center gap-1 text-background">
+                <span className="font-serif text-2xl font-bold tracking-tight">FRYMAN</span>
+                <span className="text-primary text-lg">&#x25C6;</span>
+                <span className="font-serif text-2xl font-bold tracking-tight">PC</span>
+              </div>
+              <div className="text-[10px] tracking-[0.3em] text-background/70 border-t border-primary/50 pt-0.5">
+                ATTORNEYS <span className="text-primary">&#x25C6;</span> AT <span className="text-primary">&#x25C6;</span> LAW
+              </div>
             </a>
             <p className="mt-6 text-background/70 leading-relaxed max-w-md">
               Boutique commercial litigation for founders, entrepreneurs, and investors. Results-driven specialists serving New York, New Jersey, and beyond.
