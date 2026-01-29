@@ -287,8 +287,8 @@ function Hero() {
                 <ArrowRight className="ml-2 h-4 w-4" />
               </a>
             </Button>
-            <Button variant="outline" size="lg" className="text-base px-8" data-testid="button-contact-hero">
-              <a href="#contact">Contact Us</a>
+            <Button variant="outline" size="lg" className="text-base px-8" asChild data-testid="button-contact-hero">
+              <a href="/contact-us">Contact Us</a>
             </Button>
           </motion.div>
         </motion.div>
