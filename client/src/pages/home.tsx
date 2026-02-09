@@ -254,7 +254,7 @@ export default function Home() {
                 className="text-center mb-12 sm:mb-16"
               >
                 <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground leading-tight tracking-tight" data-testid="text-hero-headline">
-                  Commercial law for founders,{" "}
+                  Commercial law for Startups,{" "}
                   <span className="text-primary">entrepreneurs & investors.</span>
                 </h1>
                 <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed" data-testid="text-hero-subheadline">
