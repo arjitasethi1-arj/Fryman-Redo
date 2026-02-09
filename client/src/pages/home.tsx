@@ -18,18 +18,8 @@ export default function Home() {
       <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-border/50">
         <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex h-16 sm:h-20 items-center justify-between">
-            <div className="flex items-center gap-3">
-              <img src={frymanLogo} alt="Fryman PC" className="h-10 sm:h-12 w-auto rounded-md" />
-              <div>
-                <div className="flex items-center gap-1">
-                  <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight text-foreground">FRYMAN</span>
-                  <span className="text-primary text-base sm:text-lg">&#x25C6;</span>
-                  <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight text-foreground">PC</span>
-                </div>
-                <div className="hidden sm:block text-[10px] tracking-[0.3em] text-muted-foreground border-t border-primary/50 pt-0.5 text-center">
-                  ATTORNEYS <span className="text-primary">&#x25C6;</span> AT <span className="text-primary">&#x25C6;</span> LAW
-                </div>
-              </div>
+            <div className="flex items-center">
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto" />
             </div>
 
             <div className="flex items-center gap-2 sm:gap-4">
