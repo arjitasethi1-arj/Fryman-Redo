@@ -168,7 +168,7 @@ function Header() {
         <div className="flex h-16 sm:h-20 items-center justify-between">
           <div className="flex items-center min-w-0">
             <Link href="/" className="block hover:opacity-80 transition-opacity">
-              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto" />
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto bg-white rounded-md p-1" />
             </Link>
           </div>
           
@@ -953,7 +953,7 @@ function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
           <div className="md:col-span-1">
             <Link href="/" className="block">
-              <img src={frymanLogo} alt="Fryman PC" className="h-12 w-auto brightness-200 invert" />
+              <img src={frymanLogo} alt="Fryman PC" className="h-12 w-auto bg-white rounded-md p-1" />
             </Link>
             <p className="mt-4 text-background/70 text-sm leading-relaxed">
               Boutique commercial litigation for founders, entrepreneurs, and investors.
