@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
+import frymanLogo from "@assets/fryman-law-pc-logo_1769717703107.jpeg";
 import {
   ArrowRight,
   ArrowLeft,
@@ -10,6 +11,9 @@ import {
   Briefcase,
   Clock,
   Building,
+  Phone,
+  Mail,
+  MapPin,
 } from "lucide-react";
 
 const corporateAreas = [
@@ -45,15 +49,8 @@ function Header() {
       <nav className="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8" aria-label="Top">
         <div className="flex h-16 sm:h-20 items-center justify-between">
           <div className="flex items-center min-w-0">
-            <Link href="/" className="block text-foreground hover:opacity-80 transition-opacity">
-              <div className="flex items-center gap-1">
-                <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight">FRYMAN</span>
-                <span className="text-primary text-base sm:text-lg">&#x25C6;</span>
-                <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight">PC</span>
-              </div>
-              <div className="hidden sm:block text-[10px] tracking-[0.3em] text-muted-foreground border-t border-primary/50 pt-0.5 text-center">
-                ATTORNEYS <span className="text-primary">&#x25C6;</span> AT <span className="text-primary">&#x25C6;</span> LAW
-              </div>
+            <Link href="/" className="block hover:opacity-80 transition-opacity">
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto" />
             </Link>
           </div>
           
@@ -83,19 +80,61 @@ function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <Link href="/" className="block">
-            <div className="flex items-center gap-1 text-background">
-              <span className="font-serif text-xl font-bold tracking-tight">FRYMAN</span>
-              <span className="text-primary text-base">&#x25C6;</span>
-              <span className="font-serif text-xl font-bold tracking-tight">PC</span>
-            </div>
+            <img src={frymanLogo} alt="Fryman PC" className="h-10 w-auto brightness-200 invert" />
           </Link>
-          <div className="text-sm text-background/50 text-center">
-            <p>Attorney Advertising. Prior results do not guarantee a similar outcome.</p>
-            <p className="mt-1">&copy; {new Date().getFullYear()} Fryman PC. All rights reserved.</p>
+          <div className="flex flex-wrap justify-center gap-6 text-sm text-background/60">
+            <a href="tel:5168047040" className="flex items-center gap-2 hover:text-background/90 transition-colors">
+              <Phone className="h-4 w-4" />
+              (516) 804-7040
+            </a>
+            <a href="mailto:info@frymanpc.com" className="flex items-center gap-2 hover:text-background/90 transition-colors">
+              <Mail className="h-4 w-4" />
+              info@frymanpc.com
+            </a>
+            <span className="flex items-center gap-2">
+              <MapPin className="h-4 w-4" />
+              Long Island, NY
+            </span>
           </div>
+        </div>
+        <div className="mt-6 pt-6 border-t border-background/10 text-center text-sm text-background/40">
+          <p>Attorney Advertising. Prior results do not guarantee a similar outcome.</p>
+          <p className="mt-1">&copy; {new Date().getFullYear()} Fryman PC. All rights reserved.</p>
         </div>
       </div>
     </footer>
+  );
+}
+
+function GeneralCounsel() {
+  return (
+    <section className="py-20 sm:py-28 bg-gradient-to-br from-primary via-primary to-primary/90 text-primary-foreground relative overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-white/10 via-transparent to-transparent" />
+      <div className="absolute top-0 left-0 w-96 h-96 bg-white/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />
+      <div className="absolute bottom-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl translate-x-1/2 translate-y-1/2" />
+      
+      <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mb-8" data-testid="text-gc-headline">
+            Are you an early-stage founder needing specific legal support?
+          </h2>
+          <p className="text-lg sm:text-xl text-primary-foreground/90 mb-10 max-w-2xl mx-auto leading-relaxed">
+            We offer outside general counsel services specifically designed to meet your needs, giving you the expertise and availability of a full-time lawyer in a more affordable, accessible framework.
+          </p>
+          <Button variant="secondary" size="lg" className="shadow-lg" asChild data-testid="button-learn-more-gc">
+            <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
+              Yes, I want to learn more
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </a>
+          </Button>
+        </motion.div>
+      </div>
+    </section>
   );
 }
 
@@ -158,6 +197,8 @@ export default function Corporate() {
             </div>
           </div>
         </section>
+
+        <GeneralCounsel />
 
         <section className="py-16 sm:py-20 bg-primary/5">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
