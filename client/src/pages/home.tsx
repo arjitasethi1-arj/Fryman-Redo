@@ -254,11 +254,11 @@ export default function Home() {
                 className="text-center mb-12 sm:mb-16"
               >
                 <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground leading-tight tracking-tight" data-testid="text-hero-headline">
-                  Commercial law for Startups,{" "}
+                  Commercial law for startups,{" "}
                   <span className="text-primary">entrepreneurs & investors.</span>
                 </h1>
                 <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed" data-testid="text-hero-subheadline">
-                  Boutique New York law firm. Results-driven specialists. How can we help you?
+                  A boutique New York law firm built for businesses at critical moments: launching, raising capital, entering partnerships, and facing disputes that threaten everything you have built.
                 </p>
               </motion.div>
 
@@ -278,10 +278,10 @@ export default function Home() {
                           Litigation
                         </h2>
                         <p className="text-muted-foreground leading-relaxed mb-6 flex-1">
-                          I'm facing a legal dispute, have been sued, or need to take legal action to protect my business interests.
+                          Contract disputes, founder conflicts, IP misappropriation, and the messy unwinding of business relationships. We handle high-stakes commercial disputes with precision.
                         </p>
                         <div className="flex items-center gap-2 text-primary font-medium">
-                          Explore Litigation Services
+                          Explore Litigation
                           <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
                         </div>
                       </div>
@@ -304,10 +304,10 @@ export default function Home() {
                           Corporate
                         </h2>
                         <p className="text-muted-foreground leading-relaxed mb-6 flex-1">
-                          I need help forming a business, drafting contracts, registering trademarks, or ongoing legal counsel for my company.
+                          Corporate formation, fundraising, contracts, trademarks, and fractional general counsel. We help founders build structures that work when things go well and protect them when things do not.
                         </p>
                         <div className="flex items-center gap-2 text-primary font-medium">
-                          Explore Corporate Services
+                          Explore Corporate
                           <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
                         </div>
                       </div>
@@ -322,10 +322,10 @@ export default function Home() {
                 transition={{ duration: 0.5, delay: 0.5 }}
                 className="mt-10 sm:mt-14 text-center"
               >
-                <p className="text-muted-foreground mb-4">Not sure what you need?</p>
+                <p className="text-muted-foreground mb-4">We can help you figure out the right next step.</p>
                 <Button variant="outline" size="lg" asChild data-testid="button-schedule-call-hero">
                   <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
-                    Schedule a Free Consultation
+                    Schedule a Call
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </a>
                 </Button>

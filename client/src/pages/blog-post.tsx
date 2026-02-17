@@ -50,7 +50,7 @@ const blogContent: Record<string, {
       "## Federal Developments",
       "As states continue to develop legal frameworks for the use of AI in employment decisions, the federal government is also weighing in. In December 2025, President Donald J. Trump signed an Executive Order, the \"Ensuring a National Policy Framework for Artificial Intelligence,\" which asserts broad federal authority over state AI laws that are viewed as harmful to innovation.",
       "This Executive Order establishes a \"minimally burdensome\" national AI governance framework; creates a DOJ AI Litigation Task Force; directs federal agencies to challenge state requirements deemed inconsistent with federal priorities; and conditions certain funding on states placing a pause on enforcement of certain AI statutes. This Executive Order may face legal challenges from states seeking to enforce their own AI regulations.",
-      "If you have specific questions about using AI in recruitment and hiring, and the changing regulatory landscape, let's connect and make sure your business is protected against potential discrimination claims.",
+      "If you have specific questions about using AI in recruitment and hiring, and the evolving regulatory environment, let's connect and make sure your business is protected against potential discrimination claims.",
     ],
   },
   "the-co-founder-breakup-part-one": {
@@ -78,7 +78,7 @@ const blogContent: Record<string, {
       "Most separations end up somewhere between paths one and two, with negotiation determining the exact terms. The goal is to find an exit that both parties can live with, not one that feels like total victory. In divorce and in business, total victory usually means everyone lost.",
       "## What Comes Next",
       "Once you've assessed your situation and identified your path, the real work begins: negotiating the buyout, handling equity and IP, managing investors, and documenting the exit. That's part two.",
-      "For now, the takeaway is simple: slow down, know your documents, and understand your options before you act. The founders who navigate breakups successfully aren't the ones who move fastest. They're the ones who move deliberately.",
+      "For now, the takeaway is simple: slow down, know your documents, and understand your options before you act. The founders who handle breakups successfully are not the ones who move fastest. They are the ones who move deliberately.",
     ],
   },
   "term-sheet-red-flags-every-founder-must-spot": {

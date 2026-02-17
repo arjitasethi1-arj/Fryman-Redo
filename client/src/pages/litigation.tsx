@@ -36,43 +36,43 @@ const litigationAreas = [
     title: "Breach of Contract",
     slug: "breach-of-contract",
     icon: FileText,
-    description: "Aggressive representation when contractual agreements are violated. We pursue or defend claims involving failed business deals, broken promises, and unfulfilled obligations.",
+    description: "When a deal falls apart, money is at stake. We pursue and defend contract claims involving failed business deals, broken promises, and unfulfilled obligations.",
   },
   {
     title: "Business Dissolution",
     slug: "business-dissolution",
     icon: Users,
-    description: "Strategic guidance through partnership and business wind-downs. We help resolve disputes between co-founders, partners, and shareholders when it's time to part ways.",
+    description: "Business partnerships should last exactly as long as they serve everyone's interests. When they do not, we help resolve the unwinding with clarity and purpose.",
   },
   {
     title: "Breach of Fiduciary Duty",
     slug: "breach-of-fiduciary-duty",
     icon: Shield,
-    description: "Holding fiduciaries accountable for violations of trust. We represent clients harmed by directors, officers, partners, or agents who failed their duties.",
+    description: "Directors, officers, and partners owe duties of care and loyalty. When they breach those duties, we hold them accountable and recover damages.",
   },
   {
     title: "Employment",
     slug: "employment",
     icon: Briefcase,
-    description: "Resolving workplace disputes and employment contract issues. We handle non-compete agreements, wrongful termination, discrimination claims, and wage disputes.",
+    description: "Non-competes, wrongful termination, executive agreements, and wage disputes. We represent both employers and executives in complex employment matters.",
   },
   {
     title: "Franchise Law",
     slug: "franchise-law",
     icon: Store,
-    description: "Protecting franchisee and franchisor interests in disputes. We litigate matters involving franchise agreements, territorial rights, and disclosure violations.",
+    description: "Franchise relationships involve unique legal dynamics and significant financial stakes. We litigate disputes over agreements, territorial rights, and disclosure violations.",
   },
   {
     title: "Intellectual Property",
     slug: "intellectual-property",
     icon: Lightbulb,
-    description: "Defending and enforcing intellectual property rights. We handle trademark, copyright, and trade secret disputes to protect your creative and business assets.",
+    description: "Your IP represents real business value. We handle trademark, copyright, and trade secret disputes to protect the assets your company depends on.",
   },
   {
     title: "Civil RICO",
     slug: "civil-rico",
     icon: Scale,
-    description: "Complex litigation involving racketeering and fraud claims. We pursue and defend cases under federal and state RICO statutes involving organized fraudulent schemes.",
+    description: "RICO claims are among the most complex commercial disputes. We prosecute and defend cases involving organized fraud, mail and wire fraud, and racketeering activity.",
   },
 ];
 
@@ -98,7 +98,7 @@ const threatenedReasons = [
 
 const expertiseAreas = [
   { title: "Breach of Contract", description: "When agreements fail and money is at stake" },
-  { title: "Business Dissolution", description: "Navigating the end of partnerships with clarity" },
+  { title: "Business Dissolution", description: "Unwinding partnerships with clarity and purpose" },
   { title: "Founder Dispute", description: "Resolving conflicts between business partners" },
   { title: "Copyright Infringement", description: "Protecting your creative and intellectual work" },
   { title: "Trademark Infringement", description: "Defending your brand identity in the market" },
@@ -109,32 +109,32 @@ const advantages = [
   {
     icon: Users,
     title: "Boutique Service",
-    description: "Successful outcomes start with strong relationships. Our operations mean you can expect a warm connection, and a partner who picks up the phone when you need them.",
+    description: "You get a team that knows your case, not a rotating cast of associates learning your file. We pick up the phone when you call.",
   },
   {
     icon: Scale,
     title: "Competitive Rates",
-    description: "Big-name firms come with big-name price tags. Thanks to our tight, low-overhead operation, we provide the same expert service without budget-choking prices.",
+    description: "Big firms come with big overhead. Our lean operation delivers the same caliber of work without the price tag that comes from subsidizing marble lobbies.",
   },
   {
     icon: Target,
     title: "Niche Specialists",
-    description: "We know that your lawsuit is too critical to entrust to a generalist. For over a decade, commercial litigation is all we've done, and it's the only kind of work we accept.",
+    description: "Commercial litigation is all we do, and the only kind of work we accept. For over a decade, this focus has been our advantage.",
   },
   {
     icon: Lightbulb,
     title: "Creative Problem Solving",
-    description: "When facts are hard to prove, you need out-of-the-box thinking. Our greatest successes involve messy cases when typical strategies won't work.",
+    description: "When facts are hard to prove, you need creative thinking. Our best results come from cases where typical strategies fail.",
   },
   {
     icon: BookOpen,
     title: "Strategic Storytelling",
-    description: "In most lawsuits, the best storyteller wins. We turn complicated disputes into compelling legal briefs that sway judges and juries.",
+    description: "The difference between good and great litigation is how facts are presented. A strong fact section has the judge on your side before any case law is cited.",
   },
   {
     icon: Shield,
-    title: "Customized Guidance",
-    description: "Litigation is not always the answer. We look at your business and your needs to carve a path that protects your money, headspace, and reputation.",
+    title: "Strategic Advisors",
+    description: "Litigation is sometimes necessary. But it is always a means to an end, not the end itself. We help you understand your options and make informed decisions.",
   },
 ];
 
@@ -223,7 +223,7 @@ function Hero() {
           </h1>
           
           <p className="mt-8 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed" data-testid="text-hero-subheadline">
-            Commercial litigation for founders, entrepreneurs, and investors. Results-driven specialists in New York.
+            Business disputes are expensive, distracting, and emotionally exhausting. We know how to evaluate a case honestly, develop a strategy that serves your actual interests, and execute it with precision.
           </p>
           
           <div className="mt-6 flex flex-wrap justify-center gap-4 text-sm text-muted-foreground">
@@ -358,8 +358,8 @@ function ProblemSolution() {
           className="text-center mb-16"
         >
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground" data-testid="text-problem-headline">
-            With the right legal team, your business can{" "}
-            <span className="text-primary">continue to thrive.</span>
+            The right legal team lets you focus on{" "}
+            <span className="text-primary">running your business.</span>
           </h2>
         </motion.div>
         
@@ -476,17 +476,17 @@ function About() {
           >
             <p className="text-primary font-medium mb-4">About Us</p>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-8" data-testid="text-about-headline">
-              Boutique commercial law specialists.
+              We are not order-takers.
             </h2>
             <div className="space-y-5 text-muted-foreground leading-relaxed text-lg">
               <p data-testid="text-about-intro">
-                I'm David Fryman, founder and principal at Fryman PC, a boutique New York firm specializing in commercial litigation for small to midsize enterprises. Based in Long Island, and licensed in NY and NJ, we've represented corporations and startups across the tristate area and beyond.
+                I'm David Fryman, founder and principal at Fryman PC. We are a boutique New York firm specializing in commercial litigation for small to midsize businesses. Based in Long Island, licensed in New York, New Jersey, and several other states, we have represented corporations and startups across the tristate area and beyond.
               </p>
               <p className="font-semibold text-foreground text-xl" data-testid="text-about-differentiator">
-                Clients choose us because they know they will get results-driven specialists.
+                When you call us, we start by asking about your goals, your challenges, and your risks. Then we help determine what you actually need.
               </p>
               <p>
-                For over a decade, we've helped companies reach favorable outcomes in thorny commercial disputes, when the stakes were high and significant sums at risk.
+                For over a decade, we have handled high-stakes commercial disputes where the difference between good and great representation was how we presented the facts. Our litigation practice is built on strategic thinking, creative problem-solving, and storytelling that makes judges predisposed to rule in our clients' favor.
               </p>
             </div>
             <Link href="/attorneys/david-j-fryman">
@@ -674,13 +674,13 @@ function FinalCTA() {
             <span className="italic text-primary">choose well.</span>
           </h2>
           <p className="text-xl text-background/80 mb-6 max-w-2xl mx-auto">
-            Litigation is serious. Your entire business may be at risk. You need to secure the right partner.
+            A lost case can threaten the enterprise itself. The outcome matters too much to leave to chance or to the wrong firm.
           </p>
           <p className="text-xl text-background font-semibold mb-8">
-            But we're not the right fit for everyone.
+            We are selective about the cases we take.
           </p>
           <p className="text-background/70 mb-12">
-            We will only accept your case if we're confident in our ability to help.
+            We accept cases where we are confident in our ability to help. If we are not the right fit, we will tell you.
           </p>
           <Button size="lg" className="bg-primary hover:bg-primary/90 shadow-lg shadow-primary/30" asChild data-testid="button-schedule-call-final">
             <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
@@ -776,7 +776,7 @@ function ContactSection() {
               Get in Touch
             </h2>
             <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
-              Ready to discuss your situation? Contact us to schedule a consultation. We'll listen carefully and give you an honest assessment of how we can help.
+              Tell us about your situation. We will listen carefully, give you an honest assessment, and explain your options clearly.
             </p>
             
             <div className="space-y-6">
@@ -904,7 +904,7 @@ function PracticeAreasGrid() {
             Litigation Practice Areas
           </h2>
           <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto">
-            When disputes arise, you need experienced advocates who understand the complexities of commercial litigation.
+            High-stakes commercial disputes demand attorneys who have handled them before. Here is what we do.
           </p>
         </motion.div>
 
@@ -956,7 +956,7 @@ function Footer() {
               <img src={frymanLogo} alt="Fryman PC" className="h-12 w-auto bg-white rounded-md p-1" />
             </Link>
             <p className="mt-4 text-background/70 text-sm leading-relaxed">
-              Boutique commercial litigation for founders, entrepreneurs, and investors.
+              A boutique law firm built for businesses at critical moments.
             </p>
           </div>
           

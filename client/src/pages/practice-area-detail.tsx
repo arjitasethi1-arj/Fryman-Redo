@@ -27,8 +27,8 @@ const practiceAreasData: Record<string, {
   "breach-of-contract": {
     title: "Breach of Contract",
     icon: FileText,
-    heroDescription: "Aggressive representation when contractual agreements are violated.",
-    overview: "When a party fails to fulfill their contractual obligations, the consequences can be devastating for your business. Whether you're seeking to enforce a contract or defending against claims of breach, our team provides strategic, results-driven representation.",
+    heroDescription: "When a deal falls apart, money is at stake.",
+    overview: "Contracts exist to create certainty. When a party fails to honor their obligations, the consequences ripple through your business: lost revenue, damaged relationships, derailed plans. We pursue and defend contract claims with a focus on practical outcomes, not just legal victories.",
     situations: [
       "A business partner or vendor failed to deliver on promised goods or services",
       "Payment disputes arising from contractual agreements",
@@ -38,17 +38,17 @@ const practiceAreasData: Record<string, {
     ],
     approach: [
       "Thorough analysis of contract terms and breach circumstances",
-      "Strategic assessment of damages and remedies available",
-      "Aggressive negotiation to resolve disputes efficiently",
+      "Clear assessment of damages and remedies available",
+      "Negotiation aimed at resolving disputes efficiently",
       "Litigation when necessary to protect your interests",
-      "Focus on practical business outcomes, not just legal victories",
+      "Focus on practical business outcomes",
     ],
   },
   "business-dissolution": {
     title: "Business Dissolution",
     icon: Users,
-    heroDescription: "Strategic guidance through partnership and business wind-downs.",
-    overview: "Dissolving a business partnership or corporation involves complex legal, financial, and personal considerations. We help founders and business owners navigate this challenging process while protecting their interests and minimizing conflict.",
+    heroDescription: "When a partnership ends, the process should be clear.",
+    overview: "Every business relationship deserves to end as soon as it is no longer in the best interest of one or more parties. The challenge is doing it cleanly. We help founders and business owners work through the complex legal, financial, and personal considerations of dissolving a business while protecting their interests.",
     situations: [
       "Partnership disputes making continued operation impossible",
       "Shareholder disagreements about company direction",
@@ -67,8 +67,8 @@ const practiceAreasData: Record<string, {
   "breach-of-fiduciary-duty": {
     title: "Breach of Fiduciary Duty",
     icon: Shield,
-    heroDescription: "Holding fiduciaries accountable for violations of trust.",
-    overview: "Fiduciary relationships require the highest standard of care and loyalty. When directors, officers, partners, or trustees breach these sacred duties, we pursue aggressive action to hold them accountable and recover damages.",
+    heroDescription: "Holding fiduciaries accountable when they breach their duties.",
+    overview: "Fiduciary relationships require the highest standard of care and loyalty. When directors, officers, partners, or trustees breach those duties, the damage is often both financial and personal. We pursue action to hold them accountable and recover what is owed.",
     situations: [
       "Corporate officers engaging in self-dealing transactions",
       "Directors failing to act in the company's best interests",
@@ -87,8 +87,8 @@ const practiceAreasData: Record<string, {
   "employment": {
     title: "Employment",
     icon: Briefcase,
-    heroDescription: "Resolving workplace disputes and employment contract issues.",
-    overview: "Employment disputes can disrupt your business operations and expose you to significant liability. We represent both employers and executives in navigating complex employment relationships and resolving disputes efficiently.",
+    heroDescription: "Workplace disputes and employment contract matters.",
+    overview: "Employment disputes consume management attention at exactly the moment your company can least afford it. We represent both employers and executives in complex employment matters, from executive agreements and non-competes to wrongful termination and discrimination claims.",
     situations: [
       "Executive employment agreement negotiations and disputes",
       "Wrongful termination claims and defenses",
@@ -98,8 +98,8 @@ const practiceAreasData: Record<string, {
     ],
     approach: [
       "Review and drafting of employment agreements",
-      "Strategic advice on termination decisions",
-      "Aggressive enforcement of restrictive covenants",
+      "Clear advice on termination decisions",
+      "Enforcement of restrictive covenants",
       "Defense against employment-related claims",
       "Mediation and settlement negotiations",
     ],
@@ -107,8 +107,8 @@ const practiceAreasData: Record<string, {
   "franchise-law": {
     title: "Franchise Law",
     icon: Store,
-    heroDescription: "Protecting franchisee and franchisor interests in disputes.",
-    overview: "Franchise relationships involve unique legal dynamics and significant financial stakes. We represent both franchisors and franchisees in disputes arising from franchise agreements, disclosure requirements, and operational conflicts.",
+    heroDescription: "Franchise disputes involve unique dynamics and significant stakes.",
+    overview: "Franchise relationships are governed by a specific body of law with its own rules, disclosure requirements, and enforcement mechanisms. We represent both franchisors and franchisees in disputes arising from franchise agreements, territory conflicts, and operational disagreements.",
     situations: [
       "Franchise agreement termination disputes",
       "Disclosure document violations and fraud claims",
@@ -121,14 +121,14 @@ const practiceAreasData: Record<string, {
       "Evaluation of franchisor compliance with FTC rules",
       "Negotiation of dispute resolution",
       "Litigation of franchise disputes when necessary",
-      "Guidance on franchise relationship best practices",
+      "Practical guidance on franchise relationship matters",
     ],
   },
   "intellectual-property": {
     title: "Intellectual Property",
     icon: Lightbulb,
-    heroDescription: "Defending and enforcing intellectual property rights.",
-    overview: "Your intellectual property represents significant business value and competitive advantage. We help clients protect their innovations, brands, and creative works through aggressive enforcement and strategic defense.",
+    heroDescription: "Your IP represents real business value. We protect it.",
+    overview: "Intellectual property is often a company's most valuable asset and its primary competitive advantage. When someone infringes your rights, the harm is immediate and ongoing. We enforce IP rights through cease and desist actions, injunctive relief, and litigation.",
     situations: [
       "Trademark infringement and brand protection",
       "Trade secret misappropriation",
@@ -147,8 +147,8 @@ const practiceAreasData: Record<string, {
   "civil-rico": {
     title: "Civil RICO",
     icon: Scale,
-    heroDescription: "Complex litigation involving racketeering and fraud claims.",
-    overview: "Civil RICO (Racketeer Influenced and Corrupt Organizations) claims are among the most complex and high-stakes litigation matters. We have experience both prosecuting and defending these sophisticated fraud and racketeering cases.",
+    heroDescription: "Complex fraud and racketeering litigation.",
+    overview: "Civil RICO claims are among the most complex commercial disputes. The statute allows recovery of treble damages, which makes these cases high-stakes for both plaintiffs and defendants. We have experience prosecuting and defending RICO cases involving organized fraud, mail and wire fraud, and racketeering activity.",
     situations: [
       "Pattern of fraudulent business practices",
       "Organized schemes involving multiple defendants",
@@ -159,7 +159,7 @@ const practiceAreasData: Record<string, {
     approach: [
       "Thorough investigation of predicate acts and patterns",
       "Analysis of enterprise and racketeering activity elements",
-      "Strategic use of RICO's treble damages provisions",
+      "Use of RICO's treble damages provisions",
       "Defense against RICO claims and motions to dismiss",
       "Coordination with criminal defense counsel when needed",
     ],
@@ -167,28 +167,28 @@ const practiceAreasData: Record<string, {
   "fractional-general-counsel": {
     title: "Fractional General Counsel",
     icon: Clock,
-    heroDescription: "Affordable ongoing legal support for startups and small businesses.",
-    overview: "Not every business needs a full-time general counsel, but every business needs reliable legal guidance. Our Fractional General Counsel program provides startups and small businesses with dedicated attorney access at a fraction of the cost of in-house counsel.",
+    heroDescription: "Ongoing legal support at a fraction of the cost.",
+    overview: "Growing businesses need legal guidance all the time, not just during emergencies. A supplier contract arrives and needs review by Friday. An employee situation requires immediate attention. A potential partner wants to see your standard terms. You need someone who knows your business well enough to answer quickly and correctly. That is what this service provides.",
     situations: [
       "Startups needing consistent legal support without full-time overhead",
       "Small businesses requiring contract review and business guidance",
       "Growing companies preparing for investment or acquisition",
       "Businesses wanting proactive legal risk management",
-      "Companies needing a trusted legal advisor on retainer",
+      "Companies needing a legal team on retainer",
     ],
     approach: [
-      "Dedicated attorney who learns your business and industry",
+      "A dedicated attorney who learns your business and industry",
       "Regular check-ins and priority access when issues arise",
       "Contract review, drafting, and negotiation support",
-      "Strategic business and legal planning",
+      "Business and legal planning",
       "Coordination with specialized counsel when needed",
     ],
   },
   "trademarks": {
     title: "Trademarks",
     icon: Shield,
-    heroDescription: "Protecting your brand identity through strategic trademark counsel.",
-    overview: "Your brand is one of your most valuable business assets. We help founders and businesses protect their brand identity through trademark clearance, registration strategy, and enforcement—ensuring your marks are protected before problems arise.",
+    heroDescription: "Your brand is one of your most valuable business assets.",
+    overview: "We help founders and businesses protect their brand identity through trademark clearance, registration strategy, and enforcement. The best time to protect your marks is before problems arise, not after a competitor starts using your name.",
     situations: [
       "Launching a new brand or product name",
       "Expanding into new markets or product categories",
@@ -198,7 +198,7 @@ const practiceAreasData: Record<string, {
     ],
     approach: [
       "Comprehensive trademark clearance searches",
-      "Strategic registration timing and filing",
+      "Registration timing and filing strategy",
       "USPTO application prosecution and office action responses",
       "Cease and desist letters and infringement response",
       "Trademark licensing and assignment agreements",
@@ -207,8 +207,8 @@ const practiceAreasData: Record<string, {
   "startup-formation": {
     title: "Startup Formation",
     icon: Briefcase,
-    heroDescription: "Building the legal foundation for your new venture.",
-    overview: "Starting a business requires more than just a great idea—it requires a solid legal foundation. We help founders structure their companies properly from day one, avoiding costly mistakes that can derail growth or complicate future fundraising.",
+    heroDescription: "The legal foundation your company needs from day one.",
+    overview: "Starting a business requires more than a great idea. It requires a legal structure that supports growth, protects founders, and does not create problems when investors arrive. We help founders choose the right entity, allocate equity properly, and establish the governance documents their company will rely on.",
     situations: [
       "Forming a new company and choosing the right entity type",
       "Structuring equity among co-founders",
@@ -227,8 +227,8 @@ const practiceAreasData: Record<string, {
   "contracts-agreements": {
     title: "Contracts & Agreements",
     icon: FileText,
-    heroDescription: "Drafting and negotiating the agreements that power your business.",
-    overview: "Every business relationship is defined by its contracts. We help startups and growing companies draft, review, and negotiate the agreements that matter most—from customer contracts to vendor agreements to partnership deals.",
+    heroDescription: "The agreements that define your business relationships.",
+    overview: "Every business relationship is defined by its contracts. A few sentences of precision at the drafting stage can prevent years of litigation later. We help startups and growing companies draft, review, and negotiate the agreements that matter most.",
     situations: [
       "Entering into significant customer or vendor contracts",
       "Negotiating partnership or joint venture agreements",
@@ -241,7 +241,7 @@ const practiceAreasData: Record<string, {
       "Negotiation strategy and redlining support",
       "Risk identification and mitigation in proposed terms",
       "Template creation for repeatable deal structures",
-      "Contract dispute prevention through clear drafting",
+      "Clear drafting that prevents disputes",
     ],
   },
 };
@@ -252,7 +252,7 @@ const tiers = [
     hours: "4 hours",
     period: "per month",
     commitment: "3-month commitment",
-    description: "Ideal for startups needing consistent legal support as they grow.",
+    description: "For startups that need regular legal support as they grow.",
     features: [
       "4 hours of legal support monthly",
       "Contract review and drafting",
@@ -266,7 +266,7 @@ const tiers = [
     hours: "2 hours",
     period: "per month",
     commitment: "3-month commitment",
-    description: "Perfect for small businesses needing reliable legal guidance.",
+    description: "For small businesses that need reliable legal guidance on a regular basis.",
     features: [
       "2 hours of legal support monthly",
       "Contract review",
@@ -487,10 +487,10 @@ export default function PracticeAreaDetail() {
               transition={{ duration: 0.6, delay: 0.4 }}
             >
               <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-4">
-                Ready to Discuss Your {isFractionalGC ? "Legal Needs" : "Case"}?
+                Let's talk about your situation.
               </h2>
               <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
-                Schedule a consultation to discuss your situation. We'll provide an honest assessment of how we can help.
+                Tell us about your situation. We will give you an honest assessment and explain your options.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" className="shadow-lg shadow-primary/25" asChild>

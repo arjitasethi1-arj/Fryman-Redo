@@ -61,7 +61,7 @@ const attorneysData: Record<string, {
     linkedin: "https://www.linkedin.com/in/david-yeger-4a18345",
     bio: [
       "David Yeger is an experienced commercial litigator whose clients come to him for practical solutions to complex problems. David's experience runs the gamut from litigation involving real estate, contract and partnership disputes, bankruptcy, governmental agency proceedings, and business torts, to transactional real estate matters and corporate buyouts.",
-      "Whether advocating for creditors in bankruptcy, negotiating a business divorce, or protecting a minority partner's interests, David's clients rely on him as a trusted advisor, skilled negotiator, and diligent attorney.",
+      "Whether advocating for creditors in bankruptcy, negotiating a business divorce, or protecting a minority partner's interests, David's clients rely on him as a strategic counselor, skilled negotiator, and diligent attorney.",
     ],
     education: [
       "J.D., Fordham University School of Law, 2004",

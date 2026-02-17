@@ -16,7 +16,7 @@ export const blogPosts = [
   {
     slug: "legal-considerations-for-return-to-office-mandates",
     title: "Legal Considerations for Return-to-Office Mandates",
-    excerpt: "As companies navigate the post-pandemic workplace, return-to-office mandates raise important legal considerations that employers must address carefully.",
+    excerpt: "Return-to-office mandates raise important legal considerations that employers must address carefully. Here is what you need to know.",
     author: "Sarah Ratner",
     date: "Jan 21, 2026",
     category: "Employment",
@@ -32,7 +32,7 @@ export const blogPosts = [
   {
     slug: "the-co-founder-breakup-part-one",
     title: "The Co-Founder Breakup, Part One: Understanding Your Options Before You Act",
-    excerpt: "Every co-founder relationship begins with optimism. Then something changes. The vision diverges. Trust erodes. Here's how to navigate the separation deliberately.",
+    excerpt: "Every co-founder relationship begins with optimism. Then something changes. The vision diverges. Trust erodes. Here is how to handle the separation deliberately.",
     author: "David Fryman",
     date: "Jan 7, 2026",
     category: "Business Dissolution",
@@ -48,7 +48,7 @@ export const blogPosts = [
   {
     slug: "co-founder-breakup-playbook",
     title: "The Co-Founder Breakup Playbook: Legal Steps When a Business Partnership Ends",
-    excerpt: "A practical guide to the legal steps required when navigating the end of a business partnership.",
+    excerpt: "A practical guide to the legal steps required when a business partnership ends.",
     author: "David Fryman",
     date: "Dec 23, 2025",
     category: "Business Dissolution",

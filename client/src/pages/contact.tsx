@@ -166,7 +166,7 @@ export default function Contact() {
                   Contact Us
                 </h1>
                 <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-                  Ready to discuss your situation? We're here to help.
+                  Tell us about your situation. We will listen, give you an honest assessment, and explain your options.
                 </p>
               </motion.div>
               
@@ -180,7 +180,7 @@ export default function Contact() {
                     Get in Touch
                   </h2>
                   <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
-                    Contact us to schedule a consultation. We'll listen carefully and give you an honest assessment of how we can help.
+                    We respond quickly. If you prefer, schedule a call directly at a time that works for you.
                   </p>
                   
                   <div className="space-y-6">
@@ -217,7 +217,7 @@ export default function Contact() {
                   </div>
                   
                   <div className="mt-10 p-6 bg-muted/50 rounded-xl">
-                    <p className="font-semibold text-foreground mb-2">Prefer to schedule directly?</p>
+                    <p className="font-semibold text-foreground mb-2">Schedule a call directly.</p>
                     <p className="text-muted-foreground mb-4">Book a call at a time that works for you.</p>
                     <Button asChild className="shadow-lg shadow-primary/25">
                       <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">

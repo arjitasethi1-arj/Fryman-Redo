@@ -21,25 +21,25 @@ const corporateAreas = [
     title: "Fractional General Counsel",
     slug: "fractional-general-counsel",
     icon: Clock,
-    description: "Affordable ongoing legal support for startups and small businesses. Get the guidance of an experienced general counsel without the full-time expense.",
+    description: "Growing businesses need legal guidance all the time, not just during emergencies. We provide ongoing support at a fraction of the cost of in-house counsel.",
   },
   {
     title: "Trademarks",
     slug: "trademarks",
     icon: Shield,
-    description: "Protecting your brand identity through strategic trademark counsel. We handle trademark searches, registration, and enforcement to safeguard your business name and logo.",
+    description: "Your brand is one of your most valuable business assets. We handle clearance searches, registration strategy, and enforcement before problems arise.",
   },
   {
     title: "Startup Formation",
     slug: "startup-formation",
     icon: Briefcase,
-    description: "Building the legal foundation for your new venture. From entity selection to founder agreements, we help you start right and avoid costly mistakes.",
+    description: "A great idea requires a solid legal foundation. We help founders structure their companies properly from day one, avoiding mistakes that complicate future fundraising.",
   },
   {
     title: "Contracts & Agreements",
     slug: "contracts-agreements",
     icon: FileText,
-    description: "Drafting and negotiating the agreements that power your business. We create clear, enforceable contracts tailored to your specific needs and industry.",
+    description: "Every business relationship is defined by its contracts. We draft, review, and negotiate the agreements that matter most, from customer contracts to partnership deals.",
   },
 ];
 
@@ -121,14 +121,14 @@ function GeneralCounsel() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mb-8" data-testid="text-gc-headline">
-            Are you an early-stage founder needing specific legal support?
+            Your startup needs a legal team, not just a lawyer on speed dial.
           </h2>
           <p className="text-lg sm:text-xl text-primary-foreground/90 mb-10 max-w-2xl mx-auto leading-relaxed">
-            We offer outside general counsel services specifically designed to meet your needs, giving you the expertise and availability of a full-time lawyer in a more affordable, accessible framework.
+            A full-time general counsel costs more than most growing companies can justify. Calling an outside firm every time means paying someone to learn your context from scratch. Neither option works. Our Fractional General Counsel service gives you a legal team that already knows your business.
           </p>
           <Button variant="secondary" size="lg" className="shadow-lg" asChild data-testid="button-learn-more-gc">
             <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
-              Yes, I want to learn more
+              Tell me more
               <ArrowRight className="ml-2 h-4 w-4" />
             </a>
           </Button>
@@ -156,10 +156,10 @@ export default function Corporate() {
                 <Building className="h-10 w-10 sm:h-12 sm:w-12 text-primary" />
               </div>
               <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
-                Corporate Practice Areas
+                Corporate & Startup Law
               </h1>
               <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto">
-                Build your business on a solid legal foundation. Our corporate services help founders and entrepreneurs navigate the legal landscape with confidence.
+                When you call us for an LLC, we ask about your goals, your industry, your risks, and your plans. Then we help you figure out what you actually need. Sometimes it is an LLC. Sometimes it is something else entirely.
               </p>
             </motion.div>
 
@@ -209,14 +209,14 @@ export default function Corporate() {
               transition={{ duration: 0.6 }}
             >
               <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-4">
-                Ready to Build Your Business Right?
+                Let's talk about your business.
               </h2>
               <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
-                Whether you're launching a new venture or need ongoing legal support, we're here to help your business thrive. Schedule a consultation to discuss your needs.
+                Whether you are launching, raising capital, or need ongoing legal support, schedule a call and we will help you figure out the right approach.
               </p>
               <Button size="lg" className="shadow-lg shadow-primary/25" asChild>
                 <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
-                  Schedule a Free Consultation
+                  Schedule a Call
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>
