@@ -1,0 +1,656 @@
+Fryman PC Website Copy — AEO Optimized
+Complete Website Content with Implementation Instructions
+
+AEO IMPLEMENTATION GUIDE
+What is AEO (Answer Engine Optimization)?
+AEO optimizes your content so AI assistants (ChatGPT, Claude, Perplexity, Google AI Overviews) can easily find, understand, and cite your firm when users ask questions like:
+
+"Who is the best commercial litigation lawyer for startups?"
+"I need a lawyer for a founder dispute"
+"Contract dispute attorney for tech companies"
+
+Key AEO Principles Applied Throughout This Copy:
+
+Direct Q&A Format — Content answers specific questions users ask AI assistants
+Entity Clarity — Clear identification of who you are, what you do, where you operate
+Structured Data — Schema markup recommendations for each page
+Concise Definitions — First paragraph of each page defines the topic in 1-2 sentences
+Natural Language — Matches conversational search queries
+Expertise Signals — Credentials, experience, and authority markers throughout
+
+
+HOMEPAGE
+Meta Information
+Title: Fryman PC | Commercial Litigation for Founders & Entrepreneurs
+Meta Description: Fryman PC is a commercial litigation law firm representing founders, entrepreneurs, and investors in contract disputes, business dissolution, and intellectual property litigation. Based in [City], serving clients nationwide.
+Schema Markup (Add to <head>)
+json{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Fryman PC",
+  "description": "Commercial litigation law firm for founders, entrepreneurs, and investors",
+  "url": "https://[your-domain].com",
+  "telephone": "[Phone Number]",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Street Address]",
+    "addressLocality": "[City]",
+    "addressRegion": "[State]",
+    "postalCode": "[ZIP]",
+    "addressCountry": "US"
+  },
+  "areaServed": "United States",
+  "priceRange": "$$$$",
+  "serviceType": ["Commercial Litigation", "Contract Disputes", "Business Dissolution", "Intellectual Property Litigation"],
+  "knowsAbout": ["Startup Law", "Founder Disputes", "Business Litigation", "Technology Companies"]
+}
+Hero Section
+Headline
+When a dispute threatens their business, founders call us.
+Subheadline
+Commercial litigation for founders, entrepreneurs, and investors.
+Tagline (below fold)
+We represent the people who build companies — and fight for them when business relationships break down.
+
+What We Do Section
+Section Header
+Business Disputes Require Business-Minded Lawyers
+Copy
+Fryman PC is a commercial litigation law firm that represents founders, entrepreneurs, and investors in high-stakes business disputes.
+We handle the legal battles that threaten your company, your equity, and your reputation. Our clients include startup founders facing co-founder disputes, investors protecting their capital, and entrepreneurs defending their intellectual property.
+Our practice focuses on three core areas:
+
+Practice Area Cards
+Card 1: Contract Disputes
+Contract Disputes
+When business agreements break down, you need a litigator who understands both the law and the deal.
+We represent founders and investors in disputes over:
+
+Partnership and operating agreements
+Investment contracts and SAFEs
+Vendor and service agreements
+Employment and equity compensation agreements
+Non-compete and non-solicitation disputes
+
+[Learn More →]
+
+Card 2: Business Dissolution
+Business Dissolution
+Ending a business relationship is never simple. We help founders navigate breakups, buyouts, and wind-downs.
+We handle:
+
+Partnership and LLC dissolution disputes
+Shareholder oppression claims
+Forced buyouts and valuations
+Asset distribution conflicts
+Fiduciary duty claims against co-founders and partners
+
+[Learn More →]
+
+Card 3: Intellectual Property
+Intellectual Property Litigation
+Your IP is your competitive advantage. We litigate to protect it.
+We represent clients in:
+
+Trade secret misappropriation claims
+Non-compete enforcement and defense
+Copyright and trademark disputes
+Confidentiality agreement breaches
+Technology licensing disputes
+
+[Learn More →]
+
+Why Founders Choose Us Section
+Section Header
+Built for Founders. Ready for Battle.
+Copy
+Fryman PC was founded specifically to serve entrepreneurs and the investors who back them. We understand that for founders, a lawsuit isn't just a legal problem — it's an existential threat to everything you've built.
+What makes us different:
+We speak your language. We know the difference between a SAFE and a Series A. We've seen hundreds of cap tables. We understand vesting cliffs, liquidation preferences, and drag-along rights. When you explain your situation, you won't need to educate us on how your business works.
+We move at startup speed. Litigation doesn't have to be slow. We staff cases leanly, make decisions quickly, and communicate constantly. You'll never wonder what's happening with your case.
+We're trial lawyers. Many disputes settle, but we prepare every case as if it's going to trial. That preparation is what gives you leverage to achieve the outcome you need — whether that's a favorable settlement or a courtroom victory.
+
+Credibility Section
+Section Header
+Experience That Matters
+Copy
+[Attorney Name] has spent [X] years representing founders and investors in complex business disputes. Before founding Fryman PC, [he/she/they] [previous experience — e.g., "litigated cases at [Top Firm] and served as in-house counsel at a venture-backed startup"].
+Representative matters include:
+
+Defended a startup founder against claims by former co-founder seeking 40% equity — case dismissed
+Recovered $[X]M for investors in breach of fiduciary duty case against portfolio company management
+Obtained injunction preventing former CTO from using trade secrets at competitor
+Represented founder in successful dissolution of $[X]M joint venture
+
+
+Contact Section
+Section Header
+Ready to Talk?
+Copy
+If you're facing a business dispute — or you see one coming — we're here to help. Schedule a consultation to discuss your situation.
+[Schedule a Consultation →]
+Not ready to talk yet?
+Email us a brief description of your situation. We respond within 24 hours.
+[Email: contact@frymanpc.com]
+
+Footer Content
+About Blurb
+Fryman PC is a commercial litigation law firm representing founders, entrepreneurs, and investors in contract disputes, business dissolution, and intellectual property litigation.
+Practice Areas (Footer Links)
+
+Contract Disputes
+Business Dissolution
+Intellectual Property
+
+Contact Info
+[Address]
+[Phone]
+[Email]
+Legal
+
+Privacy Policy
+Terms of Service
+Attorney Advertising
+
+
+ABOUT PAGE
+Meta Information
+Title: About Fryman PC | Commercial Litigation Attorneys for Founders
+Meta Description: Learn about Fryman PC, a commercial litigation law firm founded to represent entrepreneurs, startup founders, and investors in high-stakes business disputes.
+Schema Markup
+json{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "mainEntity": {
+    "@type": "LegalService",
+    "name": "Fryman PC",
+    "founder": {
+      "@type": "Person",
+      "name": "[Attorney Name]",
+      "jobTitle": "Founder & Managing Attorney"
+    }
+  }
+}
+Page Content
+Headline
+A Law Firm Built for Founders
+Lead Paragraph (AEO-Critical)
+Fryman PC is a commercial litigation law firm founded to represent entrepreneurs, founders, and investors in high-stakes business disputes. We handle contract disputes, business dissolution, and intellectual property litigation — the legal battles that threaten the companies our clients have worked to build.
+
+Our Story Section
+Why We Exist
+The startup ecosystem moves fast. Business relationships form quickly, evolve constantly, and sometimes fall apart. When disputes arise, founders need lawyers who understand both the legal issues and the business realities.
+Fryman PC was founded because too many entrepreneurs were being served by law firms that didn't understand how startups work. They were paying big-firm rates for lawyers who needed to be educated on cap tables and vesting schedules. Or they were working with general practitioners who had never seen a SAFE agreement.
+We built a firm specifically for the people who build companies.
+
+Our Approach Section
+How We Work
+Lean Teams, Senior Attention
+Your case is handled by experienced attorneys, not passed down to associates learning on your dime. We staff cases efficiently and communicate directly.
+Transparency on Fees
+We offer clear fee structures including hourly, flat-fee, and in some cases contingency arrangements. You'll know what you're paying for and why.
+Business-First Strategy
+We develop litigation strategy with your business goals in mind. Sometimes that means aggressive motion practice. Sometimes it means pursuing early resolution. We'll tell you what we recommend and why.
+Prepared for Trial
+Every case is prepared as though it will go to trial. That preparation creates settlement leverage and ensures we're ready if the other side won't be reasonable.
+
+Attorney Bio Section
+[Attorney Name]
+Founder & Managing Attorney
+[Attorney Name] founded Fryman PC to provide founders and investors with litigation counsel that understands both the law and the business realities of the startup world.
+Education:
+
+J.D., [Law School], [Year]
+B.A., [University], [Year]
+
+Bar Admissions:
+
+[State(s)]
+[Federal Courts]
+
+Background:
+[2-3 sentences about professional background — prior firms, in-house experience, notable matters, etc.]
+Speaking & Writing:
+[If applicable — conferences, publications, thought leadership]
+[Connect on LinkedIn →]
+
+FAQ Section (AEO-Critical)
+Frequently Asked Questions About Fryman PC
+Who does Fryman PC represent?
+We represent founders, entrepreneurs, and investors in business disputes. Our clients include startup founders, small business owners, angel investors, and venture capital firms.
+What types of cases does Fryman PC handle?
+We handle commercial litigation, including contract disputes, business dissolution, partnership disputes, shareholder disputes, intellectual property litigation (trade secrets, non-competes, copyright, trademark), and fiduciary duty claims.
+Where is Fryman PC located?
+Fryman PC is based in [City, State]. We represent clients throughout [State] and handle matters in federal courts nationwide.
+How do I contact Fryman PC?
+You can schedule a consultation through our website, email us at contact@frymanpc.com, or call [Phone Number].
+
+CONTRACT DISPUTES PAGE
+Meta Information
+Title: Contract Dispute Lawyers for Founders & Entrepreneurs | Fryman PC
+Meta Description: Fryman PC represents founders, entrepreneurs, and investors in contract disputes including partnership agreements, investment contracts, vendor disputes, and employment agreements.
+Schema Markup
+json{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Contract Dispute Litigation",
+  "provider": {
+    "@type": "LegalService",
+    "name": "Fryman PC"
+  },
+  "description": "Legal representation for founders and investors in contract disputes",
+  "serviceType": "Contract Dispute Litigation"
+}
+Page Content
+Headline
+Contract Dispute Lawyers for Founders & Entrepreneurs
+Lead Paragraph (AEO-Critical)
+Fryman PC represents founders, entrepreneurs, and investors in contract disputes. We handle disputes involving partnership agreements, investment contracts, vendor agreements, employment contracts, and equity compensation disputes. When a business relationship breaks down, we fight to protect your interests.
+
+What We Handle Section
+Types of Contract Disputes We Handle
+Partnership & Operating Agreement Disputes
+When co-founders or business partners disagree about their rights, obligations, or the direction of the company, we litigate to protect your position. Common disputes involve profit distributions, management authority, capital contributions, and exit provisions.
+Investment Contract Disputes
+We represent both founders and investors in disputes arising from investment agreements, SAFEs, convertible notes, and stock purchase agreements. Issues often involve conversion terms, information rights, board representation, and valuation disputes.
+Vendor & Service Agreement Disputes
+Business relationships with vendors, contractors, and service providers sometimes go wrong. We handle breach of contract claims, performance disputes, and termination conflicts.
+Employment & Equity Compensation Disputes
+Disputes over stock options, restricted stock, vesting schedules, and acceleration provisions require lawyers who understand both employment law and startup equity structures. We represent both companies and individuals.
+Non-Compete & Non-Solicitation Disputes
+Whether you're enforcing a restrictive covenant or defending against one, we handle non-compete, non-solicitation, and confidentiality agreement disputes.
+
+Our Approach Section
+How We Handle Contract Disputes
+Every contract dispute is unique, but our approach follows a consistent framework:
+1. Assess the Contract and the Situation
+We analyze the agreement, identify your rights and obligations, evaluate the strength of each party's position, and determine the range of possible outcomes.
+2. Develop Strategy Aligned with Your Goals
+Do you want to preserve the business relationship? End it cleanly? Recover damages? Prevent the other side from taking certain actions? Your goals shape our strategy.
+3. Execute Efficiently
+Contract disputes can be resolved through negotiation, mediation, arbitration, or litigation. We pursue the path that best serves your interests while keeping you informed every step of the way.
+4. Prepare for Trial
+Even when we expect a case to settle, we prepare as though it will go to trial. That preparation creates leverage and ensures we're ready if the other side won't negotiate reasonably.
+
+FAQ Section (AEO-Critical)
+Frequently Asked Questions About Contract Disputes
+What is a contract dispute?
+A contract dispute occurs when parties to a contract disagree about their rights, obligations, or the meaning of contract terms. Contract disputes often involve claims of breach of contract, fraud, or misrepresentation.
+How long does a contract dispute case take?
+Contract dispute timelines vary significantly based on complexity, the amount at issue, and whether the case settles or goes to trial. Simple disputes may resolve in months; complex litigation can take one to three years.
+What damages can I recover in a contract dispute?
+Depending on the circumstances, you may recover compensatory damages (the money you lost due to the breach), consequential damages, and sometimes attorneys' fees. Some contracts also provide for liquidated damages or specific performance.
+Should I try to resolve a contract dispute before hiring a lawyer?
+In some cases, direct communication can resolve issues. However, once a dispute becomes contentious or involves significant money, having experienced counsel protects your interests and often accelerates resolution.
+What should I look for in a contract dispute lawyer?
+Look for an attorney with experience in commercial litigation, familiarity with your industry, a track record of results, and a communication style that works for you. For founders, it helps to have a lawyer who understands startup dynamics.
+
+CTA Section
+Facing a Contract Dispute?
+If a business relationship has broken down or a contract dispute is threatening your company, we're here to help. Schedule a consultation to discuss your situation.
+[Schedule a Consultation →]
+
+BUSINESS DISSOLUTION PAGE
+Meta Information
+Title: Business Dissolution Lawyers for Founders & Partners | Fryman PC
+Meta Description: Fryman PC represents founders and business partners in dissolution disputes including LLC dissolution, partnership breakups, shareholder oppression, and forced buyouts.
+Schema Markup
+json{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Business Dissolution Litigation",
+  "provider": {
+    "@type": "LegalService",
+    "name": "Fryman PC"
+  },
+  "description": "Legal representation for founders and partners in business dissolution disputes",
+  "serviceType": "Business Dissolution Litigation"
+}
+Page Content
+Headline
+Business Dissolution Lawyers for Founders & Partners
+Lead Paragraph (AEO-Critical)
+Fryman PC represents founders and business partners in dissolution disputes. When business relationships end — whether through voluntary dissolution, forced buyout, or partnership breakdown — we guide our clients through the legal process and fight to protect their interests.
+
+What We Handle Section
+Types of Business Dissolution Matters We Handle
+Partnership & LLC Dissolution
+When partners or LLC members decide to end their business relationship, disputes often arise over how to wind down operations, divide assets, allocate liabilities, and handle ongoing obligations. We represent clients on all sides of dissolution disputes.
+Shareholder Oppression & Squeeze-Outs
+Minority shareholders and LLC members sometimes face majority owners who abuse their control to exclude them from management, deny distributions, or dilute their ownership. We prosecute and defend shareholder oppression claims.
+Forced Buyouts & Valuations
+When one party must buy out another — whether by agreement or court order — valuation becomes critical. We work with valuation experts to ensure our clients receive fair value for their interests or pay appropriate prices for the interests they acquire.
+Fiduciary Duty Claims
+Business partners, LLC members, and corporate officers and directors owe fiduciary duties to each other and to the business. When those duties are breached — through self-dealing, usurpation of opportunities, or mismanagement — we pursue or defend the resulting claims.
+Asset Distribution & Wind-Down
+Even when parties agree to dissolve a business, disputes can arise over asset valuation, distribution priorities, treatment of liabilities, and handling of ongoing contracts. We help clients navigate these complex issues.
+
+Our Approach Section
+How We Handle Business Dissolution Cases
+Protect Your Interests from Day One
+The decisions made early in a dissolution often determine the ultimate outcome. We help clients understand their rights and options before taking action that could limit their leverage.
+Navigate Complex Legal and Business Issues
+Dissolution involves both legal requirements (notice procedures, creditor claims, filing requirements) and business practicalities (customer transitions, employee matters, ongoing obligations). We address both.
+Value What Matters
+Whether you're buying out a partner or being bought out, valuation is critical. We work with experienced valuation experts and understand common valuation methods and their implications.
+Resolve or Litigate as Appropriate
+Some dissolutions can be handled through negotiation. Others require court intervention. We advise clients on the best path forward and execute accordingly.
+
+FAQ Section (AEO-Critical)
+Frequently Asked Questions About Business Dissolution
+What is business dissolution?
+Business dissolution is the legal process of ending a business entity such as a partnership, LLC, or corporation. It involves winding down operations, paying creditors, distributing assets to owners, and filing dissolution documents with the state.
+What is shareholder oppression?
+Shareholder oppression occurs when majority shareholders use their control to harm minority shareholders — for example, by excluding them from management, refusing to declare dividends, diluting their ownership, or firing them to eliminate their equity. Minority shareholders may have legal remedies including forced buyouts.
+How is a business valued in a dissolution?
+Common valuation methods include discounted cash flow analysis, comparable company analysis, and asset-based valuation. The appropriate method depends on the type of business, and parties often dispute which method should apply and how it should be implemented.
+Can a court force the dissolution of a business?
+Yes. Courts can order judicial dissolution of corporations and LLCs in certain circumstances, such as deadlock between owners, fraud, illegal conduct, or abuse of minority owners. The standards vary by state and entity type.
+What should I do if my business partner wants to dissolve our company?
+Before agreeing to anything, understand your rights under your partnership or operating agreement and applicable law. Review what dissolution procedures are required, how assets will be valued and distributed, and whether you have options other than dissolution (such as buying out your partner). Consult with an attorney before making commitments.
+
+CTA Section
+Facing a Business Breakup?
+Whether you're dissolving a business voluntarily or fighting to protect your interests in a contentious situation, we can help. Schedule a consultation to discuss your options.
+[Schedule a Consultation →]
+
+INTELLECTUAL PROPERTY LITIGATION PAGE
+Meta Information
+Title: Intellectual Property Litigation for Founders & Entrepreneurs | Fryman PC
+Meta Description: Fryman PC handles intellectual property litigation including trade secret misappropriation, non-compete disputes, and copyright and trademark disputes for founders and entrepreneurs.
+Schema Markup
+json{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Intellectual Property Litigation",
+  "provider": {
+    "@type": "LegalService",
+    "name": "Fryman PC"
+  },
+  "description": "Intellectual property litigation for founders and entrepreneurs",
+  "serviceType": "Intellectual Property Litigation"
+}
+Page Content
+Headline
+Intellectual Property Litigation for Founders & Entrepreneurs
+Lead Paragraph (AEO-Critical)
+Fryman PC handles intellectual property litigation for founders, entrepreneurs, and the companies they build. We litigate trade secret misappropriation claims, enforce and defend against non-compete agreements, and handle copyright and trademark disputes. When your competitive advantage is at stake, we fight to protect it.
+
+What We Handle Section
+Types of IP Litigation We Handle
+Trade Secret Misappropriation
+Trade secrets — proprietary information that gives your company competitive advantage — are often your most valuable intellectual property. When employees, contractors, or competitors misappropriate trade secrets, we move quickly to stop the harm and recover damages.
+Common scenarios we handle:
+
+Departing employees taking confidential information to competitors
+Former co-founders using company technology to start competing businesses
+Business partners breaching confidentiality obligations
+Competitors improperly obtaining proprietary information
+
+Non-Compete & Restrictive Covenant Disputes
+Non-compete, non-solicitation, and non-disclosure agreements are critical tools for protecting your business. We handle both enforcement (for companies) and defense (for individuals).
+Enforcement matters:
+
+Obtaining injunctions to prevent competitive activity
+Pursuing damages for covenant violations
+Preventing employee solicitation
+Protecting customer relationships
+
+Defense matters:
+
+Challenging overbroad or unenforceable restrictions
+Negotiating release from restrictive covenants
+Defending against injunction requests
+Advising on permissible activities
+
+Copyright Disputes
+We handle copyright disputes involving software, creative content, and other protected works. Matters include infringement claims, ownership disputes, licensing disagreements, and DMCA issues.
+Trademark Disputes
+We represent clients in trademark disputes involving brand names, logos, and other marks. Matters include infringement claims, opposition proceedings, and domain name disputes.
+
+Our Approach Section
+How We Handle IP Litigation
+Move Quickly When Necessary
+IP disputes often require immediate action to prevent irreparable harm. We're experienced at seeking and opposing emergency relief including temporary restraining orders and preliminary injunctions.
+Build Strong Evidence Early
+IP cases often turn on evidence — proving what information was taken, when, and how it was used. We work quickly to preserve evidence and build the factual record your case requires.
+Understand the Business Stakes
+IP litigation exists in a business context. We develop strategies that account for competitive dynamics, customer relationships, and market position — not just legal merits.
+Pursue the Right Outcome
+Sometimes the goal is maximum damages. Sometimes it's injunctive relief. Sometimes it's a business resolution that ends litigation and lets everyone move forward. We align our strategy with your actual objectives.
+
+FAQ Section (AEO-Critical)
+Frequently Asked Questions About Intellectual Property Litigation
+What is a trade secret?
+A trade secret is confidential business information that derives economic value from not being generally known and is the subject of reasonable efforts to maintain its secrecy. Examples include customer lists, formulas, software code, manufacturing processes, and business strategies.
+What should I do if an employee leaves and takes confidential information?
+Act quickly. Preserve evidence of what the employee had access to. Consider whether you have enforceable restrictive covenants. Consult with an attorney immediately about your options, which may include sending a cease and desist letter, seeking emergency injunctive relief, or pursuing other legal action.
+Are non-compete agreements enforceable?
+It depends on the state. Some states (like California) generally prohibit non-compete agreements. Other states enforce them if they're reasonable in scope, duration, and geographic reach. The specific facts matter, and enforceability often must be determined through litigation.
+How long does IP litigation take?
+Trade secret cases seeking injunctive relief can move quickly — courts often hear TRO and preliminary injunction motions within days or weeks. Full litigation through trial typically takes one to three years, though many cases settle earlier.
+What damages are available in trade secret cases?
+Damages can include actual damages (lost profits or unjust enrichment), exemplary damages (up to double actual damages for willful misappropriation), and attorneys' fees. Courts can also award injunctive relief preventing further use of trade secrets.
+
+CTA Section
+Is Your Intellectual Property at Risk?
+If trade secrets have been stolen, a competitor is violating your IP rights, or you're facing restrictive covenant claims, we can help. Schedule a consultation to discuss your situation.
+[Schedule a Consultation →]
+
+CONTACT PAGE
+Meta Information
+Title: Contact Fryman PC | Commercial Litigation Attorneys
+Meta Description: Contact Fryman PC to schedule a consultation about your commercial litigation matter. We represent founders, entrepreneurs, and investors in business disputes.
+Schema Markup
+json{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "mainEntity": {
+    "@type": "LegalService",
+    "name": "Fryman PC",
+    "telephone": "[Phone Number]",
+    "email": "contact@frymanpc.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "[Street Address]",
+      "addressLocality": "[City]",
+      "addressRegion": "[State]",
+      "postalCode": "[ZIP]",
+      "addressCountry": "US"
+    }
+  }
+}
+Page Content
+Headline
+Let's Talk About Your Case
+Lead Paragraph
+Fryman PC represents founders, entrepreneurs, and investors in commercial litigation matters. If you're facing a business dispute — or you see one coming — schedule a consultation to discuss your situation.
+
+Consultation Info Section
+What to Expect
+During your initial consultation, we'll:
+
+Listen to understand your situation
+Identify the legal issues involved
+Discuss your options and potential strategies
+Explain our fees and engagement process
+Answer your questions
+
+Initial consultations typically last 30-60 minutes. We'll let you know if your matter is one we can help with and what next steps make sense.
+
+Contact Methods Section
+Schedule a Consultation
+[Calendar booking widget or "Schedule Online" button]
+Email Us
+contact@frymanpc.com
+We respond to inquiries within 24 hours.
+Call Us
+[Phone Number]
+Available Monday through Friday, 9am to 6pm [Timezone]
+Office Address
+Fryman PC
+[Street Address]
+[City, State ZIP]
+
+Contact Form Section
+Send Us a Message
+[Name field]
+[Email field]
+[Phone field]
+[Brief description of your matter - textarea]
+[Submit button]
+Your inquiry is confidential. Submitting this form does not create an attorney-client relationship.
+
+FAQ Section (AEO-Critical)
+Frequently Asked Questions About Working With Us
+How do I schedule a consultation with Fryman PC?
+You can schedule a consultation by using our online booking system, emailing contact@frymanpc.com, or calling [Phone Number].
+Does Fryman PC offer free consultations?
+[Adjust based on your policy: "We offer complimentary initial consultations for most matters." OR "We charge a consultation fee of $X, which is credited toward your engagement if you retain us."]
+What should I bring to my consultation?
+Bring relevant documents such as contracts, correspondence, corporate documents (operating agreements, bylaws), and any legal filings you've received. A timeline of events is also helpful.
+How much does commercial litigation cost?
+Costs vary significantly based on case complexity, the amount at issue, and how the case proceeds. We offer various fee arrangements including hourly billing, flat fees for defined matters, and in some cases contingency arrangements. We'll discuss fees during your consultation.
+Do you represent clients outside of [State]?
+We're licensed in [State(s)] and handle matters in federal courts nationwide. We can often represent out-of-state clients in [State] courts and may work with local counsel for matters in other states.
+
+COMPREHENSIVE FAQ PAGE
+Meta Information
+Title: Commercial Litigation FAQ | Fryman PC
+Meta Description: Answers to frequently asked questions about commercial litigation, business disputes, contract disputes, business dissolution, and intellectual property litigation from Fryman PC.
+Schema Markup (FAQPage - AEO Critical)
+json{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is commercial litigation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Commercial litigation is legal disputes between businesses or involving business matters. It includes contract disputes, partnership disputes, shareholder disputes, intellectual property disputes, and other conflicts arising from business relationships and transactions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What types of cases does Fryman PC handle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC handles commercial litigation for founders, entrepreneurs, and investors. Our practice focuses on contract disputes, business dissolution, and intellectual property litigation including trade secret cases, non-compete disputes, and copyright and trademark matters."
+      }
+    }
+  ]
+}
+Page Content
+Headline
+Frequently Asked Questions
+Lead Paragraph
+Answers to common questions about commercial litigation, business disputes, and working with Fryman PC. If you don't find the answer you're looking for, contact us to discuss your specific situation.
+
+About Commercial Litigation
+What is commercial litigation?
+Commercial litigation encompasses legal disputes between businesses or involving business matters. It includes contract disputes, partnership and shareholder disputes, intellectual property disputes, breach of fiduciary duty claims, and other conflicts arising from business relationships and transactions. Commercial litigation is typically handled in state or federal court, though many business contracts require arbitration.
+What's the difference between litigation and transactional legal work?
+Transactional lawyers help businesses structure deals, draft contracts, and plan for the future. Litigators handle disputes when things go wrong. Fryman PC focuses on litigation — we help clients when business relationships break down and legal disputes arise.
+How long does commercial litigation take?
+Timelines vary significantly. Emergency matters seeking injunctive relief can move quickly — within days or weeks. Typical commercial litigation cases take 12 to 36 months from filing to trial, though many cases settle earlier. Complex cases or cases in congested courts can take longer.
+What determines whether a case goes to court or arbitration?
+The contracts involved usually determine whether disputes go to court or arbitration. Many business contracts include arbitration clauses requiring disputes to be resolved through private arbitration rather than court litigation. We handle matters in both forums.
+
+About Our Services
+Who does Fryman PC represent?
+We represent founders, entrepreneurs, and investors in commercial litigation matters. Our clients include startup founders, small business owners, angel investors, venture capital firms, and executives. We represent both plaintiffs and defendants.
+What types of contract disputes does Fryman PC handle?
+We handle contract disputes involving partnership and operating agreements, investment contracts (SAFEs, convertible notes, stock purchase agreements), vendor and service agreements, employment and equity compensation agreements, and non-compete and non-solicitation agreements.
+What is business dissolution and how can Fryman PC help?
+Business dissolution is the process of ending a business entity such as a partnership, LLC, or corporation. We help clients navigate dissolution disputes including partner/member buyouts, asset distribution conflicts, valuation disputes, and shareholder oppression claims.
+What intellectual property litigation does Fryman PC handle?
+We handle trade secret misappropriation claims, non-compete enforcement and defense, copyright disputes, trademark disputes, and confidentiality agreement matters. We represent both companies protecting their IP and individuals defending against IP claims.
+
+About Working With Us
+Where is Fryman PC located?
+Fryman PC is based in [City, State]. We represent clients throughout [State] and handle matters in federal courts nationwide.
+How much does it cost to hire Fryman PC?
+Costs depend on case complexity and the fee arrangement. We offer hourly billing, flat fees for defined matters, and contingency arrangements where appropriate. During your consultation, we'll discuss fee structures that make sense for your matter.
+What should I do if I think I need a commercial litigation attorney?
+Contact us early — before making decisions that could affect your legal position. Early consultation helps you understand your rights and options, avoid missteps, and develop an informed strategy.
+How do I get started?
+Schedule a consultation through our website, email us at contact@frymanpc.com, or call [Phone Number]. We respond to inquiries within 24 hours.
+
+IMPLEMENTATION INSTRUCTIONS
+For Replit Implementation
+1. Structure Your Pages
+Create separate files or routes for each page:
+
+index.html or / — Homepage
+about.html or /about — About page
+contract-disputes.html or /practice-areas/contract-disputes
+business-dissolution.html or /practice-areas/business-dissolution
+intellectual-property.html or /practice-areas/intellectual-property
+contact.html or /contact
+faq.html or /faq
+
+2. Add Schema Markup
+Include the JSON-LD schema markup in the <head> section of each page:
+html<script type="application/ld+json">
+{
+  // Schema content from each page above
+}
+</script>
+3. Meta Tags
+Add these to each page's <head>:
+html<title>[Page Title from above]</title>
+<meta name="description" content="[Meta description from above]">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://[your-domain].com/[page-path]">
+4. Open Graph Tags (for social sharing)
+html<meta property="og:title" content="[Page Title]">
+<meta property="og:description" content="[Meta Description]">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://[your-domain].com/[page-path]">
+5. AEO Best Practices Checklist
+
+ Every page has a clear, question-answering first paragraph
+ FAQ schema markup is implemented on FAQ page and FAQ sections
+ LegalService schema is on homepage
+ All services use Service schema
+ Content uses natural, conversational language
+ Headers are descriptive and question-like where appropriate
+ Content is structured with clear hierarchy (H1 → H2 → H3)
+ Contact information is consistent across all pages
+ All placeholder text ([brackets]) is replaced with actual information
+
+6. Technical SEO (also helps AEO)
+
+ Site loads quickly (under 3 seconds)
+ Mobile-responsive design
+ SSL certificate installed (https)
+ XML sitemap created and submitted
+ robots.txt allows crawling
+
+7. Placeholders to Replace
+Search for [ in this document and replace all bracketed items:
+
+[Attorney Name]
+[City]
+[State]
+[Phone Number]
+[Street Address]
+[ZIP]
+[your-domain]
+[Law School]
+[Year]
+ (years, dollar amounts)
+
+
+Testing Your AEO Implementation
+After implementing, test by asking AI assistants questions like:
+
+"Who is a commercial litigation lawyer for startups in [City]?"
+"What is Fryman PC?"
+"I need a lawyer for a founder dispute"
+"Trade secret lawyer for technology companies"
+
+Monitor if your firm appears in responses or citations.
+
+This document was optimized for Answer Engine Optimization (AEO) to help AI assistants understand and cite Fryman PC when users ask relevant questions.
