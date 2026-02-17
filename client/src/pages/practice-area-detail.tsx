@@ -447,8 +447,11 @@ export default function PracticeAreaDetail() {
               <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-6">
                 {area.title}
               </h1>
-              <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+              <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-8">
                 {area.heroDescription}
+              </p>
+              <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+                {area.overview}
               </p>
             </motion.div>
           </div>
@@ -456,19 +459,6 @@ export default function PracticeAreaDetail() {
         
         <section className="py-16 sm:py-20">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-            >
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-6">
-                Overview
-              </h2>
-              <p className="text-lg text-muted-foreground leading-relaxed mb-12">
-                {area.overview}
-              </p>
-            </motion.div>
-            
             {isFractionalGC && (
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
