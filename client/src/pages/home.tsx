@@ -15,6 +15,7 @@ import {
   X,
   ChevronRight,
 } from "lucide-react";
+import { SEO } from "@/components/seo";
 
 const litigationLinks = [
   { name: "View All Litigation", href: "/litigation" },
@@ -56,6 +57,23 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
+      <SEO
+        title="Fryman PC | Commercial Litigation for Founders, Entrepreneurs & Investors"
+        description="Fryman PC is a boutique New York law firm representing founders, entrepreneurs, and investors in commercial litigation. We handle contract disputes, business dissolution, IP litigation, employment disputes, and more."
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "LegalService",
+          "name": "Fryman PC",
+          "description": "Boutique commercial litigation firm representing founders, entrepreneurs, and investors in New York.",
+          "url": "https://frymanpc.com",
+          "telephone": "(516) 512-7616",
+          "email": "info@frymanpc.com",
+          "address": { "@type": "PostalAddress", "addressLocality": "Long Island", "addressRegion": "NY", "addressCountry": "US" },
+          "areaServed": ["New York", "New Jersey"],
+          "priceRange": "$$",
+          "knowsAbout": ["Commercial Litigation", "Contract Disputes", "Business Dissolution", "Intellectual Property Litigation", "Breach of Fiduciary Duty", "Employment Disputes", "Franchise Law", "Civil RICO"]
+        }}
+      />
       <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-background/95 backdrop-blur-md shadow-sm border-b border-border/50' : 'bg-background/95 backdrop-blur-md border-b border-border/50'}`}>
         <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Top">
           <div className="flex h-16 sm:h-20 items-center justify-between">
@@ -140,6 +158,9 @@ export default function Home() {
               
               <Link href="/blog" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full" data-testid="nav-link-blog">
                 Blog
+              </Link>
+              <Link href="/faq" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full" data-testid="nav-link-faq">
+                FAQ
               </Link>
               <Link href="/contact-us" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full" data-testid="nav-link-contact">
                 Contact
@@ -229,6 +250,9 @@ export default function Home() {
                 <Link href="/blog" className="text-base font-medium text-muted-foreground hover:text-foreground transition-colors py-2" onClick={() => setMobileMenuOpen(false)} data-testid="nav-link-mobile-blog">
                   Blog
                 </Link>
+                <Link href="/faq" className="text-base font-medium text-muted-foreground hover:text-foreground transition-colors py-2" onClick={() => setMobileMenuOpen(false)} data-testid="nav-link-mobile-faq">
+                  FAQ
+                </Link>
                 <Link href="/contact-us" className="text-base font-medium text-muted-foreground hover:text-foreground transition-colors py-2" onClick={() => setMobileMenuOpen(false)} data-testid="nav-link-mobile-contact">
                   Contact
                 </Link>
@@ -258,7 +282,7 @@ export default function Home() {
                   <span className="text-primary">entrepreneurs & investors.</span>
                 </h1>
                 <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed" data-testid="text-hero-subheadline">
-                  A boutique New York law firm built for businesses at critical moments: launching, raising capital, entering partnerships, and facing disputes that threaten everything you have built.
+                  Fryman PC is a boutique New York law firm that represents founders, entrepreneurs, and investors in commercial litigation and corporate legal matters. We handle contract disputes, business dissolution, intellectual property litigation, breach of fiduciary duty claims, employment disputes, and corporate transactions including startup formation, trademark registration, and fractional general counsel services.
                 </p>
               </motion.div>
 

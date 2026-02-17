@@ -4,6 +4,7 @@ import { Link, useParams } from "wouter";
 import { ArrowRight, ArrowLeft, Calendar, User } from "lucide-react";
 import { blogPosts } from "./blog";
 import frymanLogo from "@assets/fryman-law-pc-logo_1769717703107.jpeg";
+import { SEO } from "@/components/seo";
 
 const blogContent: Record<string, {
   content: string[];
@@ -501,6 +502,19 @@ export default function BlogPost() {
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
+      <SEO
+        title={`${post.title} | Fryman PC Blog`}
+        description={post.excerpt}
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "headline": post.title,
+          "description": post.excerpt,
+          "author": { "@type": "Person", "name": post.author },
+          "datePublished": post.date,
+          "publisher": { "@type": "LegalService", "name": "Fryman PC" }
+        }}
+      />
       <Header />
       
       <main className="flex-1 pt-20">

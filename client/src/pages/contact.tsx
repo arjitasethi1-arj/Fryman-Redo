@@ -18,6 +18,7 @@ import {
   ArrowLeft,
 } from "lucide-react";
 import frymanLogo from "@assets/fryman-law-pc-logo_1769717703107.jpeg";
+import { SEO } from "@/components/seo";
 
 function Header() {
   return (
@@ -110,6 +111,23 @@ export default function Contact() {
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
+      <SEO
+        title="Contact Fryman PC | Schedule a Consultation"
+        description="Contact Fryman PC to discuss your commercial litigation or corporate legal matter. Schedule a call, send us a message, or call (516) 512-7616. We respond within 24 hours."
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "ContactPage",
+          "name": "Contact Fryman PC",
+          "description": "Contact Fryman PC to discuss your legal matter.",
+          "mainEntity": {
+            "@type": "LegalService",
+            "name": "Fryman PC",
+            "telephone": "(516) 512-7616",
+            "email": "info@frymanpc.com",
+            "address": { "@type": "PostalAddress", "addressLocality": "Long Island", "addressRegion": "NY", "addressCountry": "US" }
+          }
+        }}
+      />
       <Header />
       
       <main className="flex-1 pt-20">

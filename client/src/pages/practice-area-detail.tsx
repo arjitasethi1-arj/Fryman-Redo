@@ -16,6 +16,7 @@ import {
   Clock,
   CheckCircle,
 } from "lucide-react";
+import { SEO } from "@/components/seo";
 
 const practiceAreasData: Record<string, {
   title: string;
@@ -24,6 +25,7 @@ const practiceAreasData: Record<string, {
   overview: string;
   situations: string[];
   approach: string[];
+  faqs?: { q: string; a: string }[];
 }> = {
   "breach-of-contract": {
     title: "Breach of Contract",
@@ -43,6 +45,11 @@ const practiceAreasData: Record<string, {
       "Negotiation aimed at resolving disputes efficiently",
       "Litigation when necessary to protect your interests",
       "Focus on practical business outcomes",
+    ],
+    faqs: [
+      { q: "What qualifies as a breach of contract?", a: "A breach of contract occurs when one party fails to perform any term of the contract without a legitimate legal excuse. This includes failing to deliver goods or services, missing payment deadlines, or violating non-compete or confidentiality provisions." },
+      { q: "What damages can I recover in a breach of contract case?", a: "Available damages typically include compensatory damages (the money you lost because of the breach), consequential damages (foreseeable losses resulting from the breach), and in some cases, attorneys' fees if the contract includes a fee-shifting provision." },
+      { q: "How long do I have to file a breach of contract lawsuit in New York?", a: "In New York, the statute of limitations for breach of contract is six years from the date of the breach. However, waiting to file can weaken your position, so early action is important." },
     ],
   },
   "business-dissolution": {
@@ -64,6 +71,11 @@ const practiceAreasData: Record<string, {
       "Protection of your share of business value",
       "Litigation when partners act in bad faith",
     ],
+    faqs: [
+      { q: "What is the process for dissolving a business in New York?", a: "Business dissolution in New York involves voting to dissolve (per the operating or partnership agreement), settling debts and obligations, distributing remaining assets to owners, and filing dissolution paperwork with the state. Disputes often arise over asset valuation and distribution." },
+      { q: "Can a partner force the dissolution of a business?", a: "Yes. Under New York law, a partner or member can petition for judicial dissolution if the business can no longer operate effectively, if there is internal deadlock, or if the controlling members are engaged in oppressive conduct toward minority owners." },
+      { q: "What happens to business debts during dissolution?", a: "Business debts must be settled before any assets are distributed to owners. Partners may have personal liability for business debts depending on the entity type and whether personal guarantees were signed." },
+    ],
   },
   "breach-of-fiduciary-duty": {
     title: "Breach of Fiduciary Duty",
@@ -83,6 +95,11 @@ const practiceAreasData: Record<string, {
       "Pursuit of damages, disgorgement, and equitable remedies",
       "Derivative actions on behalf of corporations",
       "Defense against unfounded fiduciary duty claims",
+    ],
+    faqs: [
+      { q: "What is a fiduciary duty?", a: "A fiduciary duty is the highest standard of care in law. It requires the fiduciary (such as a corporate officer, director, or partner) to act in good faith, with loyalty, and in the best interests of the person or entity they serve, rather than in their own personal interest." },
+      { q: "What are common examples of breach of fiduciary duty?", a: "Common examples include self-dealing (using company assets for personal benefit), diverting business opportunities away from the company, failing to disclose conflicts of interest, and majority shareholders taking actions that harm minority shareholders." },
+      { q: "What remedies are available for breach of fiduciary duty?", a: "Remedies include monetary damages, disgorgement of profits gained through the breach, injunctive relief to prevent ongoing harm, and in corporate settings, removal of the breaching officer or director." },
     ],
   },
   "employment": {
@@ -104,6 +121,10 @@ const practiceAreasData: Record<string, {
       "Defense against employment-related claims",
       "Mediation and settlement negotiations",
     ],
+    faqs: [
+      { q: "Are non-compete agreements enforceable in New York?", a: "New York courts enforce non-compete agreements only if they are reasonable in scope, duration, and geography, and necessary to protect a legitimate business interest such as trade secrets or client relationships. Overly broad non-competes are frequently struck down or narrowed by courts." },
+      { q: "What should I do if I receive a cease and desist letter from a former employer?", a: "Take it seriously. A cease and desist letter is not a lawsuit, but it signals that your former employer believes you are violating your obligations. Contact an attorney before responding to understand your rights and avoid making statements that could be used against you." },
+    ],
   },
   "franchise-law": {
     title: "Franchise Law",
@@ -123,6 +144,10 @@ const practiceAreasData: Record<string, {
       "Negotiation of dispute resolution",
       "Litigation of franchise disputes when necessary",
       "Practical guidance on franchise relationship matters",
+    ],
+    faqs: [
+      { q: "What is the FTC Franchise Rule?", a: "The FTC Franchise Rule requires franchisors to provide prospective franchisees with a Franchise Disclosure Document (FDD) at least 14 days before any agreement is signed or payment is made. The FDD includes information about fees, obligations, litigation history, and financial performance." },
+      { q: "Can a franchisor terminate my franchise agreement?", a: "Franchise agreements typically include termination provisions, but many states have laws requiring good cause for termination and providing franchisees with an opportunity to cure defaults before termination takes effect." },
     ],
   },
   "intellectual-property": {
@@ -144,6 +169,11 @@ const practiceAreasData: Record<string, {
       "Defense against IP infringement claims",
       "IP licensing dispute resolution",
     ],
+    faqs: [
+      { q: "What is trade secret misappropriation?", a: "Trade secret misappropriation occurs when someone acquires, uses, or discloses a trade secret through improper means such as theft, breach of contract, or breach of a confidentiality obligation. Under the federal Defend Trade Secrets Act and state laws, companies can pursue damages and injunctive relief." },
+      { q: "What is the difference between a trademark and a copyright?", a: "A trademark protects brand identifiers such as names, logos, and slogans that distinguish goods or services in the marketplace. A copyright protects original works of authorship such as written content, software code, music, and visual art. Both are valuable forms of intellectual property, but they protect different things." },
+      { q: "Can I sue for intellectual property infringement in federal court?", a: "Yes. Federal courts have jurisdiction over trademark cases under the Lanham Act, copyright cases under the Copyright Act, and trade secret cases under the Defend Trade Secrets Act. Many IP disputes are filed in federal court." },
+    ],
   },
   "civil-rico": {
     title: "Civil RICO",
@@ -163,6 +193,10 @@ const practiceAreasData: Record<string, {
       "Use of RICO's treble damages provisions",
       "Defense against RICO claims and motions to dismiss",
       "Coordination with criminal defense counsel when needed",
+    ],
+    faqs: [
+      { q: "What is civil RICO?", a: "Civil RICO (Racketeer Influenced and Corrupt Organizations Act) is a federal statute that allows private parties to sue for treble damages (three times actual damages) when they have been harmed by a pattern of racketeering activity, such as fraud, extortion, or bribery conducted through an enterprise." },
+      { q: "What does a plaintiff need to prove in a civil RICO case?", a: "A plaintiff must prove the existence of an enterprise, a pattern of racketeering activity (at least two predicate acts), that the defendant conducted or participated in the enterprise through the racketeering activity, and that the plaintiff suffered injury as a result." },
     ],
   },
   "fractional-general-counsel": {
@@ -184,6 +218,10 @@ const practiceAreasData: Record<string, {
       "Business and legal planning",
       "Coordination with specialized counsel when needed",
     ],
+    faqs: [
+      { q: "What is fractional general counsel?", a: "Fractional general counsel is an arrangement where a law firm provides ongoing legal support to a business on a part-time or retainer basis, serving the role of in-house counsel at a fraction of the cost. This gives growing businesses consistent access to legal advice without the expense of a full-time hire." },
+      { q: "How is fractional general counsel different from hiring a law firm for a specific matter?", a: "With fractional general counsel, the attorney learns your business, industry, and goals over time. Instead of starting from scratch on each issue, your attorney already has context and can provide faster, more informed advice. It is a relationship, not a transaction." },
+    ],
   },
   "trademarks": {
     title: "Trademarks",
@@ -203,6 +241,10 @@ const practiceAreasData: Record<string, {
       "USPTO application prosecution and office action responses",
       "Cease and desist letters and infringement response",
       "Trademark licensing and assignment agreements",
+    ],
+    faqs: [
+      { q: "How long does trademark registration take?", a: "The USPTO trademark registration process typically takes 8 to 12 months from filing to registration, assuming no objections or office actions. If the application encounters issues, it can take longer. A trademark attorney can help address any obstacles efficiently." },
+      { q: "Do I need a trademark registration to protect my brand?", a: "You acquire common law trademark rights simply by using a mark in commerce, but federal registration provides significant advantages: nationwide priority, the ability to use the registration symbol, and stronger enforcement tools. Registration is especially important before raising capital or expanding into new markets." },
     ],
   },
   "startup-formation": {
@@ -224,6 +266,10 @@ const practiceAreasData: Record<string, {
       "Initial equity allocation and cap table setup",
       "Corporate governance documents and bylaws",
     ],
+    faqs: [
+      { q: "Should my startup be an LLC or a C-Corp?", a: "It depends on your goals. C-Corps are generally preferred by startups planning to raise venture capital because of their standardized equity structure and investor familiarity. LLCs offer more flexibility and tax advantages for businesses that may not seek institutional investment. We help founders evaluate the trade-offs for their specific situation." },
+      { q: "What is an 83(b) election and why does it matter?", a: "An 83(b) election is a tax filing that allows founders receiving stock subject to vesting to pay taxes on the stock's value at the time of grant rather than at the time it vests. Filing within 30 days of receiving the stock can result in significant tax savings as the company grows in value." },
+    ],
   },
   "contracts-agreements": {
     title: "Contracts & Agreements",
@@ -243,6 +289,10 @@ const practiceAreasData: Record<string, {
       "Risk identification and mitigation in proposed terms",
       "Template creation for repeatable deal structures",
       "Clear drafting that prevents disputes",
+    ],
+    faqs: [
+      { q: "What contracts does a startup need?", a: "At minimum, startups typically need a founders' agreement, employee offer letters and proprietary information agreements, independent contractor agreements, customer terms of service, and a privacy policy. As the business grows, you will need vendor agreements, NDAs, and potentially licensing agreements." },
+      { q: "Should I have a lawyer review a contract before I sign it?", a: "Yes. Contracts define your obligations and rights for the duration of the relationship. A lawyer can identify unfavorable terms, hidden liabilities, and missing protections before you sign. The cost of review is almost always less than the cost of a dispute later." },
     ],
   },
 };
@@ -315,11 +365,7 @@ function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <Link href="/" className="block">
-            <div className="flex items-center gap-1 text-background">
-              <span className="font-serif text-xl font-bold tracking-tight">FRYMAN</span>
-              <span className="text-primary text-base">&#x25C6;</span>
-              <span className="font-serif text-xl font-bold tracking-tight">PC</span>
-            </div>
+            <img src={frymanLogo} alt="Fryman PC" className="h-10 w-auto bg-white rounded-md p-1" />
           </Link>
           <div className="text-sm text-background/50 text-center">
             <p>Attorney Advertising. Prior results do not guarantee a similar outcome.</p>
@@ -358,6 +404,30 @@ export default function PracticeAreaDetail() {
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
+      <SEO
+        title={`${area.title} Attorney | Fryman PC`}
+        description={area.overview}
+        schema={[
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": area.title,
+            "provider": { "@type": "LegalService", "name": "Fryman PC" },
+            "description": area.overview,
+            "areaServed": ["New York", "New Jersey"],
+            "serviceType": area.title
+          },
+          ...(area.faqs ? [{
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": area.faqs.map(faq => ({
+              "@type": "Question",
+              "name": faq.q,
+              "acceptedAnswer": { "@type": "Answer", "text": faq.a }
+            }))
+          }] : [])
+        ]}
+      />
       <Header />
       
       <main className="flex-1 pt-20">
@@ -458,7 +528,7 @@ export default function PracticeAreaDetail() {
                 transition={{ duration: 0.6, delay: 0.3 }}
               >
                 <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
-                  {isFractionalGC ? "What's Included" : "Our Approach"}
+                  {isFractionalGC ? "Included Services" : "Our Approach"}
                 </h2>
                 <ul className="space-y-4">
                   {area.approach.map((item, index) => (
@@ -473,7 +543,36 @@ export default function PracticeAreaDetail() {
           </div>
         </section>
         
-        <section className="py-16 sm:py-20 bg-muted/30">
+        {area.faqs && area.faqs.length > 0 && (
+          <section className="py-16 sm:py-20 bg-muted/30">
+            <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5 }}
+              >
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-8" data-testid="text-faq-heading">
+                  Frequently Asked Questions
+                </h2>
+                <div className="space-y-4">
+                  {area.faqs.map((faq, index) => (
+                    <Card key={index} className="p-6 border-border/50" data-testid={`card-faq-${index}`}>
+                      <h3 className="font-serif text-lg font-semibold text-foreground mb-3">
+                        {faq.q}
+                      </h3>
+                      <p className="text-muted-foreground leading-relaxed">
+                        {faq.a}
+                      </p>
+                    </Card>
+                  ))}
+                </div>
+              </motion.div>
+            </div>
+          </section>
+        )}
+
+        <section className={`py-16 sm:py-20 ${area.faqs && area.faqs.length > 0 ? '' : 'bg-muted/30'}`}>
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}

@@ -15,6 +15,7 @@ import davidFrymanImg from "@assets/DavidBlue-web_1769717661579.jpeg";
 import davidYegerImg from "@assets/IMG_0660_1769718809224.jpeg";
 import sarahRatnerImg from "@assets/SarahR-web_1769718800825.jpeg";
 import matthewHoltImg from "@assets/MatthewHolt_1769718804590.jpeg";
+import { SEO } from "@/components/seo";
 
 const attorneysData: Record<string, {
   name: string;
@@ -188,6 +189,19 @@ export default function AttorneyDetail() {
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
+      <SEO
+        title={`${attorney.name} - ${attorney.title} | Fryman PC`}
+        description={attorney.bio[0]}
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "Person",
+          "name": attorney.name,
+          "jobTitle": attorney.title,
+          "worksFor": { "@type": "LegalService", "name": "Fryman PC" },
+          "email": attorney.email,
+          ...(attorney.linkedin ? { "sameAs": [attorney.linkedin] } : {})
+        }}
+      />
       <Header />
       
       <main className="flex-1 pt-20">

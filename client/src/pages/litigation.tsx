@@ -30,6 +30,7 @@ import {
   FileText,
   Store,
 } from "lucide-react";
+import { SEO } from "@/components/seo";
 
 const litigationAreas = [
   {
@@ -223,7 +224,7 @@ function Hero() {
           </h1>
           
           <p className="mt-8 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed" data-testid="text-hero-subheadline">
-            Business disputes are expensive, distracting, and emotionally exhausting. We know how to evaluate a case honestly, develop a strategy that serves your actual interests, and execute it with precision.
+            Fryman PC is a commercial litigation firm based in New York representing founders, entrepreneurs, and investors in business disputes. Our practice covers breach of contract, business dissolution, breach of fiduciary duty, employment disputes, intellectual property litigation, franchise law, and civil RICO claims. We represent clients in New York and New Jersey state and federal courts, as well as in arbitration and mediation.
           </p>
           
           <div className="mt-6 flex flex-wrap justify-center gap-4 text-sm text-muted-foreground">
@@ -1026,6 +1027,19 @@ function Footer() {
 export default function Litigation() {
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title="Commercial Litigation Attorneys | Fryman PC"
+        description="Fryman PC represents founders, entrepreneurs, and investors in commercial litigation. Practice areas include breach of contract, business dissolution, breach of fiduciary duty, employment disputes, IP litigation, franchise law, and civil RICO."
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Commercial Litigation",
+          "provider": { "@type": "LegalService", "name": "Fryman PC" },
+          "description": "Commercial litigation services for founders, entrepreneurs, and investors including contract disputes, business dissolution, IP litigation, and more.",
+          "areaServed": ["New York", "New Jersey"],
+          "serviceType": "Commercial Litigation"
+        }}
+      />
       <Header />
       <main className="pt-16 sm:pt-20">
         <Hero />

@@ -14,6 +14,7 @@ import {
   Scale,
   Clock,
 } from "lucide-react";
+import { SEO } from "@/components/seo";
 
 const litigationAreas = [
   {
@@ -150,6 +151,10 @@ function Footer() {
 export default function PracticeAreas() {
   return (
     <div className="min-h-screen bg-background flex flex-col">
+      <SEO
+        title="Practice Areas | Fryman PC"
+        description="Fryman PC practice areas include commercial litigation (breach of contract, business dissolution, breach of fiduciary duty, employment, franchise law, IP, civil RICO) and corporate services (fractional general counsel, trademarks, startup formation, contracts)."
+      />
       <Header />
       
       <main className="flex-1 pt-20">

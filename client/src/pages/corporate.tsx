@@ -15,6 +15,7 @@ import {
   Mail,
   MapPin,
 } from "lucide-react";
+import { SEO } from "@/components/seo";
 
 const corporateAreas = [
   {
@@ -141,6 +142,19 @@ function GeneralCounsel() {
 export default function Corporate() {
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title="Corporate Legal Services for Startups | Fryman PC"
+        description="Fryman PC provides corporate legal services for startups and growing businesses. Services include fractional general counsel, trademark registration, startup formation, and contract drafting."
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Corporate Legal Services",
+          "provider": { "@type": "LegalService", "name": "Fryman PC" },
+          "description": "Corporate legal services for startups and growing businesses including fractional general counsel, trademarks, startup formation, and contracts.",
+          "areaServed": ["New York", "New Jersey"],
+          "serviceType": "Corporate Law"
+        }}
+      />
       <Header />
       
       <main className="pt-20 sm:pt-24">
@@ -159,7 +173,7 @@ export default function Corporate() {
                 Corporate & Startup Law
               </h1>
               <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto">
-                When you call us for an LLC, we ask about your goals, your industry, your risks, and your plans. Then we help you figure out what you actually need. Sometimes it is an LLC. Sometimes it is something else entirely.
+                Fryman PC provides corporate legal services for startups and growing businesses in New York. Our services include fractional general counsel, trademark clearance and registration, startup and business entity formation, and drafting and reviewing contracts and agreements. We work with founders, entrepreneurs, and investors from formation through growth, helping you build your business on a solid legal foundation.
               </p>
             </motion.div>
 

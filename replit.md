@@ -67,5 +67,20 @@ The schema includes:
 - **Replit Plugins**: Runtime error overlay, cartographer, dev banner (Replit-specific)
 - **PostCSS/Autoprefixer**: CSS processing pipeline
 
+### SEO & AEO (Answer Engine Optimization)
+- **react-helmet-async**: Dynamic per-page meta tags (title, description, OG tags)
+- **SEO Component**: Reusable `client/src/components/seo.tsx` for meta tags and JSON-LD schema
+- **JSON-LD Schema**: LegalService schema in index.html, per-page Service/FAQPage/ContactPage/Person/Blog schemas
+- **FAQ Page**: Dedicated FAQ page at `/faq` with FAQPage schema covering commercial litigation, services, and working with the firm
+- **Practice Area FAQs**: Each of the 11 practice area detail pages includes FAQ sections with FAQPage schema markup
+- **AEO Lead Paragraphs**: Homepage, litigation, and corporate pages have AEO-optimized lead paragraphs that directly answer "what is this?" for AI assistants
+
+### Voice & Style Guide Rules
+- No banned words: navigate, landscape, leverage, robust, seamless, holistic, trusted advisor
+- No em-dashes
+- No question fragments as headers
+- Active voice, confident assertions
+- Smart lawyer tone
+
 ### Fonts
 - Google Fonts: Playfair Display, Inter, Lora (loaded via CDN in index.html)

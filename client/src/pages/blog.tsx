@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowRight, ArrowLeft, Calendar, User } from "lucide-react";
 import frymanLogo from "@assets/fryman-law-pc-logo_1769717703107.jpeg";
+import { SEO } from "@/components/seo";
 
 export const blogPosts = [
   {
@@ -224,6 +225,17 @@ function Footer() {
 export default function Blog() {
   return (
     <div className="min-h-screen bg-background flex flex-col">
+      <SEO
+        title="Legal Insights & Blog | Fryman PC"
+        description="Legal insights and analysis from Fryman PC on commercial litigation, employment law, business disputes, and corporate legal matters for founders and entrepreneurs."
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "Blog",
+          "name": "Fryman PC Legal Insights",
+          "description": "Legal insights and analysis on commercial litigation and corporate law.",
+          "publisher": { "@type": "LegalService", "name": "Fryman PC" }
+        }}
+      />
       <Header />
       
       <main className="flex-1 pt-20">
