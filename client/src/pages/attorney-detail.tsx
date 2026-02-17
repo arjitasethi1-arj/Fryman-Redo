@@ -10,6 +10,7 @@ import {
   CheckCircle,
 } from "lucide-react";
 
+import frymanLogo from "@assets/fryman-law-pc-logo_1769717703107.jpeg";
 import davidFrymanImg from "@assets/DavidBlue-web_1769717661579.jpeg";
 import davidYegerImg from "@assets/IMG_0660_1769718809224.jpeg";
 import sarahRatnerImg from "@assets/SarahR-web_1769718800825.jpeg";
@@ -116,15 +117,8 @@ function Header() {
       <nav className="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8" aria-label="Top">
         <div className="flex h-16 sm:h-20 items-center justify-between">
           <div className="flex items-center min-w-0">
-            <Link href="/" className="block text-foreground hover:opacity-80 transition-opacity">
-              <div className="flex items-center gap-1">
-                <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight">FRYMAN</span>
-                <span className="text-primary text-base sm:text-lg">&#x25C6;</span>
-                <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight">PC</span>
-              </div>
-              <div className="hidden sm:block text-[10px] tracking-[0.3em] text-muted-foreground border-t border-primary/50 pt-0.5 text-center">
-                ATTORNEYS <span className="text-primary">&#x25C6;</span> AT <span className="text-primary">&#x25C6;</span> LAW
-              </div>
+            <Link href="/" className="block hover:opacity-80 transition-opacity">
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto bg-white rounded-md p-1" />
             </Link>
           </div>
           
