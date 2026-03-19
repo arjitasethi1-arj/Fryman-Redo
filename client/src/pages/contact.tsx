@@ -17,7 +17,7 @@ import {
   CheckCircle,
   ArrowLeft,
 } from "lucide-react";
-import frymanLogo from "@assets/fryman-law-pc-logo_1769717703107.jpeg";
+import frymanLogo from "@assets/Gemini_Generated_Image_2t2usq2t2usq2t2u_1773947819888.png";
 import { SEO } from "@/components/seo";
 
 function Header() {
@@ -27,7 +27,7 @@ function Header() {
         <div className="flex h-16 sm:h-20 items-center justify-between">
           <div className="flex items-center min-w-0">
             <Link href="/" className="block hover:opacity-80 transition-opacity">
-              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto bg-white rounded-md p-1" />
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto" />
             </Link>
           </div>
           
@@ -57,11 +57,7 @@ function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <Link href="/" className="block">
-            <div className="flex items-center gap-1 text-background">
-              <span className="font-serif text-xl font-bold tracking-tight">FRYMAN</span>
-              <span className="text-primary text-base">&#x25C6;</span>
-              <span className="font-serif text-xl font-bold tracking-tight">PC</span>
-            </div>
+            <img src={frymanLogo} alt="Fryman PC" className="h-10 w-auto" />
           </Link>
           <div className="text-sm text-background/50 text-center">
             <p>Attorney Advertising. Prior results do not guarantee a similar outcome.</p>

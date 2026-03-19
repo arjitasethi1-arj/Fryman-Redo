@@ -3,7 +3,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { motion } from "framer-motion";
-import frymanLogo from "@assets/fryman-law-pc-logo_1769717703107.jpeg";
+import frymanLogo from "@assets/Gemini_Generated_Image_2t2usq2t2usq2t2u_1773947819888.png";
 import {
   Phone,
   Mail,
@@ -79,7 +79,7 @@ export default function Home() {
           <div className="flex h-16 sm:h-20 items-center justify-between">
             <div className="flex items-center">
               <Link href="/" className="block hover:opacity-80 transition-opacity">
-                <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto bg-white rounded-md p-1" />
+                <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto" />
               </Link>
             </div>
             
@@ -363,7 +363,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <Link href="/" className="block">
-              <img src={frymanLogo} alt="Fryman PC" className="h-10 w-auto bg-white rounded-md p-1" />
+              <img src={frymanLogo} alt="Fryman PC" className="h-10 w-auto" />
             </Link>
             <div className="flex flex-wrap justify-center gap-6 text-sm text-background/60">
               <a href="tel:5168047040" className="flex items-center gap-2 hover:text-background/90 transition-colors">

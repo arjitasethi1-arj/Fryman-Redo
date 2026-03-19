@@ -10,7 +10,7 @@ import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
 import { motion } from "framer-motion";
 import davidHeadshot from "@assets/DavidBlue-web_1769717661579.jpeg";
-import frymanLogo from "@assets/fryman-law-pc-logo_1769717703107.jpeg";
+import frymanLogo from "@assets/Gemini_Generated_Image_2t2usq2t2usq2t2u_1773947819888.png";
 import {
   Phone,
   Mail,
@@ -169,7 +169,7 @@ function Header() {
         <div className="flex h-16 sm:h-20 items-center justify-between">
           <div className="flex items-center min-w-0">
             <Link href="/" className="block hover:opacity-80 transition-opacity">
-              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto bg-white rounded-md p-1" />
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto" />
             </Link>
           </div>
           
@@ -954,7 +954,7 @@ function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
           <div className="md:col-span-1">
             <Link href="/" className="block">
-              <img src={frymanLogo} alt="Fryman PC" className="h-10 w-auto bg-white rounded-md p-1" />
+              <img src={frymanLogo} alt="Fryman PC" className="h-10 w-auto" />
             </Link>
             <p className="mt-4 text-background/70 text-sm leading-relaxed">
               A boutique law firm built for businesses at critical moments.
