@@ -209,11 +209,6 @@ const litigationAreas = [
   },
 ];
 
-const stats = [
-  { value: "90%", label: "of all businesses are engaged in litigation at any given time" },
-  { value: "36-53%", label: "of small businesses are involved in litigation at least once a year" },
-  { value: "60%", label: "of all civil cases filed in the US involve contract disputes" },
-];
 
 const wrongedReasons = [
   "Taken advantage of by a co-founder",
@@ -398,56 +393,6 @@ function FeaturedTestimonial() {
   );
 }
 
-function Statistics() {
-  return (
-    <section className="py-20 sm:py-28 bg-muted/30 relative overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent" />
-      
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="text-center mb-16"
-        >
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152]" data-testid="text-stats-headline">
-            "But we have a contract.{" "}
-            <span className="text-primary">They can't do this!"</span>
-          </h2>
-          <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto">
-            If you found yourself saying these words, you're not alone.
-          </p>
-        </motion.div>
-        
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-          {stats.map((stat, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-            >
-              <Card className="text-center p-8 lg:p-10 bg-card/80 backdrop-blur-sm border-border/50 hover:border-primary/30 transition-all duration-300" data-testid={`stat-card-${index}`}>
-                <p className="text-5xl sm:text-6xl font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent" data-testid={`text-stat-value-${index}`}>
-                  {stat.value}
-                </p>
-                <p className="mt-4 text-muted-foreground leading-relaxed">
-                  {stat.label}
-                </p>
-              </Card>
-            </motion.div>
-          ))}
-        </div>
-        
-        <p className="mt-10 text-center text-xs text-muted-foreground">
-          Sources: Rocket Lawyer, Forbes
-        </p>
-      </div>
-    </section>
-  );
-}
 
 function ProblemSolution() {
   return (
@@ -1217,7 +1162,6 @@ export default function Litigation() {
       <main className="pt-24 sm:pt-28">
         <Hero />
         <FeaturedTestimonial />
-        <Statistics />
         <ProblemSolution />
         <About />
         <SecondTestimonial />
