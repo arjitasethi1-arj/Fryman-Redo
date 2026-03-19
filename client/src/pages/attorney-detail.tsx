@@ -7,6 +7,7 @@ import {
   Mail,
   Linkedin,
   CheckCircle,
+  Users,
 } from "lucide-react";
 
 import frymanLogo from "@assets/Gemini_Generated_Image_2t2usq2t2usq2t2u_1773947819888.png";
@@ -14,7 +15,6 @@ import davidFrymanImg from "@assets/DavidBlue-web_1769717661579.jpeg";
 import davidYegerImg from "@assets/IMG_0660_1769718809224.jpeg";
 import sarahRatnerImg from "@assets/SarahR-web_1769718800825.jpeg";
 import matthewHoltImg from "@assets/MatthewHolt_1769718804590.jpeg";
-import mosheLapinImg from "@assets/IMG_0660_(1)_1773948375981.jpeg";
 import { SEO } from "@/components/seo";
 import { Header } from "@/components/header";
 
@@ -200,7 +200,7 @@ const attorneyDisplayFaqs = [
 const attorneysData: Record<string, {
   name: string;
   title: string;
-  image: string;
+  image: string | null;
   email: string;
   linkedin?: string;
   bio: string[];
@@ -286,7 +286,7 @@ const attorneysData: Record<string, {
   "moshe-d-lapin": {
     name: "Moshe D. Lapin",
     title: "Counsel",
-    image: mosheLapinImg,
+    image: null,
     email: "mlapin@frymanpc.com",
     bio: [
       "Moshe Lapin focuses his practice on intellectual property and business transactions. He has handled over 1,000 trademark and copyright matters and has successfully litigated and negotiated settlements with major North American brands including Time Inc., The Coca-Cola Company, Ford Motors, Apple Inc., and Blackberry.",
@@ -386,11 +386,17 @@ export default function AttorneyDetail() {
                 <div className="sticky top-28">
                   <div className="relative mb-6">
                     <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent rounded-2xl" />
-                    <img
-                      src={attorney.image}
-                      alt={attorney.name}
-                      className="w-full aspect-[3/4] object-cover object-top rounded-2xl shadow-xl"
-                    />
+                    {attorney.image ? (
+                      <img
+                        src={attorney.image}
+                        alt={attorney.name}
+                        className="w-full aspect-[3/4] object-cover object-top rounded-2xl shadow-xl"
+                      />
+                    ) : (
+                      <div className="w-full aspect-[3/4] rounded-2xl shadow-xl bg-muted flex items-center justify-center">
+                        <Users className="h-24 w-24 text-muted-foreground/40" />
+                      </div>
+                    )}
                   </div>
                   
                   <div className="flex gap-3 mb-6">
@@ -528,11 +534,17 @@ export default function AttorneyDetail() {
                 {attorneys.filter(a => a.slug !== slug).map((a) => (
                   <Link key={a.slug} href={`/attorneys/${a.slug}`}>
                     <Card className="p-4 border-border/50 hover:border-primary/30 hover:shadow-lg transition-all cursor-pointer text-center">
-                      <img
-                        src={attorneysData[a.slug].image}
-                        alt={a.name}
-                        className="w-16 h-16 rounded-full object-cover object-top mx-auto mb-3"
-                      />
+                      {attorneysData[a.slug].image ? (
+                        <img
+                          src={attorneysData[a.slug].image}
+                          alt={a.name}
+                          className="w-16 h-16 rounded-full object-cover object-top mx-auto mb-3"
+                        />
+                      ) : (
+                        <div className="w-16 h-16 rounded-full bg-muted flex items-center justify-center mx-auto mb-3">
+                          <Users className="h-8 w-8 text-muted-foreground/40" />
+                        </div>
+                      )}
                       <p className="font-medium text-foreground text-sm">{a.name}</p>
                       <p className="text-xs text-muted-foreground">{attorneysData[a.slug].title}</p>
                     </Card>
