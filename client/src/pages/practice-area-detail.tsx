@@ -295,6 +295,54 @@ const practiceAreasData: Record<string, {
       { q: "Should I have a lawyer review a contract before I sign it?", a: "Yes. Contracts define your obligations and rights for the duration of the relationship. A lawyer can identify unfavorable terms, hidden liabilities, and missing protections before you sign. The cost of review is almost always less than the cost of a dispute later." },
     ],
   },
+  "defamation": {
+    title: "Defamation",
+    icon: Shield,
+    heroDescription: "Protecting your reputation when false statements cause real damage.",
+    overview: "A single false statement can cost a business millions in lost deals, partnerships, and reputation. Defamation claims in the commercial context often involve former partners, competitors, or disgruntled employees making false statements that damage a company or individual's standing. We represent both plaintiffs pursuing defamation claims and defendants facing them.",
+    situations: [
+      "A former partner or co-founder is making false statements about you or your business",
+      "A competitor is spreading false information to your clients or investors",
+      "Online reviews or social media posts contain materially false claims",
+      "False statements have caused you to lose a business deal or investment",
+      "You have been accused of defamation and need to defend the claim",
+    ],
+    approach: [
+      "Assessing whether statements meet the legal standard for defamation",
+      "Documenting the false statements and tracing their impact",
+      "Pursuing injunctive relief to stop ongoing defamatory conduct",
+      "Calculating and proving actual damages to your business or reputation",
+      "Defending against defamation claims with truth, privilege, and opinion defenses",
+    ],
+    faqs: [
+      { q: "What is commercial defamation?", a: "Commercial defamation occurs when someone makes a false statement of fact about a business or business person that causes economic harm. This includes libel (written) and slander (spoken). The statement must be presented as fact, not opinion, and must be communicated to a third party." },
+      { q: "What damages can I recover in a defamation case?", a: "Depending on the circumstances, you may recover actual damages (lost business, lost revenue), presumed damages, and in some cases punitive damages. In New York, defamation per se (false statements about a person's profession or business) can allow recovery without proof of specific economic loss." },
+    ],
+  },
+  "commercial-real-estate-disputes": {
+    title: "Commercial Real Estate Disputes",
+    icon: Briefcase,
+    heroDescription: "Resolving disputes over commercial property transactions and leases.",
+    overview: "Commercial real estate disputes involve significant financial stakes. Whether it is a lease dispute, a failed purchase, a title issue, or a landlord-tenant conflict, these matters can affect your business operations and your bottom line. We represent landlords, tenants, buyers, sellers, and investors in commercial real estate litigation throughout New York and New Jersey.",
+    situations: [
+      "Breach of a commercial lease agreement",
+      "Disputes over the sale or purchase of commercial property",
+      "Landlord-tenant disputes including eviction and holdover proceedings",
+      "Title disputes and boundary issues",
+      "Construction disputes and mechanic's lien claims",
+    ],
+    approach: [
+      "Thorough review of lease terms, purchase agreements, and title documents",
+      "Assessment of damages and available remedies",
+      "Negotiation aimed at practical resolution when possible",
+      "Litigation in state and federal courts when necessary",
+      "Coordination with real estate professionals for valuation and inspection issues",
+    ],
+    faqs: [
+      { q: "What counts as a commercial real estate dispute?", a: "Commercial real estate disputes include lease breaches, purchase agreement failures, title defects, boundary disputes, landlord-tenant conflicts, construction defects, mechanic's liens, and disputes over property management or co-ownership. These are distinct from residential disputes and often involve higher stakes and more complex agreements." },
+      { q: "Can I recover attorney fees in a commercial real estate dispute?", a: "In many cases, yes. Commercial leases and purchase agreements frequently contain attorney fee provisions that allow the prevailing party to recover their legal costs. Even without a contractual provision, certain statutes may allow fee recovery in specific types of real estate disputes." },
+    ],
+  },
 };
 
 const tiers = [

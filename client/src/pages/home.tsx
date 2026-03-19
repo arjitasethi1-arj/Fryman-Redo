@@ -31,6 +31,8 @@ const litigationLinks = [
   { name: "Franchise Law", href: "/practice-areas/franchise-law" },
   { name: "Intellectual Property", href: "/practice-areas/intellectual-property" },
   { name: "Civil RICO", href: "/practice-areas/civil-rico" },
+  { name: "Defamation", href: "/practice-areas/defamation" },
+  { name: "Commercial Real Estate", href: "/practice-areas/commercial-real-estate-disputes" },
 ];
 
 const corporateLinks = [
@@ -165,7 +167,11 @@ export default function Home() {
               "Fractional General Counsel",
               "Trademark Registration",
               "Breach of Fiduciary Duty",
-              "Employment Disputes"
+              "Employment Disputes",
+              "Civil RICO",
+              "Franchise Law",
+              "Defamation",
+              "Commercial Real Estate Disputes"
             ],
             "knowsAbout": [
               "Startup Law",
