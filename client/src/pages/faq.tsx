@@ -90,7 +90,7 @@ function Header() {
         <div className="flex h-20 sm:h-24 items-center justify-between">
           <div className="flex items-center min-w-0">
             <Link href="/" className="block hover:opacity-80 transition-opacity">
-              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-14 sm:h-16 w-auto mix-blend-multiply" />
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-14 sm:h-16 w-auto mix-blend-multiply contrast-[1.5] brightness-[1.1]" />
             </Link>
           </div>
           
