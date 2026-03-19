@@ -5,7 +5,6 @@ import { Link, useParams, Redirect } from "wouter";
 import frymanLogo from "@assets/Gemini_Generated_Image_2t2usq2t2usq2t2u_1773947819888.png";
 import {
   ArrowRight,
-  ArrowLeft,
   FileText,
   Users,
   Shield,
@@ -16,6 +15,7 @@ import {
   CheckCircle,
 } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { Header } from "@/components/header";
 
 const practiceAreasData: Record<string, {
   title: string;
@@ -320,36 +320,6 @@ const practiceAreasData: Record<string, {
   },
 };
 
-function Header() {
-  return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md shadow-sm border-b border-border/50">
-      <nav className="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8" aria-label="Top">
-        <div className="flex h-20 sm:h-24 items-center justify-between">
-          <div className="flex items-center min-w-0">
-            <Link href="/" className="block hover:opacity-80 transition-opacity">
-              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-14 sm:h-16 w-auto mix-blend-multiply" />
-            </Link>
-          </div>
-          
-          <div className="flex items-center gap-2 sm:gap-4">
-            <Link href="/practice-areas">
-              <Button variant="ghost" size="sm" className="gap-1 sm:gap-2 px-2 sm:px-4">
-                <ArrowLeft className="h-4 w-4" />
-                <span className="hidden sm:inline">All Practice Areas</span>
-              </Button>
-            </Link>
-            <Button size="sm" className="shadow-lg shadow-primary/25 text-xs sm:text-sm px-3 sm:px-4" asChild>
-              <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
-                <span className="sm:hidden">Call</span>
-                <span className="hidden sm:inline">Schedule a Call</span>
-              </a>
-            </Button>
-          </div>
-        </div>
-      </nav>
-    </header>
-  );
-}
 
 function Footer() {
   return (
