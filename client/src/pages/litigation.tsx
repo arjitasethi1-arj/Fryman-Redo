@@ -29,8 +29,128 @@ import {
   Briefcase,
   FileText,
   Store,
+  Building,
 } from "lucide-react";
 import { SEO } from "@/components/seo";
+
+const litigationServiceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Commercial Litigation",
+  "provider": {
+    "@type": "LegalService",
+    "name": "Fryman PC",
+    "telephone": "(516) 804-7040",
+    "email": "info@frymanpc.com"
+  },
+  "description": "Commercial litigation representation for founders, entrepreneurs, and investors in New York and New Jersey. Handling contract disputes, business dissolution, IP litigation, breach of fiduciary duty, employment disputes, and civil RICO matters.",
+  "areaServed": ["New York", "New Jersey"],
+  "serviceType": [
+    "Contract Dispute Litigation",
+    "Business Dissolution",
+    "Intellectual Property Litigation",
+    "Trade Secret Misappropriation",
+    "Breach of Fiduciary Duty",
+    "Employment Litigation",
+    "Civil RICO",
+    "Franchise Litigation",
+    "Defamation",
+    "Commercial Real Estate Disputes"
+  ]
+};
+
+const litigationFaqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is commercial litigation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Commercial litigation encompasses legal disputes between businesses or involving business matters. It includes contract disputes, partnership and shareholder disputes, intellectual property disputes, breach of fiduciary duty claims, employment disputes, and other conflicts arising from business relationships and transactions. Commercial litigation is handled in state or federal court, though many business contracts require arbitration or mediation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What commercial litigation does Fryman PC handle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC handles contract disputes, business dissolution and partner disputes, intellectual property misappropriation (including trade secrets), breach of fiduciary duty, copyright and trademark disputes, employment disputes, civil RICO and business fraud, franchise disputes, defamation, and commercial real estate disputes. The firm represents clients in New York and New Jersey state and federal courts, and in mediation and arbitration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does commercial litigation take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Timelines vary based on case complexity and whether the matter settles or goes to trial. Emergency matters seeking injunctive relief can be resolved within days or weeks. Typical commercial litigation takes 12 to 36 months from filing through trial, though many cases settle before trial. Complex cases or congested courts can take longer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Fryman PC handle arbitration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Fryman PC represents clients in arbitration as well as state and federal court litigation and mediation. Many business contracts include arbitration clauses, and the firm has experience handling complex commercial arbitrations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a founder do if facing a business dispute?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Consult with a commercial litigation attorney early, before making decisions that could affect your legal position. Early consultation helps you understand your rights and options, avoid missteps that could harm your case, and develop an informed strategy. Contact Fryman PC at (516) 804-7040 or info@frymanpc.com to schedule a consultation."
+      }
+    }
+  ]
+};
+
+const litigationDisplayFaqs = [
+  {
+    q: "What is commercial litigation?",
+    a: "Commercial litigation encompasses legal disputes between businesses or involving business matters, including contract disputes, partner and shareholder disputes, intellectual property misappropriation, breach of fiduciary duty, and other conflicts arising from business relationships. It's handled in court, arbitration, or mediation.",
+  },
+  {
+    q: "What courts does Fryman PC practice in?",
+    a: "We represent clients in New York and New Jersey state and federal courts. We also handle matters in mediation and arbitration proceedings throughout the region.",
+  },
+  {
+    q: "How long does a commercial litigation case take?",
+    a: "It depends on complexity and whether the case settles. Emergency injunction matters can be resolved within weeks. Most commercial litigation runs 12 to 36 months, though many cases settle before trial.",
+  },
+  {
+    q: "Does Fryman PC handle arbitration?",
+    a: "Yes. Many business contracts require arbitration, and we have significant experience in commercial arbitration proceedings.",
+  },
+  {
+    q: "When should a founder call a litigator?",
+    a: "As early as possible, ideally before a dispute becomes formal. Early counsel helps you understand your rights, avoid missteps, and approach the situation from the strongest possible position.",
+  },
+];
+
+const approachItems = [
+  {
+    title: "Assess Early, Advise Honestly",
+    description: "We analyze your legal position, identify strengths and weaknesses, and tell you what we actually think, not what you want to hear. Early, accurate assessment shapes the strategy.",
+  },
+  {
+    title: "Align Strategy with Business Goals",
+    description: "Do you want to preserve a business relationship? End it cleanly? Recover damages? Prevent the other side from taking an action? Your objectives drive our litigation strategy.",
+  },
+  {
+    title: "Handle Litigation and Transactional Issues Together",
+    description: "Most disputes have a transactional dimension. Because Fryman PC handles both litigation and corporate matters, we can address both sides of your problem under one roof.",
+  },
+  {
+    title: "Prepare for Trial",
+    description: "We prepare every case as though it will go to trial. That preparation creates settlement leverage and ensures we're ready if the other side won't negotiate.",
+  },
+  {
+    title: "Move at Your Speed",
+    description: "Litigation doesn't have to move slowly. We staff cases efficiently, communicate constantly, and make decisions quickly. You'll always know the status of your case.",
+  },
+];
 
 const litigationAreas = [
   {
@@ -74,6 +194,18 @@ const litigationAreas = [
     slug: "civil-rico",
     icon: Scale,
     description: "RICO claims are among the most complex commercial disputes. We prosecute and defend cases involving organized fraud, mail and wire fraud, and racketeering activity.",
+  },
+  {
+    title: "Defamation",
+    slug: "defamation",
+    icon: FileText,
+    description: "We represent businesses and individuals in defamation actions, including claims arising from false online reviews and other false and disparaging statements.",
+  },
+  {
+    title: "Commercial Real Estate Disputes",
+    slug: "commercial-real-estate-disputes",
+    icon: Building,
+    description: "We handle commercial real estate litigation including lease disputes, purchase and sale agreement breaches, and related commercial property conflicts.",
   },
 ];
 
@@ -219,12 +351,12 @@ function Hero() {
           </motion.div>
           
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-foreground leading-[1.1] tracking-tight" data-testid="text-hero-headline">
-            When a dispute threatens their business,{" "}
-            <span className="text-primary">founders call us.</span>
+            Commercial Litigation for Founders,{" "}
+            <span className="text-primary">Entrepreneurs & Investors</span>
           </h1>
           
           <p className="mt-8 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed" data-testid="text-hero-subheadline">
-            Fryman PC is a commercial litigation firm based in New York representing founders, entrepreneurs, and investors in business disputes. Our practice covers breach of contract, business dissolution, breach of fiduciary duty, employment disputes, intellectual property litigation, franchise law, and civil RICO claims. We represent clients in New York and New Jersey state and federal courts, as well as in arbitration and mediation.
+            Fryman PC handles commercial litigation for founders, entrepreneurs, and investors in New York and New Jersey. We represent clients in contract disputes, business dissolution, intellectual property misappropriation, breach of fiduciary duty claims, employment disputes, and other high-stakes commercial matters, in state and federal courts, and in mediation and arbitration.
           </p>
           
           <div className="mt-6 flex flex-wrap justify-center gap-4 text-sm text-muted-foreground">
@@ -889,6 +1021,84 @@ function ContactSection() {
   );
 }
 
+function OurApproach() {
+  return (
+    <section className="py-20 sm:py-28 bg-background">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
+        >
+          <p className="text-primary font-medium mb-4">Our Approach</p>
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground" data-testid="text-approach-headline">
+            How We Handle Commercial Litigation
+          </h2>
+        </motion.div>
+        
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+          {approachItems.map((item, index) => (
+            <motion.div
+              key={index}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: index * 0.05 }}
+            >
+              <Card className="p-8 border-border/50 h-full hover:border-primary/30 hover:shadow-lg transition-all duration-300" data-testid={`approach-card-${index}`}>
+                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mb-5 text-primary font-bold">
+                  {index + 1}
+                </div>
+                <h3 className="text-xl font-semibold text-foreground mb-3">{item.title}</h3>
+                <p className="text-muted-foreground leading-relaxed">{item.description}</p>
+              </Card>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function LitigationFAQ() {
+  return (
+    <section className="py-20 sm:py-28 bg-muted/20">
+      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-12"
+        >
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground" data-testid="text-lit-faq-headline">
+            Frequently Asked Questions
+          </h2>
+        </motion.div>
+        
+        <div className="grid grid-cols-1 gap-6">
+          {litigationDisplayFaqs.map((faq, index) => (
+            <motion.div
+              key={index}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: index * 0.05 }}
+            >
+              <Card className="p-6 sm:p-8 border-border/50" data-testid={`card-lit-faq-${index}`}>
+                <h3 className="font-serif text-lg sm:text-xl font-bold text-foreground mb-3">{faq.q}</h3>
+                <p className="text-muted-foreground leading-relaxed">{faq.a}</p>
+              </Card>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function PracticeAreasGrid() {
   return (
     <section className="py-20 sm:py-28 bg-gradient-to-b from-primary/5 to-background">
@@ -1028,17 +1238,10 @@ export default function Litigation() {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Commercial Litigation Attorneys | Fryman PC"
-        description="Fryman PC represents founders, entrepreneurs, and investors in commercial litigation. Practice areas include breach of contract, business dissolution, breach of fiduciary duty, employment disputes, IP litigation, franchise law, and civil RICO."
-        schema={{
-          "@context": "https://schema.org",
-          "@type": "Service",
-          "name": "Commercial Litigation",
-          "provider": { "@type": "LegalService", "name": "Fryman PC" },
-          "description": "Commercial litigation services for founders, entrepreneurs, and investors including contract disputes, business dissolution, IP litigation, and more.",
-          "areaServed": ["New York", "New Jersey"],
-          "serviceType": "Commercial Litigation"
-        }}
+        title="Commercial Litigation Lawyers for Founders & Entrepreneurs | Fryman PC"
+        description="Fryman PC handles commercial litigation for founders, entrepreneurs, and investors in New York and New Jersey. Contract disputes, business dissolution, IP misappropriation, breach of fiduciary duty, employment disputes, and more."
+        canonical="https://fryman-pc.replit.app/litigation"
+        schema={[litigationServiceSchema, litigationFaqSchema]}
       />
       <Header />
       <main className="pt-20 sm:pt-24">
@@ -1052,6 +1255,8 @@ export default function Litigation() {
         <ThirdTestimonial />
         <StrategicAdvantages />
         <FourthTestimonial />
+        <OurApproach />
+        <LitigationFAQ />
         <FinalCTA />
         <ContactSection />
         <PracticeAreasGrid />

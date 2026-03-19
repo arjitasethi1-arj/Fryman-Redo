@@ -69,11 +69,22 @@ The schema includes:
 
 ### SEO & AEO (Answer Engine Optimization)
 - **react-helmet-async**: Dynamic per-page meta tags (title, description, OG tags)
-- **SEO Component**: Reusable `client/src/components/seo.tsx` for meta tags and JSON-LD schema
-- **JSON-LD Schema**: LegalService schema in index.html, per-page Service/FAQPage/ContactPage/Person/Blog schemas
-- **FAQ Page**: Dedicated FAQ page at `/faq` with FAQPage schema covering commercial litigation, services, and working with the firm
-- **Practice Area FAQs**: Each of the 11 practice area detail pages includes FAQ sections with FAQPage schema markup
-- **AEO Lead Paragraphs**: Homepage, litigation, and corporate pages have AEO-optimized lead paragraphs that directly answer "what is this?" for AI assistants
+- **SEO Component**: Reusable `client/src/components/seo.tsx` for meta tags, canonical URLs, and JSON-LD schema (supports single or array of schemas)
+- **Canonical URLs**: All pages set canonical URLs under `https://fryman-pc.replit.app/`
+- **JSON-LD Schema per page**:
+  - Homepage: LegalService + FAQPage (dual schema)
+  - Litigation: Service + FAQPage (dual schema, expanded serviceType with 10 practice areas)
+  - Corporate: Service + FAQPage (dual schema, expanded serviceType with 8 service types)
+  - FAQ: FAQPage (13 questions across 6 categories)
+  - Contact: ContactPage with openingHours and contactPoint
+  - Attorney pages: Person schema with alumniOf, knowsAbout, hasCredential per attorney
+  - Practice area detail pages: individual FAQPage schemas
+  - Blog: BlogPosting schema
+  - index.html: Global LegalService schema with employee list
+- **AEO-Optimized Copy**: All pages use lead paragraphs that directly answer "what is this?" for AI assistants
+- **FAQ Sections**: Homepage (3 display + 4 schema), Litigation (5 display + 5 schema), Corporate (4 display + 4 schema), Contact (4 display), FAQ page (17 display + 13 schema)
+- **Phone number**: (516) 804-7040 (consistent across all pages)
+- **AEO source document**: `attached_assets/Pasted--Fryman-PC-AEO-Optimized-Copy-Schema-Complete-Ready-to-_1773950485124.txt`
 
 ### Voice & Style Guide Rules
 - No banned words: navigate, landscape, leverage, robust, seamless, holistic, trusted advisor

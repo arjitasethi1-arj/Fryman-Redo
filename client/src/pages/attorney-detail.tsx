@@ -18,6 +18,67 @@ import matthewHoltImg from "@assets/MatthewHolt_1769718804590.jpeg";
 import mosheLapinImg from "@assets/IMG_0660_(1)_1773948375981.jpeg";
 import { SEO } from "@/components/seo";
 
+const attorneySchemaData: Record<string, object> = {
+  "david-j-fryman": {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "David J. Fryman",
+    "jobTitle": "Founder & Principal",
+    "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+    "email": "dfryman@frymanpc.com",
+    "sameAs": ["https://www.linkedin.com/in/david-fryman"],
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "Fordham University School of Law"},
+      {"@type": "CollegeOrUniversity", "name": "Brandeis University"}
+    ],
+    "knowsAbout": ["Commercial Litigation", "Intellectual Property", "Real Estate Disputes", "Business Dissolution", "Breach of Fiduciary Duty", "Civil RICO", "Franchise Law", "Defamation"],
+    "hasCredential": "Member, New York State, New York City, and Nassau County Bar Associations"
+  },
+  "david-yeger": {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "David Yeger",
+    "jobTitle": "Of Counsel",
+    "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+    "email": "dyeger@frymanpc.com",
+    "sameAs": ["https://www.linkedin.com/in/david-yeger-4a18345"],
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Fordham University School of Law"},
+    "knowsAbout": ["Commercial Litigation", "Real Estate", "Contract Disputes", "Bankruptcy", "Governmental Agency Proceedings", "Business Torts", "Business Divorce", "Corporate Buyouts"]
+  },
+  "sarah-ratner": {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sarah Ratner",
+    "jobTitle": "Associate & Chief Operating Officer",
+    "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+    "email": "sratner@frymanpc.com",
+    "sameAs": ["https://www.linkedin.com/in/sarah-ratner-8093aa39"],
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Pennsylvania Law School"},
+    "knowsAbout": ["Commercial Litigation", "Breach of Contract", "Labor and Employment", "Bankruptcy", "Product Liability"]
+  },
+  "matthew-holt": {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Matthew Holt",
+    "jobTitle": "Attorney",
+    "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+    "email": "mholt@frymanpc.com",
+    "sameAs": ["https://www.linkedin.com/in/matthewholtjd/"],
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Arizona State University"},
+    "knowsAbout": ["Business Litigation", "Corporate Governance", "Business Transactions", "Technology Law", "Fractional General Counsel", "Smart Contracts"]
+  },
+  "moshe-d-lapin": {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Moshe D. Lapin",
+    "jobTitle": "Counsel",
+    "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+    "email": "mlapin@frymanpc.com",
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "The George Washington University Law School"},
+    "knowsAbout": ["Intellectual Property", "Trademark Registration", "Copyright", "Business Transactions", "Entity Formation", "Partnership Agreements", "Business Acquisitions"]
+  },
+};
+
 const attorneysData: Record<string, {
   name: string;
   title: string;
@@ -206,14 +267,14 @@ export default function AttorneyDetail() {
       <SEO
         title={`${attorney.name} - ${attorney.title} | Fryman PC`}
         description={attorney.bio[0]}
-        schema={{
+        canonical={`https://fryman-pc.replit.app/attorneys/${slug}`}
+        schema={attorneySchemaData[slug] || {
           "@context": "https://schema.org",
           "@type": "Person",
           "name": attorney.name,
           "jobTitle": attorney.title,
           "worksFor": { "@type": "LegalService", "name": "Fryman PC" },
           "email": attorney.email,
-          ...(attorney.linkedin ? { "sameAs": [attorney.linkedin] } : {})
         }}
       />
       <Header />
