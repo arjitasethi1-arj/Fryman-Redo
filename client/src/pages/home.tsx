@@ -437,6 +437,9 @@ export default function Home() {
                           <li className="flex items-center gap-2"><CheckCircle className="h-3.5 w-3.5 text-primary flex-shrink-0" /> Breach of fiduciary duty</li>
                           <li className="flex items-center gap-2"><CheckCircle className="h-3.5 w-3.5 text-primary flex-shrink-0" /> Employment disputes</li>
                           <li className="flex items-center gap-2"><CheckCircle className="h-3.5 w-3.5 text-primary flex-shrink-0" /> Civil RICO and business fraud</li>
+                          <li className="flex items-center gap-2"><CheckCircle className="h-3.5 w-3.5 text-primary flex-shrink-0" /> Franchise disputes</li>
+                          <li className="flex items-center gap-2"><CheckCircle className="h-3.5 w-3.5 text-primary flex-shrink-0" /> Defamation</li>
+                          <li className="flex items-center gap-2"><CheckCircle className="h-3.5 w-3.5 text-primary flex-shrink-0" /> Commercial real estate disputes</li>
                         </ul>
                         <div className="flex items-center gap-2 text-primary font-medium">
                           Explore Litigation
