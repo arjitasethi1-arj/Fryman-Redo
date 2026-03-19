@@ -15,6 +15,7 @@ import davidFrymanImg from "@assets/DavidBlue-web_1769717661579.jpeg";
 import davidYegerImg from "@assets/IMG_0660_1769718809224.jpeg";
 import sarahRatnerImg from "@assets/SarahR-web_1769718800825.jpeg";
 import matthewHoltImg from "@assets/MatthewHolt_1769718804590.jpeg";
+import mosheLapinImg from "@assets/IMG_0660_(1)_1773948375981.jpeg";
 import { SEO } from "@/components/seo";
 
 const attorneysData: Record<string, {
@@ -103,6 +104,22 @@ const attorneysData: Record<string, {
     admissions: ["New York", "Arizona", "California", "Maryland"],
     personal: "He has a goal to golf in every state, and he enjoys surfing, exploring the Canadian wilderness, and Smart Contracts.",
   },
+  "moshe-d-lapin": {
+    name: "Moshe D. Lapin",
+    title: "Counsel",
+    image: mosheLapinImg,
+    email: "mlapin@frymanpc.com",
+    bio: [
+      "Moshe Lapin focuses his practice on intellectual property and business transactions. He has handled over 1,000 trademark and copyright matters and has successfully litigated and negotiated settlements with major North American brands including Time Inc., The Coca-Cola Company, Ford Motors, Apple Inc., and Blackberry.",
+      "His corporate practice covers entity formation, partnership and shareholder agreements, service agreements, and employment contracts. He also assists companies through liquidity events including business sales, acquisitions, and asset and stock purchases. Moshe litigates at the state and federal trial level, handles federal appeals at U.S. Courts of Appeal, and maintains a large Trademark Trial and Appeal Board practice at the USPTO.",
+      "Prior to joining Fryman PC, Moshe began his legal career at a large international law firm and later founded his own firm to provide affordable, high-end legal services to small and mid-size businesses, serving over 1,000 clients. He is a repeat guest lecturer at The George Washington University Law School on business law topics.",
+    ],
+    education: [
+      "J.D., The George Washington University Law School",
+      "B.A. in Talmudic Law, Yeshiva College of the Nation's Capital",
+    ],
+    admissions: ["New York", "California", "Maryland", "United States Virgin Islands"],
+  },
 };
 
 const attorneys = [
@@ -110,6 +127,7 @@ const attorneys = [
   { name: "David Yeger", slug: "david-yeger" },
   { name: "Sarah Ratner", slug: "sarah-ratner" },
   { name: "Matthew Holt", slug: "matthew-holt" },
+  { name: "Moshe D. Lapin", slug: "moshe-d-lapin" },
 ];
 
 function Header() {

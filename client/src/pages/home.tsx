@@ -41,6 +41,7 @@ const attorneyLinks = [
   { name: "David Yeger", href: "/attorneys/david-yeger" },
   { name: "Sarah Ratner", href: "/attorneys/sarah-ratner" },
   { name: "Matthew Holt", href: "/attorneys/matthew-holt" },
+  { name: "Moshe D. Lapin", href: "/attorneys/moshe-d-lapin" },
 ];
 
 export default function Home() {
