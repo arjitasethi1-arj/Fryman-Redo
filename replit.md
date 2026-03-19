@@ -78,11 +78,12 @@ The schema includes:
   - FAQ: FAQPage (13 questions across 6 categories)
   - Contact: ContactPage with openingHours and contactPoint
   - Attorney pages: Person schema with alumniOf/knowsAbout/hasCredential per attorney + ItemList schema + FAQPage schema (3 questions)
+  - Fractional GC (`/fractional-general-counsel`): Service schema with Offer tiers + FAQPage (7 questions), dedicated standalone page
   - Practice area detail pages: individual FAQPage schemas
   - Blog: BlogPosting schema
   - index.html: Global LegalService schema with employee list
 - **AEO-Optimized Copy**: All pages use lead paragraphs that directly answer "what is this?" for AI assistants
-- **FAQ Sections**: Homepage (3 display + 4 schema), Litigation (5 display + 5 schema), Corporate (4 display + 4 schema), Contact (4 display), FAQ page (17 display + 13 schema)
+- **FAQ Sections**: Homepage (3 display + 4 schema), Litigation (5 display + 5 schema), Corporate (4 display + 4 schema), Fractional GC (8 display + 7 schema), Contact (4 display), FAQ page (17 display + 13 schema)
 - **Phone number**: (516) 804-7040 (consistent across all pages)
 - **AEO source document**: `attached_assets/Pasted--Fryman-PC-AEO-Optimized-Copy-Schema-Complete-Ready-to-_1773950485124.txt`
 

@@ -1,0 +1,282 @@
+# Fryman PC — Fractional General Counsel Page
+## AEO-Optimized Copy & Schema — Ready to Implement
+
+---
+
+## META TAGS
+```html
+<title>Fractional General Counsel for Startups & Small Businesses | Fryman PC</title>
+<meta name="description" content="Fryman PC offers fractional general counsel services for startups and small businesses in New York. Ongoing legal support, contract review, and business legal guidance at a fraction of the cost of in-house counsel.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fryman-pc.replit.app/fractional-general-counsel">
+<meta property="og:title" content="Fractional General Counsel for Startups & Small Businesses | Fryman PC">
+<meta property="og:description" content="Ongoing legal support for growing businesses. Contract review, legal strategy, and dedicated attorney access — without the cost of a full-time hire.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fryman-pc.replit.app/fractional-general-counsel">
+```
+
+---
+
+## SCHEMA MARKUP
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Fractional General Counsel",
+  "alternateName": "Fractional GC",
+  "provider": {
+    "@type": "LegalService",
+    "name": "Fryman PC",
+    "telephone": "(516) 804-7040",
+    "email": "info@frymanpc.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Long Island",
+      "addressRegion": "NY",
+      "addressCountry": "US"
+    },
+    "url": "https://fryman-pc.replit.app"
+  },
+  "description": "Fractional general counsel services for startups and small businesses. Fryman PC provides ongoing legal support on a retainer basis, including contract review and drafting, legal strategy consultations, and dedicated attorney access — at a fraction of the cost of in-house counsel.",
+  "areaServed": ["New York", "New Jersey", "United States"],
+  "serviceType": "Fractional General Counsel",
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Startup Tier",
+      "description": "4 hours of legal support per month for startups that need regular legal support as they grow. Includes contract review and drafting, legal strategy consultations, priority response times, and rollover of up to 2 unused hours. 3-month commitment required."
+    },
+    {
+      "@type": "Offer",
+      "name": "Small Business Tier",
+      "description": "2 hours of legal support per month for small businesses that need reliable legal guidance on a regular basis. Includes contract review, legal consultations, email support, and discounted rates for additional hours. 3-month commitment required."
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Fractional GC Services",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Contract Review and Drafting"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Legal Strategy Consultations"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Business and Legal Planning"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Priority Attorney Access"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Coordination with Specialized Counsel"}}
+    ]
+  }
+}
+```
+
+---
+
+## PAGE HEADLINE
+**Fractional General Counsel for Startups & Small Businesses**
+
+---
+
+## LEAD PARAGRAPH (AEO-Critical — Do Not Shorten)
+Fryman PC offers fractional general counsel services for startups and small businesses in New York. As a fractional GC, we serve as your company's ongoing legal team — on a part-time retainer basis — providing contract review, legal strategy, and dedicated attorney access at a fraction of the cost of full-time in-house counsel.
+
+---
+
+## BODY SECTION 1: THE PROBLEM
+
+**Growing businesses need legal guidance constantly — not just during emergencies.**
+
+A supplier contract arrives and needs review by Friday. An employee situation requires immediate attention. A potential partner wants to see your standard terms. A vendor proposes changes to an agreement you've never analyzed carefully.
+
+Each of these moments requires a lawyer who already knows your business — your industry, your agreements, your risk tolerance, your goals. Not someone starting from scratch on every call.
+
+That is what fractional general counsel provides.
+
+---
+
+## SERVICE TIERS SECTION
+
+*(Keep your existing tier design — just update the surrounding copy as follows)*
+
+### Startup Tier — 4 hours/month
+**3-month commitment**
+
+For startups that need consistent legal support as they build.
+
+- 4 hours of legal support monthly
+- Contract review and drafting
+- Legal strategy consultations
+- Priority response times
+- Rollover of unused hours (up to 2 hours)
+
+### Small Business Tier — 2 hours/month
+**3-month commitment**
+
+For established small businesses that need reliable legal guidance on a regular basis.
+
+- 2 hours of legal support monthly
+- Contract review
+- Legal consultations
+- Email support
+- Discounted rates for additional hours
+
+---
+
+## WHO THIS IS FOR SECTION
+
+**Fractional general counsel is built for:**
+
+- **Startups** that need consistent legal support without full-time overhead
+- **Small businesses** requiring regular contract review and business guidance
+- **Growing companies** preparing for investment, fundraising, or acquisition
+- **Businesses** that want proactive legal risk management — not reactive crisis response
+- **Founders** who need a legal team that knows their business, not just their matter
+
+---
+
+## INCLUDED SERVICES SECTION
+
+**What your retainer includes:**
+
+- A dedicated Fryman PC attorney who learns your business, your industry, and your goals
+- Regular check-ins and priority access when issues arise
+- Contract review, drafting, and negotiation support
+- Business and legal planning aligned with your growth stage
+- Coordination with specialized litigation or IP counsel when matters escalate
+
+---
+
+## FAQ SECTION — DISPLAY COPY
+
+**What is fractional general counsel?**
+Fractional general counsel is an arrangement where a law firm provides ongoing legal support to a business on a part-time or retainer basis, serving the role of in-house counsel at a fraction of the cost. This gives growing businesses consistent access to experienced legal advice — without the overhead of a full-time hire.
+
+**How is fractional general counsel different from hiring a lawyer for a specific matter?**
+With fractional general counsel, your attorney learns your business, industry, and goals over time. Instead of starting from scratch each time an issue arises, your attorney already has context — and can provide faster, more informed advice. It is a relationship, not a transaction.
+
+**Who provides fractional GC services at Fryman PC?**
+Matthew Holt, an attorney at Fryman PC licensed in New York, Arizona, California, and Maryland, focuses specifically on providing fractional general counsel services to founders and startups. He has experience in business litigation, corporate governance, business transactions, and technology.
+
+**What types of legal work does a fractional GC handle?**
+A fractional GC typically handles contract review and drafting, vendor and customer agreements, employment matters, equity documentation, corporate governance questions, regulatory compliance guidance, and general legal risk management. For matters requiring specialized expertise — such as litigation or trademark registration — Fryman PC coordinates with the appropriate attorneys within the firm.
+
+**Is fractional general counsel right for my startup?**
+If your business regularly encounters legal questions but isn't ready for a full-time in-house hire, fractional GC is likely the right fit. It's particularly valuable for startups approaching fundraising, businesses entering new contracts frequently, and companies dealing with employment or vendor matters on an ongoing basis.
+
+**How is the monthly retainer structured?**
+Fryman PC offers two tiers: a Startup Tier (4 hours/month, 3-month commitment) and a Small Business Tier (2 hours/month, 3-month commitment). Unused Startup Tier hours roll over up to 2 hours per month. Additional hours beyond the retainer are available at discounted rates.
+
+**What happens if I need more than my monthly hours?**
+Additional hours beyond your monthly retainer are available at discounted rates. For significant matters that fall outside routine legal support — such as litigation or a complex transaction — those are handled separately.
+
+**Can Fryman PC handle litigation if a dispute arises?**
+Yes. Because Fryman PC is a full-service commercial litigation and corporate firm, your fractional GC attorney can immediately bring in the firm's litigation team if a dispute arises — with no handoff delay and no need to re-explain your situation to outside counsel.
+
+---
+
+## FAQ SCHEMA
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is fractional general counsel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fractional general counsel is an arrangement where a law firm provides ongoing legal support to a business on a part-time or retainer basis, serving the role of in-house counsel at a fraction of the cost. Fryman PC's fractional GC service gives startups and small businesses in New York consistent access to experienced legal advice — without the overhead of a full-time hire."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is fractional general counsel different from hiring a lawyer for a specific matter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With fractional general counsel, the attorney learns your business, industry, and goals over time. Instead of starting from scratch each time an issue arises, your attorney already has context — and can provide faster, more informed advice. It is an ongoing relationship, not a one-time transaction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who provides fractional GC services at Fryman PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Matthew Holt, an attorney at Fryman PC licensed in New York, Arizona, California, and Maryland, focuses specifically on providing fractional general counsel services to founders and startups. He has experience in business litigation, corporate governance, business transactions, and technology law."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What types of legal work does a fractional general counsel handle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A fractional GC typically handles contract review and drafting, vendor and customer agreements, employment matters, equity documentation, corporate governance questions, and general legal risk management. For matters requiring specialized expertise — such as litigation or trademark registration — Fryman PC coordinates with the appropriate attorneys within the firm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does fractional general counsel cost at Fryman PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC offers two fractional GC tiers: a Startup Tier (4 hours of legal support per month, 3-month commitment) and a Small Business Tier (2 hours per month, 3-month commitment). Additional hours beyond the monthly retainer are available at discounted rates. Contact Fryman PC at (516) 804-7040 or info@frymanpc.com for pricing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Fryman PC handle litigation if a dispute arises while I'm on a fractional GC retainer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Because Fryman PC is a full-service commercial litigation and corporate firm, your fractional GC attorney can immediately bring in the firm's litigation team if a dispute arises — with no handoff delay and no need to re-explain your situation to outside counsel."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Fryman PC's fractional general counsel service available outside New York?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC's attorneys are licensed in New York, New Jersey, California, Arizona, Maryland, and Delaware. The firm's fractional GC services are available to businesses operating in or governed by the laws of those states. Contact the firm to discuss your specific situation."
+      }
+    }
+  ]
+}
+```
+
+---
+
+## CTA SECTION
+
+**Let's talk about your situation.**
+
+Tell us what you're dealing with. We'll give you an honest assessment of whether fractional general counsel makes sense — and what it would look like for your business.
+
+[Schedule a Call →]
+**(516) 804-7040** | **info@frymanpc.com**
+
+*Attorney Advertising. Prior results do not guarantee a similar outcome.*
+
+---
+
+## IMPLEMENTATION NOTES
+
+### Key AEO improvements over current copy:
+
+1. **Lead paragraph** — Current page has no AEO-ready opening. The new lead paragraph directly defines the service, names the firm, and includes location — all signals AI assistants need to cite this page.
+
+2. **Matthew Holt named explicitly** — Current page never says who delivers this service. AI assistants build entity associations; naming the attorney dramatically improves citability.
+
+3. **Litigation escalation path noted** — One of the firm's biggest differentiators (full litigation team available) wasn't mentioned at all. Added to FAQ.
+
+4. **Schema with Offer objects** — The two pricing tiers are now structured data that AI assistants and Google can parse directly.
+
+5. **7-question FAQ schema** — FAQPage schema is the single highest-ROI AEO element. Each answer is written to be cited verbatim by an AI assistant.
+
+### Add to `<head>`:
+```html
+<title>Fractional General Counsel for Startups & Small Businesses | Fryman PC</title>
+<meta name="description" content="Fryman PC offers fractional general counsel services for startups and small businesses in New York. Ongoing legal support, contract review, and business legal guidance at a fraction of the cost of in-house counsel.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fryman-pc.replit.app/fractional-general-counsel">
+
+<script type="application/ld+json">
+{ ...Service schema from above... }
+</script>
+
+<script type="application/ld+json">
+{ ...FAQPage schema from above... }
+</script>
+```

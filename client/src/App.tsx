@@ -15,6 +15,7 @@ import BlogPost from "@/pages/blog-post";
 import Litigation from "@/pages/litigation";
 import Corporate from "@/pages/corporate";
 import FAQ from "@/pages/faq";
+import FractionalGC from "@/pages/fractional-gc";
 
 function Router() {
   return (
@@ -24,6 +25,7 @@ function Router() {
       <Route path="/contact-us" component={Contact} />
       <Route path="/litigation" component={Litigation} />
       <Route path="/corporate" component={Corporate} />
+      <Route path="/fractional-general-counsel" component={FractionalGC} />
       <Route path="/practice-areas" component={PracticeAreas} />
       <Route path="/practice-areas/:slug" component={PracticeAreaDetail} />
       <Route path="/attorneys/:slug" component={AttorneyDetail} />

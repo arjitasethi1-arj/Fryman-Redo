@@ -215,7 +215,7 @@ export default function PracticeAreas() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: index * 0.05 }}
                   >
-                    <Link href={`/practice-areas/${area.slug}`}>
+                    <Link href={area.slug === "fractional-general-counsel" ? "/fractional-general-counsel" : `/practice-areas/${area.slug}`}>
                       <Card className="p-6 border-border/50 h-full hover:border-primary/30 hover:shadow-xl transition-all duration-300 cursor-pointer group">
                         <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
                           <area.icon className="h-6 w-6 text-primary" />

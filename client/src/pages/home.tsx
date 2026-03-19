@@ -37,7 +37,7 @@ const litigationLinks = [
 
 const corporateLinks = [
   { name: "View All Corporate", href: "/corporate" },
-  { name: "Fractional General Counsel", href: "/practice-areas/fractional-general-counsel" },
+  { name: "Fractional General Counsel", href: "/fractional-general-counsel" },
   { name: "Trademarks", href: "/practice-areas/trademarks" },
   { name: "Startup Formation", href: "/practice-areas/startup-formation" },
   { name: "Contracts & Agreements", href: "/practice-areas/contracts-agreements" },

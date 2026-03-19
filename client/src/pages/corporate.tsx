@@ -275,7 +275,7 @@ export default function Corporate() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: index * 0.05 }}
                 >
-                  <Link href={`/practice-areas/${area.slug}`}>
+                  <Link href={area.slug === "fractional-general-counsel" ? "/fractional-general-counsel" : `/practice-areas/${area.slug}`}>
                     <Card className="p-6 h-full hover:shadow-lg transition-all duration-300 cursor-pointer group border-border/50 hover:border-primary/30" data-testid={`card-corporate-area-${index}`}>
                       <div className="flex items-start gap-4">
                         <div className="p-3 rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors flex-shrink-0">
