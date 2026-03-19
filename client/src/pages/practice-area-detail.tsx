@@ -13,7 +13,6 @@ import {
   Store,
   Lightbulb,
   Scale,
-  Clock,
   CheckCircle,
 } from "lucide-react";
 import { SEO } from "@/components/seo";
@@ -199,30 +198,6 @@ const practiceAreasData: Record<string, {
       { q: "What does a plaintiff need to prove in a civil RICO case?", a: "A plaintiff must prove the existence of an enterprise, a pattern of racketeering activity (at least two predicate acts), that the defendant conducted or participated in the enterprise through the racketeering activity, and that the plaintiff suffered injury as a result." },
     ],
   },
-  "fractional-general-counsel": {
-    title: "Fractional General Counsel",
-    icon: Clock,
-    heroDescription: "Ongoing legal support at a fraction of the cost.",
-    overview: "Growing businesses need legal guidance all the time, not just during emergencies. A supplier contract arrives and needs review by Friday. An employee situation requires immediate attention. A potential partner wants to see your standard terms. You need someone who knows your business well enough to answer quickly and correctly. That is what this service provides.",
-    situations: [
-      "Startups needing consistent legal support without full-time overhead",
-      "Small businesses requiring contract review and business guidance",
-      "Growing companies preparing for investment or acquisition",
-      "Businesses wanting proactive legal risk management",
-      "Companies needing a legal team on retainer",
-    ],
-    approach: [
-      "A dedicated attorney who learns your business and industry",
-      "Regular check-ins and priority access when issues arise",
-      "Contract review, drafting, and negotiation support",
-      "Business and legal planning",
-      "Coordination with specialized counsel when needed",
-    ],
-    faqs: [
-      { q: "What is fractional general counsel?", a: "Fractional general counsel is an arrangement where a law firm provides ongoing legal support to a business on a part-time or retainer basis, serving the role of in-house counsel at a fraction of the cost. This gives growing businesses consistent access to legal advice without the expense of a full-time hire." },
-      { q: "How is fractional general counsel different from hiring a law firm for a specific matter?", a: "With fractional general counsel, the attorney learns your business, industry, and goals over time. Instead of starting from scratch on each issue, your attorney already has context and can provide faster, more informed advice. It is a relationship, not a transaction." },
-    ],
-  },
   "trademarks": {
     title: "Trademarks",
     icon: Shield,
@@ -345,37 +320,6 @@ const practiceAreasData: Record<string, {
   },
 };
 
-const tiers = [
-  {
-    name: "Startup Tier",
-    hours: "4 hours",
-    period: "per month",
-    commitment: "3-month commitment",
-    description: "For startups that need regular legal support as they grow.",
-    features: [
-      "4 hours of legal support monthly",
-      "Contract review and drafting",
-      "Legal strategy consultations",
-      "Priority response times",
-      "Rollover of unused hours (up to 2)",
-    ],
-  },
-  {
-    name: "Small Business Tier",
-    hours: "2 hours",
-    period: "per month",
-    commitment: "3-month commitment",
-    description: "For small businesses that need reliable legal guidance on a regular basis.",
-    features: [
-      "2 hours of legal support monthly",
-      "Contract review",
-      "Legal consultations",
-      "Email support",
-      "Discounted rates for additional hours",
-    ],
-  },
-];
-
 function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md shadow-sm border-b border-border/50">
@@ -453,7 +397,6 @@ export default function PracticeAreaDetail() {
   }
   
   const Icon = area.icon;
-  const isFractionalGC = slug === "fractional-general-counsel";
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
@@ -513,40 +456,6 @@ export default function PracticeAreaDetail() {
         
         <section className="py-16 sm:py-20">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            {isFractionalGC && (
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.15 }}
-                className="mb-16"
-              >
-                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-8">
-                  Service Tiers
-                </h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  {tiers.map((tier, index) => (
-                    <Card key={index} className="p-8 border-border/50 hover:border-primary/30 transition-all">
-                      <h3 className="text-xl font-semibold text-foreground mb-2">{tier.name}</h3>
-                      <div className="flex items-baseline gap-2 mb-2">
-                        <span className="text-4xl font-bold text-primary">{tier.hours}</span>
-                        <span className="text-muted-foreground">{tier.period}</span>
-                      </div>
-                      <p className="text-sm text-muted-foreground mb-4">{tier.commitment}</p>
-                      <p className="text-muted-foreground mb-6">{tier.description}</p>
-                      <ul className="space-y-3">
-                        {tier.features.map((feature, i) => (
-                          <li key={i} className="flex items-start gap-2 text-sm">
-                            <CheckCircle className="h-4 w-4 text-primary flex-shrink-0 mt-0.5" />
-                            <span className="text-muted-foreground">{feature}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </Card>
-                  ))}
-                </div>
-              </motion.div>
-            )}
-            
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
               <motion.div
                 initial={{ opacity: 0, x: -20 }}
@@ -554,7 +463,7 @@ export default function PracticeAreaDetail() {
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
                 <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
-                  {isFractionalGC ? "Who This Is For" : "When You Need Us"}
+                  When You Need Us
                 </h2>
                 <ul className="space-y-4">
                   {area.situations.map((situation, index) => (
@@ -572,7 +481,7 @@ export default function PracticeAreaDetail() {
                 transition={{ duration: 0.6, delay: 0.3 }}
               >
                 <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
-                  {isFractionalGC ? "Included Services" : "Our Approach"}
+                  Our Approach
                 </h2>
                 <ul className="space-y-4">
                   {area.approach.map((item, index) => (
