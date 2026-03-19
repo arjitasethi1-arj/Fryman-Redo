@@ -1,0 +1,1116 @@
+# Fryman PC — AEO-Optimized Copy & Schema
+## Complete, Ready-to-Implement. No Placeholders.
+
+**Firm:** Fryman PC  
+**Phone:** (516) 804-7040  
+**Email:** info@frymanpc.com  
+**Location:** Long Island, NY  
+**Website:** fryman-pc.replit.app  
+
+---
+
+# PAGE 1: HOMEPAGE
+
+## Meta Tags
+```html
+<title>Fryman PC | Commercial Litigation & Corporate Law for Founders</title>
+<meta name="description" content="Fryman PC is a boutique New York law firm representing founders, entrepreneurs, and investors in commercial litigation and corporate matters. Contract disputes, business dissolution, IP litigation, startup formation, and fractional GC services.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fryman-pc.replit.app/">
+<meta property="og:title" content="Fryman PC | Commercial Litigation & Corporate Law for Founders">
+<meta property="og:description" content="Boutique New York law firm for founders, entrepreneurs, and investors. Commercial litigation and corporate legal services.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fryman-pc.replit.app/">
+```
+
+## Schema Markup
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Fryman PC",
+  "description": "Boutique New York law firm representing founders, entrepreneurs, and investors in commercial litigation and corporate legal matters including contract disputes, business dissolution, intellectual property litigation, startup formation, and fractional general counsel services.",
+  "url": "https://fryman-pc.replit.app",
+  "telephone": "(516) 804-7040",
+  "email": "info@frymanpc.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Long Island",
+    "addressRegion": "NY",
+    "addressCountry": "US"
+  },
+  "areaServed": ["New York", "New Jersey", "United States"],
+  "priceRange": "$$$$",
+  "serviceType": [
+    "Commercial Litigation",
+    "Contract Disputes",
+    "Business Dissolution",
+    "Intellectual Property Litigation",
+    "Startup Formation",
+    "Fractional General Counsel",
+    "Trademark Registration",
+    "Breach of Fiduciary Duty",
+    "Employment Disputes"
+  ],
+  "knowsAbout": [
+    "Startup Law",
+    "Founder Disputes",
+    "Business Litigation",
+    "Technology Companies",
+    "Venture Capital",
+    "SAFE Agreements",
+    "Trade Secret Misappropriation",
+    "Corporate Governance"
+  ],
+  "employee": [
+    {
+      "@type": "Person",
+      "name": "David J. Fryman",
+      "jobTitle": "Founder & Principal"
+    },
+    {
+      "@type": "Person",
+      "name": "David Yeger",
+      "jobTitle": "Of Counsel"
+    },
+    {
+      "@type": "Person",
+      "name": "Sarah Ratner",
+      "jobTitle": "Associate & Chief Operating Officer"
+    },
+    {
+      "@type": "Person",
+      "name": "Matthew Holt",
+      "jobTitle": "Attorney"
+    },
+    {
+      "@type": "Person",
+      "name": "Moshe D. Lapin",
+      "jobTitle": "Counsel"
+    }
+  ]
+}
+```
+
+## Hero Section
+
+### Headline
+**Commercial law for startups, entrepreneurs & investors.**
+
+### Subheadline
+Fryman PC is a boutique New York law firm that represents founders, entrepreneurs, and investors in commercial litigation and corporate legal matters.
+
+### Body
+We handle contract disputes, business dissolution, intellectual property litigation, breach of fiduciary duty claims, and employment disputes — alongside corporate work including startup formation, trademark registration, fundraising support, and fractional general counsel services.
+
+Whether you're building your company or fighting to protect it, Fryman PC is built for the legal challenges founders actually face.
+
+---
+
+## What We Do Section
+
+### Litigation
+Contract disputes, founder conflicts, IP misappropriation, and the messy unwinding of business relationships. We handle high-stakes commercial disputes in New York and New Jersey state and federal courts, as well as in mediation and arbitration.
+
+**We litigate:**
+- Breach of contract
+- Business dissolution and partner disputes
+- Trade secret misappropriation
+- Breach of fiduciary duty
+- Employment disputes
+- Civil RICO and business fraud
+- Defamation
+- Franchise disputes
+- Commercial real estate disputes
+
+[Explore Litigation →]
+
+### Corporate
+Corporate formation, fundraising, contracts, trademarks, and fractional general counsel. We help founders build legal structures that work when things go well — and protect them when things don't.
+
+**We handle:**
+- Startup entity formation
+- Trademark registration and IP protection
+- Partnership and shareholder agreements
+- Investment contracts and fundraising support
+- Fractional general counsel services
+- Business acquisitions and sales
+
+[Explore Corporate →]
+
+---
+
+## Why Fryman PC Section
+
+### Headline
+**Built for the people who build companies.**
+
+### Copy
+Fryman PC was founded by David J. Fryman to serve the entrepreneurs, founders, and investors who drive business forward — and to provide them with litigation and corporate counsel that understands how startups actually work.
+
+Our team brings experience across commercial litigation, intellectual property, real estate, employment, corporate transactions, and technology. We handle matters in New York and New Jersey state and federal courts, and our attorneys are licensed across multiple states including New York, New Jersey, California, Arizona, Maryland, and Delaware.
+
+**What sets us apart:**
+- **Senior attorneys on every matter.** Your case is handled by experienced attorneys, not passed to associates.
+- **Startup fluency.** We know the difference between a SAFE and a convertible note. We've seen hundreds of cap tables. You won't spend time educating us.
+- **Litigation and corporate under one roof.** Most disputes have a transactional dimension. We handle both sides.
+- **Trial-ready preparation.** We prepare every case as though it will go to trial — because that preparation is what creates settlement leverage.
+
+---
+
+## Contact Section
+
+### Headline
+**We can help you figure out the right next step.**
+
+[Schedule a Call →]
+
+**(516) 804-7040**  
+**info@frymanpc.com**  
+**Long Island, NY**
+
+---
+
+## Homepage FAQ Section (AEO-Critical — Add to Bottom of Page)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Fryman PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC is a boutique New York law firm representing founders, entrepreneurs, and investors in commercial litigation and corporate legal matters. The firm handles contract disputes, business dissolution, intellectual property litigation, breach of fiduciary duty, employment disputes, startup formation, trademark registration, and fractional general counsel services. The firm is based in Long Island, New York, and represents clients throughout New York and New Jersey."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What types of cases does Fryman PC handle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC handles commercial litigation including contract disputes, business dissolution, intellectual property misappropriation, breach of fiduciary duty, employment disputes, civil RICO, franchise law, defamation, and commercial real estate disputes. On the corporate side, the firm handles startup formation, trademark registration, partnership and shareholder agreements, investment contracts, and fractional general counsel services."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Fryman PC located and what courts does it practice in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC is based in Long Island, New York. The firm represents clients in New York and New Jersey state and federal courts, as well as in mediation and arbitration. The firm's attorneys are licensed in New York, New Jersey, California, Arizona, Maryland, and Delaware."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who founded Fryman PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC was founded by David J. Fryman, who serves as the firm's principal. David is a commercial litigator who represents individuals and companies in commercial, real estate, and intellectual property disputes throughout New York and New Jersey. He is a graduate of Fordham University School of Law and is a member of the New York State, New York City, and Nassau County Bar Associations."
+      }
+    }
+  ]
+}
+```
+
+### FAQ Content (Display on Page)
+
+**What is Fryman PC?**
+Fryman PC is a boutique New York law firm representing founders, entrepreneurs, and investors in commercial litigation and corporate legal matters. We're based in Long Island and handle matters throughout New York and New Jersey.
+
+**Who does Fryman PC represent?**
+We represent founders, entrepreneurs, investors, and businesses — including startups, small businesses, and established companies. We handle both litigation and corporate matters, representing clients across industries including technology, healthcare, real estate, and consumer goods.
+
+**How do I contact Fryman PC?**
+Call us at (516) 804-7040, email info@frymanpc.com, or schedule a call directly through our website.
+
+---
+
+# PAGE 2: LITIGATION PAGE
+
+## Meta Tags
+```html
+<title>Commercial Litigation Lawyers for Founders & Entrepreneurs | Fryman PC</title>
+<meta name="description" content="Fryman PC handles commercial litigation for founders, entrepreneurs, and investors in New York and New Jersey. Contract disputes, business dissolution, IP misappropriation, breach of fiduciary duty, employment disputes, and more.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fryman-pc.replit.app/litigation">
+```
+
+## Schema Markup
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Commercial Litigation",
+  "provider": {
+    "@type": "LegalService",
+    "name": "Fryman PC",
+    "telephone": "(516) 804-7040",
+    "email": "info@frymanpc.com"
+  },
+  "description": "Commercial litigation representation for founders, entrepreneurs, and investors in New York and New Jersey. Handling contract disputes, business dissolution, IP litigation, breach of fiduciary duty, employment disputes, and civil RICO matters.",
+  "areaServed": ["New York", "New Jersey"],
+  "serviceType": [
+    "Contract Dispute Litigation",
+    "Business Dissolution",
+    "Intellectual Property Litigation",
+    "Trade Secret Misappropriation",
+    "Breach of Fiduciary Duty",
+    "Employment Litigation",
+    "Civil RICO",
+    "Franchise Litigation",
+    "Defamation",
+    "Commercial Real Estate Disputes"
+  ]
+}
+```
+
+## Page Content
+
+### Headline
+**Commercial Litigation for Founders, Entrepreneurs & Investors**
+
+### Lead Paragraph (AEO-Critical)
+Fryman PC handles commercial litigation for founders, entrepreneurs, and investors in New York and New Jersey. We represent clients in contract disputes, business dissolution, intellectual property misappropriation, breach of fiduciary duty claims, employment disputes, and other high-stakes commercial matters — in state and federal courts, and in mediation and arbitration.
+
+---
+
+### What We Handle
+
+**Contract Disputes**
+When business agreements break down, you need a litigator who understands both the law and the deal. We represent founders and investors in disputes over partnership and operating agreements, investment contracts and SAFEs, vendor and service agreements, employment and equity compensation agreements, and non-compete and non-solicitation disputes.
+
+*Representative matter: Represented a real estate purchaser in an action for breach of a purchase and sale agreement.*
+
+**Business Dissolution & Partner Disputes**
+Ending a business relationship is rarely simple. We represent clients in dissolution disputes, partner and member buyouts, asset distribution conflicts, shareholder oppression claims, and forced buyout valuations.
+
+*Representative matter: Represented shareholders in the beer wholesale business in arbitration over the valuation of assets and CEO compensation.*
+
+**Intellectual Property Misappropriation**
+Trade secrets, proprietary technology, and confidential information are often a company's most valuable assets. We move quickly to stop misappropriation and recover damages.
+
+*Representative matter: Represented an information technology company in federal court against a former employee for misappropriation of trade secrets and wiretapping.*
+
+**Breach of Fiduciary Duty**
+Business partners, LLC members, and corporate officers and directors owe fiduciary duties to each other and to the company. When those duties are breached — through self-dealing, mismanagement, or abuse of control — we pursue or defend the resulting claims.
+
+**Copyright & Trademark Disputes**
+We handle copyright infringement claims, trademark disputes, licensing disagreements, and related IP litigation for companies of all sizes.
+
+*Representative matters: Defended a textbook manufacturer in a copyright infringement action. Defended an appliance servicing company against trademark infringement and deceptive practices claims.*
+
+**Employment Disputes**
+We represent companies and individuals in employment-related litigation including wage and hour disputes, wrongful termination, non-compete enforcement, and executive compensation disputes.
+
+*Representative matter: Sarah Ratner has represented companies in wage and hour disputes before the New York State and United States Departments of Labor.*
+
+**Civil RICO & Business Fraud**
+We handle complex fraud and racketeering claims in commercial disputes where business fraud rises to the level of federal civil RICO violations.
+
+**Franchise Disputes**
+We represent franchisors and franchisees in disputes involving franchise agreements, territorial rights, termination, and related claims.
+
+**Defamation**
+We represent businesses and individuals in defamation actions, including claims arising from false online reviews and other false and disparaging statements.
+
+*Representative matter: Prosecuted a defamation action on behalf of a restaurant owner for false and disparaging online reviews.*
+
+**Commercial Real Estate Disputes**
+We handle commercial real estate litigation including lease disputes, purchase and sale agreement breaches, and related commercial property conflicts.
+
+---
+
+### Our Approach
+
+**How We Handle Commercial Litigation**
+
+**Assess Early, Advise Honestly**
+We analyze your legal position, identify strengths and weaknesses, and tell you what we actually think — not what you want to hear. Early, accurate assessment shapes the strategy.
+
+**Align Strategy with Business Goals**
+Do you want to preserve a business relationship? End it cleanly? Recover damages? Prevent the other side from taking an action? Your objectives drive our litigation strategy.
+
+**Handle Litigation and Transactional Issues Together**
+Most disputes have a transactional dimension. Because Fryman PC handles both litigation and corporate matters, we can address both sides of your problem under one roof.
+
+**Prepare for Trial**
+We prepare every case as though it will go to trial. That preparation creates settlement leverage and ensures we're ready if the other side won't negotiate.
+
+**Move at Your Speed**
+Litigation doesn't have to move slowly. We staff cases efficiently, communicate constantly, and make decisions quickly. You'll always know the status of your case.
+
+---
+
+### FAQ (AEO-Critical)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is commercial litigation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Commercial litigation encompasses legal disputes between businesses or involving business matters. It includes contract disputes, partnership and shareholder disputes, intellectual property disputes, breach of fiduciary duty claims, employment disputes, and other conflicts arising from business relationships and transactions. Commercial litigation is handled in state or federal court, though many business contracts require arbitration or mediation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What commercial litigation does Fryman PC handle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC handles contract disputes, business dissolution and partner disputes, intellectual property misappropriation (including trade secrets), breach of fiduciary duty, copyright and trademark disputes, employment disputes, civil RICO and business fraud, franchise disputes, defamation, and commercial real estate disputes. The firm represents clients in New York and New Jersey state and federal courts, and in mediation and arbitration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does commercial litigation take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Timelines vary based on case complexity and whether the matter settles or goes to trial. Emergency matters seeking injunctive relief can be resolved within days or weeks. Typical commercial litigation takes 12 to 36 months from filing through trial, though many cases settle before trial. Complex cases or congested courts can take longer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Fryman PC handle arbitration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Fryman PC represents clients in arbitration as well as state and federal court litigation and mediation. Many business contracts include arbitration clauses, and the firm has experience handling complex commercial arbitrations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a founder do if facing a business dispute?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Consult with a commercial litigation attorney early — before making decisions that could affect your legal position. Early consultation helps you understand your rights and options, avoid missteps that could harm your case, and develop an informed strategy. Contact Fryman PC at (516) 804-7040 or info@frymanpc.com to schedule a consultation."
+      }
+    }
+  ]
+}
+```
+
+**Display FAQ:**
+
+**What is commercial litigation?**
+Commercial litigation encompasses legal disputes between businesses or involving business matters — contract disputes, partner and shareholder disputes, intellectual property misappropriation, breach of fiduciary duty, and other conflicts arising from business relationships. It's handled in court, arbitration, or mediation.
+
+**What courts does Fryman PC practice in?**
+We represent clients in New York and New Jersey state and federal courts. We also handle matters in mediation and arbitration proceedings throughout the region.
+
+**How long does a commercial litigation case take?**
+It depends on complexity and whether the case settles. Emergency injunction matters can be resolved within weeks. Most commercial litigation runs 12 to 36 months, though many cases settle before trial.
+
+**Does Fryman PC handle arbitration?**
+Yes. Many business contracts require arbitration, and we have significant experience in commercial arbitration proceedings.
+
+**When should a founder call a litigator?**
+As early as possible — ideally before a dispute becomes formal. Early counsel helps you understand your rights, avoid missteps, and approach the situation from the strongest possible position.
+
+---
+
+### CTA
+**Facing a business dispute?**
+
+We can help you figure out the right next step.
+
+[Schedule a Call →]  
+**(516) 804-7040** | **info@frymanpc.com**
+
+---
+
+# PAGE 3: CORPORATE PAGE
+
+## Meta Tags
+```html
+<title>Corporate Legal Services for Startups & Founders | Fryman PC</title>
+<meta name="description" content="Fryman PC provides corporate legal services for startups, founders, and entrepreneurs in New York. Entity formation, fundraising, trademarks, shareholder agreements, and fractional general counsel.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fryman-pc.replit.app/corporate">
+```
+
+## Schema Markup
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Corporate Legal Services for Startups",
+  "provider": {
+    "@type": "LegalService",
+    "name": "Fryman PC",
+    "telephone": "(516) 804-7040",
+    "email": "info@frymanpc.com"
+  },
+  "description": "Corporate legal services for startups, founders, and entrepreneurs. Entity formation, trademark registration, fundraising support, partnership and shareholder agreements, and fractional general counsel services in New York.",
+  "areaServed": ["New York", "New Jersey"],
+  "serviceType": [
+    "Startup Entity Formation",
+    "Trademark Registration",
+    "Fractional General Counsel",
+    "Partnership Agreements",
+    "Shareholder Agreements",
+    "Investment Contracts",
+    "Business Acquisitions",
+    "Employment Contracts"
+  ]
+}
+```
+
+## Page Content
+
+### Headline
+**Corporate Legal Services for Startups, Founders & Entrepreneurs**
+
+### Lead Paragraph (AEO-Critical)
+Fryman PC provides corporate legal services for startups, founders, and entrepreneurs in New York. We help founders build legal structures that work when things go well — and protect them when they don't. Our corporate practice covers entity formation, trademark registration, partnership and shareholder agreements, investment contracts, and fractional general counsel services.
+
+---
+
+### What We Handle
+
+**Startup Entity Formation**
+Choosing the right entity structure is the first legal decision a founder makes — and one of the most consequential. We help founders select the appropriate structure (LLC, S-Corp, C-Corp), form the entity, establish governance documents, and address co-founder equity arrangements from the start.
+
+**Fractional General Counsel**
+Many startups need senior legal counsel but aren't ready for a full-time in-house attorney. Our fractional GC service gives founders direct access to experienced legal counsel on an ongoing basis — for contracts, negotiations, employment matters, vendor agreements, and strategic legal questions.
+
+*Matthew Holt provides fractional general counsel services in New York and the Sun Valley, with a focus on business litigation, corporate governance, and technology.*
+
+**Trademark Registration & IP Protection**
+Your brand is an asset. Moshe D. Lapin has handled over 1,000 trademark and copyright matters and has successfully negotiated with major brands including Time Inc., The Coca-Cola Company, Ford Motors, Apple Inc., and Blackberry. We handle trademark registration, USPTO proceedings, trademark disputes, and copyright protection.
+
+**Partnership & Shareholder Agreements**
+The agreements that govern founder and investor relationships are among the most important documents a startup will ever sign. We draft and negotiate partnership agreements, operating agreements, shareholder agreements, and LLC member agreements — with an eye toward what happens when things go wrong.
+
+**Investment Contracts & Fundraising Support**
+We assist founders and investors with investment documentation including SAFE agreements, convertible notes, stock purchase agreements, and related fundraising documents.
+
+**Employment Contracts & Equity Agreements**
+We draft and negotiate employment agreements, equity compensation arrangements, offer letters, non-compete and non-solicitation agreements, and confidentiality agreements.
+
+**Business Acquisitions & Sales**
+We assist companies through liquidity events including business sales, acquisitions, asset purchases, and stock purchases. Moshe D. Lapin has guided companies through numerous such transactions.
+
+**Service Agreements & Vendor Contracts**
+We draft and negotiate the commercial contracts that govern how your business operates — master service agreements, SaaS agreements, licensing contracts, and vendor agreements.
+
+---
+
+### Why Fryman PC for Corporate Work
+
+**Litigation-Informed Drafting**
+Our corporate work is informed by what we see in litigation. We know which contract clauses lead to disputes — and how to draft around them.
+
+**Startup Fluency**
+We understand cap tables, vesting schedules, liquidation preferences, and SAFEs. You won't spend time educating us on how your business works.
+
+**IP Expertise**
+Moshe D. Lapin's deep intellectual property background means trademark and copyright work is handled by a specialist — not a generalist.
+
+**Fractional GC Access**
+Founders who need ongoing legal counsel without a full-time hire can access experienced legal advice through our fractional GC offering.
+
+---
+
+### FAQ (AEO-Critical)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What corporate legal services does Fryman PC offer for startups?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC offers startup entity formation, trademark registration, partnership and shareholder agreements, investment contract drafting (including SAFEs and convertible notes), employment and equity agreements, fractional general counsel services, and business acquisition and sale support."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a fractional general counsel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A fractional general counsel is an experienced attorney who provides ongoing legal counsel to a company on a part-time or as-needed basis, without the cost of a full-time in-house hire. This gives startups and growing companies access to senior legal advice for contracts, negotiations, employment matters, and strategic legal questions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Fryman PC help with trademark registration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Moshe D. Lapin, Counsel at Fryman PC, has handled over 1,000 trademark and copyright matters and maintains a large Trademark Trial and Appeal Board practice at the USPTO. The firm handles trademark registration, opposition proceedings, trademark disputes, and copyright protection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Fryman PC help with startup formation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Fryman PC helps founders choose the right entity structure, form the entity, establish governance documents, and address co-founder equity arrangements. The firm works with LLCs, S-Corps, and C-Corps."
+      }
+    }
+  ]
+}
+```
+
+**Display FAQ:**
+
+**What is a fractional general counsel?**
+A fractional GC is an experienced attorney who provides ongoing legal counsel on a part-time or as-needed basis — without the cost of a full-time hire. It gives startups access to senior legal advice for contracts, negotiations, employment issues, and strategic legal questions as the business grows.
+
+**Does Fryman PC help with trademark registration?**
+Yes. Moshe D. Lapin has handled over 1,000 trademark and copyright matters and maintains an active USPTO Trademark Trial and Appeal Board practice. We handle registration, disputes, and licensing.
+
+**What entity structure should I use for my startup?**
+The right structure depends on your goals, your investors, and how you plan to grow. C-Corps are often preferred by venture-backed startups; LLCs offer flexibility for partnerships. We'll help you choose and set it up correctly from the start.
+
+**Can Fryman PC help with SAFE agreements?**
+Yes. We assist founders and investors with SAFE agreements, convertible notes, stock purchase agreements, and related fundraising documentation.
+
+---
+
+### CTA
+**Building a company? Let's make sure the legal foundation is solid.**
+
+[Schedule a Call →]  
+**(516) 804-7040** | **info@frymanpc.com**
+
+---
+
+# PAGE 4: ATTORNEYS PAGE
+
+## Meta Tags
+```html
+<title>Our Attorneys | Fryman PC Commercial Litigation</title>
+<meta name="description" content="Meet the attorneys at Fryman PC: David J. Fryman, David Yeger, Sarah Ratner, Matthew Holt, and Moshe D. Lapin. Commercial litigation and corporate attorneys serving New York and New Jersey.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fryman-pc.replit.app/attorneys">
+```
+
+## Schema Markup
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Fryman PC Attorneys",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Person",
+        "name": "David J. Fryman",
+        "jobTitle": "Founder & Principal",
+        "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+        "alumniOf": [
+          {"@type": "CollegeOrUniversity", "name": "Fordham University School of Law"},
+          {"@type": "CollegeOrUniversity", "name": "Brandeis University"}
+        ],
+        "knowsAbout": ["Commercial Litigation", "Intellectual Property", "Real Estate Disputes", "Business Dissolution", "Breach of Fiduciary Duty", "Civil RICO", "Franchise Law", "Defamation"],
+        "hasCredential": "Member, New York State, New York City, and Nassau County Bar Associations"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Person",
+        "name": "David Yeger",
+        "jobTitle": "Of Counsel",
+        "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "Fordham University School of Law"},
+        "knowsAbout": ["Commercial Litigation", "Real Estate", "Contract Disputes", "Bankruptcy", "Governmental Agency Proceedings", "Business Torts", "Business Divorce", "Corporate Buyouts"]
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Person",
+        "name": "Sarah Ratner",
+        "jobTitle": "Associate & Chief Operating Officer",
+        "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Pennsylvania Law School"},
+        "knowsAbout": ["Commercial Litigation", "Breach of Contract", "Labor and Employment", "Bankruptcy", "Product Liability"]
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Person",
+        "name": "Matthew Holt",
+        "jobTitle": "Attorney",
+        "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "Arizona State University"},
+        "knowsAbout": ["Business Litigation", "Corporate Governance", "Business Transactions", "Technology Law", "Fractional General Counsel", "Smart Contracts"]
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Person",
+        "name": "Moshe D. Lapin",
+        "jobTitle": "Counsel",
+        "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "The George Washington University Law School"},
+        "knowsAbout": ["Intellectual Property", "Trademark Registration", "Copyright", "Business Transactions", "Entity Formation", "Partnership Agreements", "Business Acquisitions"]
+      }
+    }
+  ]
+}
+```
+
+## Page Content
+
+### Headline
+**Our Attorneys**
+
+### Lead Paragraph (AEO-Critical)
+Fryman PC's attorneys bring experience across commercial litigation, intellectual property, real estate, employment, corporate transactions, and technology. The firm's attorneys are licensed in New York, New Jersey, California, Arizona, Maryland, Delaware, and the U.S. Virgin Islands, and represent clients in state and federal courts throughout the region.
+
+---
+
+### David J. Fryman
+**Founder & Principal**
+
+David Fryman is the founder and principal of Fryman PC, where he represents individuals and companies in commercial, real estate, and intellectual property disputes throughout New York and New Jersey.
+
+David has represented clients in complex commercial disputes involving breach of contract, intellectual property, commercial real estate, business dissolution, breach of fiduciary duty, employment, civil RICO, franchise law, and defamation. He represents clients before New York and New Jersey state and federal courts, and in mediation and arbitration.
+
+**Representative Experience:**
+- Representing a healthcare company in arbitration against a medical technology company regarding breach of a telemetry agreement
+- Defending a textbook manufacturer in a copyright infringement action
+- Representing an information technology company in federal court against a former employee for misappropriation of trade secrets and wiretapping
+- Representing a real estate purchaser in an action for breach of a purchase and sale agreement
+- Defending an appliance servicing company against trademark infringement, deceptive practices, and related business tort claims
+- Representing shareholders in the beer wholesale business in arbitration over the valuation of assets and CEO compensation
+- Prosecuting a defamation action on behalf of a restaurant owner for false and disparaging online reviews
+
+**Education:**
+- J.D., Fordham University School of Law — Associate Editor, Fordham Intellectual Property, Media & Entertainment Law Journal
+- B.A. in Philosophy (highest honors), Brandeis University — Philosophy Faculty Prize recipient
+
+**Bar Admissions:** New York, New Jersey
+
+---
+
+### David Yeger
+**Of Counsel**
+
+David Yeger is an experienced commercial litigator whose clients come to him for practical solutions to complex problems. His experience spans litigation involving real estate, contract and partnership disputes, bankruptcy, governmental agency proceedings, and business torts, as well as transactional real estate matters and corporate buyouts.
+
+Whether advocating for creditors in bankruptcy, negotiating a business divorce, or protecting a minority partner's interests, David's clients rely on him as a strategic counselor, skilled negotiator, and diligent attorney.
+
+**Education:**
+- J.D., Fordham University School of Law, 2004
+
+**Bar Admissions:** New York, New Jersey, Various Federal Courts
+
+---
+
+### Sarah Ratner
+**Associate & Chief Operating Officer**
+
+Sarah Ratner is an associate and Chief Operating Officer at Fryman PC. She focuses her practice on commercial litigation and breach of contract issues, and also has experience in labor and employment litigation, bankruptcy and insolvency-related law, and product liability.
+
+She has represented companies in wage and hour disputes before both the New York State and United States Departments of Labor and in cases in state and federal courts.
+
+**Education:**
+- J.D., University of Pennsylvania Law School — Executive Editor, University of Pennsylvania Journal of Constitutional Law
+- B.A. (magna cum laude), University of Pennsylvania
+
+**Bar Admissions:** New York, Delaware
+
+---
+
+### Matthew Holt
+**Attorney**
+
+Matt is a business and litigation attorney who also provides fractional general counsel (GC) services in New York and the Sun Valley. He has experience in business litigation, corporate governance, business transactions, and technology.
+
+Matt has an innovative approach to litigation and advising founders. He excels in delivering high-end client services, developing competitive strategies, and fostering a collaborative environment for his clients.
+
+**Education:**
+- J.D., Arizona State University — Technology and Litigation focus
+- B.A. in Political Science, UC Santa Barbara — Technology Management Program Certificate
+
+**Bar Admissions:** New York, Arizona, California, Maryland
+
+---
+
+### Moshe D. Lapin
+**Counsel**
+
+Moshe Lapin focuses his practice on intellectual property and business transactions. He has handled over 1,000 trademark and copyright matters and has successfully litigated and negotiated settlements with major North American brands including Time Inc., The Coca-Cola Company, Ford Motors, Apple Inc., and Blackberry.
+
+His corporate practice covers entity formation, partnership and shareholder agreements, service agreements, and employment contracts. He also assists companies through liquidity events including business sales, acquisitions, and asset and stock purchases.
+
+Moshe litigates at the state and federal trial level, handles federal appeals at U.S. Courts of Appeal, and maintains a large Trademark Trial and Appeal Board practice at the USPTO. He is a repeat guest lecturer at The George Washington University Law School on business law topics.
+
+Prior to joining Fryman PC, Moshe began his legal career at a large international law firm and later founded his own firm to provide affordable, high-end legal services to small and mid-size businesses, serving over 1,000 clients.
+
+**Education:**
+- J.D., The George Washington University Law School
+- B.A. in Talmudic Law, Yeshiva College of the Nation's Capital
+
+**Bar Admissions:** New York, California, Maryland, United States Virgin Islands
+
+---
+
+### Attorneys FAQ (AEO-Critical)
+
+**Who are the attorneys at Fryman PC?**
+Fryman PC's attorneys are David J. Fryman (Founder & Principal), David Yeger (Of Counsel), Sarah Ratner (Associate & COO), Matthew Holt (Attorney), and Moshe D. Lapin (Counsel). The team covers commercial litigation, intellectual property, employment, corporate transactions, technology, and real estate.
+
+**Where are Fryman PC's attorneys licensed?**
+Collectively, Fryman PC's attorneys are licensed in New York, New Jersey, California, Arizona, Maryland, Delaware, and the United States Virgin Islands.
+
+**Does Fryman PC have an intellectual property specialist?**
+Yes. Moshe D. Lapin is Counsel at Fryman PC and focuses his practice on intellectual property and business transactions. He has handled over 1,000 trademark and copyright matters and has experience before the USPTO, U.S. Courts of Appeal, and the Trademark Trial and Appeal Board.
+
+---
+
+# PAGE 5: FAQ PAGE
+
+## Meta Tags
+```html
+<title>Commercial Litigation & Corporate Law FAQ | Fryman PC</title>
+<meta name="description" content="Answers to frequently asked questions about commercial litigation, contract disputes, business dissolution, intellectual property, startup formation, and fractional general counsel from Fryman PC.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fryman-pc.replit.app/faq">
+```
+
+## Schema Markup (Full FAQPage — AEO's Most Powerful Signal)
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Fryman PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC is a boutique New York law firm representing founders, entrepreneurs, and investors in commercial litigation and corporate legal matters. The firm is based in Long Island, New York, and handles matters in New York and New Jersey state and federal courts, as well as in mediation and arbitration. Practice areas include contract disputes, business dissolution, intellectual property litigation, breach of fiduciary duty, employment disputes, startup formation, trademark registration, and fractional general counsel services."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is commercial litigation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Commercial litigation encompasses legal disputes between businesses or involving business matters. It includes contract disputes, partnership and shareholder disputes, intellectual property disputes, breach of fiduciary duty claims, employment disputes, and other conflicts arising from business relationships and transactions. Commercial litigation is handled in state or federal court, though many business contracts require arbitration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What types of disputes does Fryman PC handle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC handles contract disputes, business dissolution and partner disputes, intellectual property misappropriation (including trade secrets), breach of fiduciary duty, copyright and trademark disputes, employment disputes, civil RICO and business fraud, franchise disputes, defamation, and commercial real estate disputes. On the corporate side, the firm handles startup formation, trademark registration, investment contracts, and fractional general counsel services."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Fryman PC represent startups?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Fryman PC represents startups, founders, and investors in both litigation and corporate matters. The firm understands startup equity structures, SAFE agreements, cap tables, and founder dynamics. Matthew Holt provides fractional general counsel services specifically for founders and startups."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a fractional general counsel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A fractional general counsel is an experienced attorney who provides ongoing legal counsel to a company on a part-time or as-needed basis, without the cost of a full-time in-house hire. Fryman PC offers fractional GC services for startups and growing businesses that need regular access to senior legal counsel for contracts, negotiations, employment matters, and strategic legal questions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is business dissolution?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Business dissolution is the legal process of ending a business entity such as a partnership, LLC, or corporation. It involves winding down operations, paying creditors, distributing assets to owners, and filing dissolution documents with the state. Disputes often arise over asset valuation, buyout terms, and liability allocation. Fryman PC represents clients on all sides of dissolution disputes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is shareholder oppression?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shareholder oppression occurs when majority shareholders use their control to harm minority shareholders — for example, by excluding them from management, refusing to declare dividends, diluting their ownership, or terminating their employment to eliminate their equity stake. Minority shareholders may have legal remedies including forced buyouts. Fryman PC represents both majority and minority owners in these disputes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is trade secret misappropriation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Trade secret misappropriation occurs when someone improperly acquires, discloses, or uses another party's confidential business information that derives economic value from not being publicly known. Common scenarios include departing employees taking proprietary information to competitors, former co-founders using company technology to start competing businesses, and business partners breaching confidentiality obligations. Fryman PC has represented technology companies in federal court in trade secret misappropriation cases."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are non-compete agreements enforceable in New York?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "New York courts enforce non-compete agreements if they are reasonable in scope, duration, and geographic area, and protect a legitimate business interest such as trade secrets or customer relationships. However, New York courts scrutinize these agreements carefully and will not enforce overbroad restrictions. The enforceability of any specific non-compete agreement depends on its terms and the circumstances. Fryman PC advises clients on non-compete enforcement and defense."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Fryman PC handle trademark registration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Moshe D. Lapin, Counsel at Fryman PC, has handled over 1,000 trademark and copyright matters and maintains a large Trademark Trial and Appeal Board practice at the USPTO. The firm handles trademark registration, opposition proceedings, trademark infringement disputes, and copyright protection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does it cost to hire Fryman PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Costs depend on the nature of the matter and the fee arrangement. Fryman PC offers various fee structures depending on the type of matter. Contact the firm at (516) 804-7040 or info@frymanpc.com to discuss fees during an initial consultation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Fryman PC located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC is based in Long Island, New York. The firm can be reached at (516) 804-7040 or info@frymanpc.com. The firm represents clients throughout New York and New Jersey."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I contact Fryman PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call Fryman PC at (516) 804-7040, email info@frymanpc.com, or schedule a call directly through the firm's website at fryman-pc.replit.app."
+      }
+    }
+  ]
+}
+```
+
+## Page Content
+
+### Headline
+**Frequently Asked Questions**
+
+### Lead Paragraph
+Answers to common questions about commercial litigation, corporate legal services, and working with Fryman PC. If you don't find what you're looking for, contact us at (516) 804-7040 or info@frymanpc.com.
+
+---
+
+### About Fryman PC
+
+**What is Fryman PC?**
+Fryman PC is a boutique New York law firm representing founders, entrepreneurs, and investors in commercial litigation and corporate legal matters. We're based in Long Island and handle matters in New York and New Jersey state and federal courts, and in mediation and arbitration.
+
+**Who does Fryman PC represent?**
+We represent founders, entrepreneurs, investors, and businesses — including startups, small businesses, and established companies. We handle both litigation and corporate matters for clients across industries including technology, healthcare, real estate, and consumer goods.
+
+**How do I contact Fryman PC?**
+Call us at **(516) 804-7040**, email **info@frymanpc.com**, or schedule a call through our website.
+
+---
+
+### About Commercial Litigation
+
+**What is commercial litigation?**
+Commercial litigation encompasses legal disputes between businesses or involving business matters. It includes contract disputes, partner and shareholder disputes, intellectual property disputes, breach of fiduciary duty claims, and other conflicts arising from business relationships. It's handled in court, arbitration, or mediation.
+
+**How long does commercial litigation take?**
+Emergency matters seeking injunctive relief can resolve within days or weeks. Most commercial litigation cases run 12 to 36 months from filing through trial, though many cases settle earlier.
+
+**What is the difference between arbitration and litigation?**
+Litigation is handled in court before a judge (and sometimes a jury). Arbitration is a private process where disputes are resolved by one or more arbitrators. Many business contracts include arbitration clauses. Fryman PC handles both.
+
+---
+
+### About Business Disputes
+
+**What is business dissolution?**
+Business dissolution is the legal process of ending a business entity — a partnership, LLC, or corporation. It involves winding down operations, paying creditors, distributing assets, and filing dissolution documents. Disputes often arise over valuation, buyout terms, and liability allocation.
+
+**What is shareholder oppression?**
+Shareholder oppression occurs when majority owners use their control to harm minority owners — by excluding them from management, denying distributions, diluting their ownership, or terminating their employment to eliminate their equity. Minority owners may have legal remedies including forced buyouts.
+
+**What is trade secret misappropriation?**
+Trade secret misappropriation occurs when someone improperly acquires, discloses, or uses another party's confidential business information. Common scenarios: departing employees taking proprietary information to competitors, or former co-founders using company technology at a competing business.
+
+**Are non-compete agreements enforceable in New York?**
+New York courts enforce non-compete agreements if they are reasonable in scope, duration, and geography, and protect a legitimate business interest such as trade secrets or customer relationships. Overbroad restrictions generally won't be enforced. The specific facts of each agreement matter.
+
+---
+
+### About Corporate Services
+
+**What is a fractional general counsel?**
+A fractional GC is an experienced attorney who provides ongoing legal counsel on a part-time or as-needed basis — without the cost of a full-time hire. It gives startups access to senior legal advice for contracts, negotiations, employment matters, and strategic legal questions.
+
+**Does Fryman PC help with startup formation?**
+Yes. We help founders choose the right entity structure, form the entity, establish governance documents, and address co-founder equity arrangements from the start.
+
+**Does Fryman PC handle trademark registration?**
+Yes. Moshe D. Lapin has handled over 1,000 trademark and copyright matters and maintains an active USPTO Trademark Trial and Appeal Board practice.
+
+**Can Fryman PC help with SAFE agreements?**
+Yes. We assist founders and investors with SAFE agreements, convertible notes, stock purchase agreements, and other investment documentation.
+
+---
+
+# PAGE 6: CONTACT PAGE
+
+## Meta Tags
+```html
+<title>Contact Fryman PC | Commercial Litigation & Corporate Law</title>
+<meta name="description" content="Contact Fryman PC to schedule a consultation. Call (516) 804-7040, email info@frymanpc.com, or schedule online. Commercial litigation and corporate legal services for founders and entrepreneurs.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fryman-pc.replit.app/contact">
+```
+
+## Schema Markup
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "mainEntity": {
+    "@type": "LegalService",
+    "name": "Fryman PC",
+    "telephone": "(516) 804-7040",
+    "email": "info@frymanpc.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Long Island",
+      "addressRegion": "NY",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "(516) 804-7040",
+      "email": "info@frymanpc.com",
+      "contactType": "Legal Consultation"
+    }
+  }
+}
+```
+
+## Page Content
+
+### Headline
+**Let's Talk About Your Matter**
+
+### Lead Paragraph
+Fryman PC represents founders, entrepreneurs, and investors in commercial litigation and corporate legal matters. If you're facing a business dispute, need corporate counsel, or want to get ahead of a potential problem, we're here to help.
+
+---
+
+### Contact Methods
+
+**Schedule a Call**
+[Calendar booking link]
+
+**Call Us**
+(516) 804-7040
+
+**Email Us**
+info@frymanpc.com
+
+**Location**
+Long Island, NY
+
+---
+
+### What to Expect
+
+During your initial consultation, we will:
+- Listen to understand your situation fully
+- Identify the legal issues involved
+- Discuss your options and potential approaches
+- Explain how we work and our fee arrangements
+- Tell you honestly whether your matter is something we can help with
+
+---
+
+### Contact FAQ (AEO-Critical)
+
+**How do I schedule a consultation with Fryman PC?**
+Call (516) 804-7040, email info@frymanpc.com, or use the scheduling link on this page to book a call directly.
+
+**How quickly does Fryman PC respond to inquiries?**
+We respond to inquiries promptly. For urgent matters, call us directly at (516) 804-7040.
+
+**What should I bring to my consultation?**
+Bring relevant documents such as contracts, correspondence, corporate documents (operating agreements, bylaws), and any legal filings you've received. A written timeline of events is also helpful.
+
+**Does Fryman PC handle matters outside New York?**
+Fryman PC's attorneys are licensed in New York, New Jersey, California, Arizona, Maryland, Delaware, and the U.S. Virgin Islands. The firm handles matters in New York and New Jersey courts primarily, and may work with local counsel for matters in other jurisdictions.
+
+*Your inquiry is confidential. Contacting Fryman PC does not create an attorney-client relationship.*
+
+*Attorney Advertising. Prior results do not guarantee a similar outcome.*
+
+---
+
+# IMPLEMENTATION CHECKLIST
+
+## For Each Page — Add to `<head>`
+
+```html
+<!-- Meta Tags -->
+<title>[Page title from above]</title>
+<meta name="description" content="[Meta description from above]">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fryman-pc.replit.app/[page-path]">
+
+<!-- Open Graph -->
+<meta property="og:title" content="[Page title]">
+<meta property="og:description" content="[Meta description]">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fryman-pc.replit.app/[page-path]">
+
+<!-- Schema -->
+<script type="application/ld+json">
+[Schema from this document for the relevant page]
+</script>
+```
+
+## Priority Order for Implementation
+
+1. **Homepage** — LegalService schema + FAQ schema (biggest AEO impact)
+2. **FAQ Page** — FAQPage schema (single highest-impact AEO element)
+3. **Attorneys Page** — Person schema for each attorney (builds entity recognition)
+4. **Litigation Page** — Service schema + FAQ
+5. **Corporate Page** — Service schema + FAQ
+6. **Contact Page** — ContactPage schema
+
+## AEO Verification
+
+After implementing, test by asking AI assistants:
+- "What is Fryman PC?"
+- "Commercial litigation lawyer for startups in New York"
+- "Who is David Fryman attorney?"
+- "Fractional general counsel for startups New York"
+- "Trade secret lawyer New York New Jersey"
+- "Trademark lawyer Long Island"
+
+---
+
+*© 2026 Fryman PC. All rights reserved. Attorney Advertising. Prior results do not guarantee a similar outcome.*
