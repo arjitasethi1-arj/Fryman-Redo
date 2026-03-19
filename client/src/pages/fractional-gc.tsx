@@ -270,6 +270,14 @@ export default function FractionalGC() {
               <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed" data-testid="text-fgc-lead">
                 Fryman PC offers fractional general counsel services for startups and small businesses in New York. As a fractional GC, we serve as your company's ongoing legal team on a part-time retainer basis, providing contract review, legal strategy, and dedicated attorney access at a fraction of the cost of full-time in-house counsel.
               </p>
+              <div className="mt-8">
+                <Button size="lg" className="shadow-lg shadow-primary/25" asChild data-testid="button-hero-schedule">
+                  <a href="https://calendly.com/frymanlaw/fractional-general-counsel" target="_blank" rel="noopener noreferrer">
+                    Schedule a Call
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </a>
+                </Button>
+              </div>
             </motion.div>
           </div>
         </section>
@@ -342,6 +350,14 @@ export default function FractionalGC() {
                 </motion.div>
               ))}
             </div>
+            <div className="text-center mt-10">
+              <Button size="lg" className="shadow-lg shadow-primary/25" asChild data-testid="button-tiers-schedule">
+                <a href="https://calendly.com/frymanlaw/fractional-general-counsel" target="_blank" rel="noopener noreferrer">
+                  Schedule a Call
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </a>
+              </Button>
+            </div>
           </div>
         </section>
 
@@ -411,6 +427,14 @@ export default function FractionalGC() {
                   </div>
                 </motion.div>
               ))}
+            </div>
+            <div className="text-center mt-10">
+              <Button size="lg" className="shadow-lg shadow-primary/25" asChild data-testid="button-included-schedule">
+                <a href="https://calendly.com/frymanlaw/fractional-general-counsel" target="_blank" rel="noopener noreferrer">
+                  Schedule a Call
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </a>
+              </Button>
             </div>
           </div>
         </section>
