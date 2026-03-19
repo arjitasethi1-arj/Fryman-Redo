@@ -165,7 +165,7 @@ export default function Home() {
                 transition={{ duration: 0.6 }}
                 className="text-center mb-12 sm:mb-16"
               >
-                <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground leading-tight tracking-tight" data-testid="text-hero-headline">
+                <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-[#1B3152] leading-tight tracking-tight" data-testid="text-hero-headline">
                   Commercial law for startups,{" "}
                   <span className="text-primary">entrepreneurs & investors.</span>
                 </h1>
@@ -192,7 +192,7 @@ export default function Home() {
                         <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
                           <Scale className="h-8 w-8 sm:h-10 sm:w-10 text-primary group-hover:text-primary-foreground transition-colors" />
                         </div>
-                        <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-3 group-hover:text-primary transition-colors">
+                        <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-3 group-hover:text-primary transition-colors">
                           Litigation
                         </h2>
                         <p className="text-muted-foreground leading-relaxed mb-4 flex-1">
@@ -229,7 +229,7 @@ export default function Home() {
                         <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
                           <Building className="h-8 w-8 sm:h-10 sm:w-10 text-primary group-hover:text-primary-foreground transition-colors" />
                         </div>
-                        <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-3 group-hover:text-primary transition-colors">
+                        <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-3 group-hover:text-primary transition-colors">
                           Corporate
                         </h2>
                         <p className="text-muted-foreground leading-relaxed mb-4 flex-1">
@@ -264,7 +264,7 @@ export default function Home() {
                 transition={{ duration: 0.6 }}
                 className="text-center mb-12"
               >
-                <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6" data-testid="text-why-headline">
+                <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152] mb-6" data-testid="text-why-headline">
                   Built for the people who build companies.
                 </h2>
                 <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
@@ -310,7 +310,7 @@ export default function Home() {
                 transition={{ duration: 0.6 }}
                 className="text-center mb-12"
               >
-                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-4" data-testid="text-faq-section-headline">
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-4" data-testid="text-faq-section-headline">
                   Common Questions
                 </h2>
               </motion.div>
@@ -324,7 +324,7 @@ export default function Home() {
                     transition={{ duration: 0.5, delay: index * 0.1 }}
                   >
                     <Card className="p-6 border-border/50" data-testid={`card-home-faq-${index}`}>
-                      <h3 className="font-serif text-lg font-bold text-foreground mb-2">{faq.q}</h3>
+                      <h3 className="font-serif text-lg font-bold text-[#1B3152] mb-2">{faq.q}</h3>
                       <p className="text-muted-foreground leading-relaxed">{faq.a}</p>
                     </Card>
                   </motion.div>
@@ -341,7 +341,7 @@ export default function Home() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5 }}
               >
-                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-4" data-testid="text-contact-headline">
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-4" data-testid="text-contact-headline">
                   We can help you figure out the right next step.
                 </h2>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">

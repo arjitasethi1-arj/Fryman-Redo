@@ -499,7 +499,7 @@ export default function BlogPost() {
                 </span>
               </div>
               
-              <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6 leading-tight">
+              <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152] mb-6 leading-tight">
                 {post.title}
               </h1>
               
@@ -519,7 +519,7 @@ export default function BlogPost() {
                   content.content.map((paragraph, index) => {
                     if (paragraph.startsWith("## ")) {
                       return (
-                        <h2 key={index} className="font-serif text-2xl font-bold text-foreground mt-10 mb-4">
+                        <h2 key={index} className="font-serif text-2xl font-bold text-[#1B3152] mt-10 mb-4">
                           {paragraph.replace("## ", "")}
                         </h2>
                       );
@@ -560,7 +560,7 @@ export default function BlogPost() {
               
               <div className="mt-16 pt-8 border-t border-border/50">
                 <div className="bg-muted/30 rounded-2xl p-8 text-center">
-                  <h3 className="font-serif text-xl font-bold text-foreground mb-3">
+                  <h3 className="font-serif text-xl font-bold text-[#1B3152] mb-3">
                     Have Questions About This Topic?
                   </h3>
                   <p className="text-muted-foreground mb-6">

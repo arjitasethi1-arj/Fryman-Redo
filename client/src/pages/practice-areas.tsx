@@ -129,7 +129,7 @@ export default function PracticeAreas() {
               transition={{ duration: 0.6 }}
               className="text-center mb-16"
             >
-              <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-6">
+              <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-[#1B3152] mb-6">
                 Practice Areas
               </h1>
               <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
@@ -138,7 +138,7 @@ export default function PracticeAreas() {
             </motion.div>
             
             <div className="mb-16">
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-8 flex items-center gap-3">
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-8 flex items-center gap-3">
                 <Scale className="h-8 w-8 text-primary" />
                 Litigation
               </h2>
@@ -173,7 +173,7 @@ export default function PracticeAreas() {
             </div>
             
             <div className="mb-8">
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-8 flex items-center gap-3">
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-8 flex items-center gap-3">
                 <Briefcase className="h-8 w-8 text-primary" />
                 Corporate
               </h2>

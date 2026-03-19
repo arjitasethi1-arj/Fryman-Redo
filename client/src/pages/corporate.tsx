@@ -229,8 +229,9 @@ export default function Corporate() {
               <div className="flex items-center justify-center gap-3 mb-4">
                 <Building className="h-10 w-10 sm:h-12 sm:w-12 text-primary" />
               </div>
-              <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4" data-testid="text-corporate-headline">
-                Corporate Legal Services for Startups, Founders & Entrepreneurs
+              <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152] mb-4" data-testid="text-corporate-headline">
+                Corporate Legal Services for{" "}
+                <span className="text-[#46b58f]">Startups, Founders & Entrepreneurs</span>
               </h1>
               <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed" data-testid="text-corporate-lead">
                 Fryman PC provides corporate legal services for startups, founders, and entrepreneurs in New York. We help founders build legal structures that work when things go well and protect them when they don't. Our corporate practice covers entity formation, trademark registration, partnership and shareholder agreements, investment contracts, and fractional general counsel services.
@@ -281,7 +282,7 @@ export default function Corporate() {
               transition={{ duration: 0.6 }}
               className="text-center mb-12"
             >
-              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground mb-4" data-testid="text-why-corporate-headline">
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#1B3152] mb-4" data-testid="text-why-corporate-headline">
                 Why Fryman PC for Corporate Work
               </h2>
             </motion.div>
@@ -346,7 +347,7 @@ export default function Corporate() {
               transition={{ duration: 0.6 }}
               className="text-center mb-12"
             >
-              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground" data-testid="text-corp-faq-headline">
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#1B3152]" data-testid="text-corp-faq-headline">
                 Frequently Asked Questions
               </h2>
             </motion.div>
@@ -361,7 +362,7 @@ export default function Corporate() {
                   transition={{ duration: 0.5, delay: index * 0.05 }}
                 >
                   <Card className="p-6 sm:p-8 border-border/50" data-testid={`card-corp-faq-${index}`}>
-                    <h3 className="font-serif text-lg sm:text-xl font-bold text-foreground mb-3">{faq.q}</h3>
+                    <h3 className="font-serif text-lg sm:text-xl font-bold text-[#1B3152] mb-3">{faq.q}</h3>
                     <p className="text-muted-foreground leading-relaxed">{faq.a}</p>
                   </Card>
                 </motion.div>
@@ -378,7 +379,7 @@ export default function Corporate() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-4" data-testid="text-corp-cta-headline">
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-4" data-testid="text-corp-cta-headline">
                 Building a company? Let's make sure the legal foundation is solid.
               </h2>
               <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">

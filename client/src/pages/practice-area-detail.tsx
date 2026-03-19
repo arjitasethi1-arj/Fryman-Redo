@@ -411,7 +411,7 @@ export default function PracticeAreaDetail() {
               <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mx-auto mb-8">
                 <Icon className="h-8 w-8 text-primary" />
               </div>
-              <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-6">
+              <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-[#1B3152] mb-6">
                 {area.title}
               </h1>
               <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-8">
@@ -432,7 +432,7 @@ export default function PracticeAreaDetail() {
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
-                <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
+                <h2 className="font-serif text-2xl font-bold text-[#1B3152] mb-6">
                   When You Need Us
                 </h2>
                 <ul className="space-y-4">
@@ -450,7 +450,7 @@ export default function PracticeAreaDetail() {
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: 0.3 }}
               >
-                <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
+                <h2 className="font-serif text-2xl font-bold text-[#1B3152] mb-6">
                   Our Approach
                 </h2>
                 <ul className="space-y-4">
@@ -475,7 +475,7 @@ export default function PracticeAreaDetail() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5 }}
               >
-                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-8" data-testid="text-faq-heading">
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-8" data-testid="text-faq-heading">
                   Frequently Asked Questions
                 </h2>
                 <div className="space-y-4">
@@ -502,7 +502,7 @@ export default function PracticeAreaDetail() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-4">
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-4">
                 Let's talk about your situation.
               </h2>
               <p className="text-muted-foreground mb-8 max-w-xl mx-auto">

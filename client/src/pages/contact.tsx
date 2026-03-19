@@ -154,7 +154,7 @@ export default function Contact() {
                   <div className="w-20 h-20 mx-auto rounded-full bg-green-500/10 flex items-center justify-center mb-8">
                     <CheckCircle className="h-10 w-10 text-green-500" />
                   </div>
-                  <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground mb-6" data-testid="text-success-headline">
+                  <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#1B3152] mb-6" data-testid="text-success-headline">
                     Thank you for reaching out.
                   </h2>
                   <p className="text-lg text-muted-foreground mb-8" data-testid="text-success-message">
@@ -186,8 +186,9 @@ export default function Contact() {
                   transition={{ duration: 0.6 }}
                   className="text-center mb-16"
                 >
-                  <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-6" data-testid="text-contact-headline">
-                    Let's Talk About Your Matter
+                  <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-[#1B3152] mb-6" data-testid="text-contact-headline">
+                    Let's Talk About{" "}
+                    <span className="text-[#46b58f]">Your Matter</span>
                   </h1>
                   <p className="text-xl text-muted-foreground max-w-2xl mx-auto" data-testid="text-contact-lead">
                     Fryman PC represents founders, entrepreneurs, and investors in commercial litigation and corporate legal matters. If you're facing a business dispute, need corporate counsel, or want to get ahead of a potential problem, we're here to help.
@@ -200,7 +201,7 @@ export default function Contact() {
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.6, delay: 0.2 }}
                   >
-                    <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-6">
+                    <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-6">
                       Get in Touch
                     </h2>
                     
@@ -249,7 +250,7 @@ export default function Contact() {
                     </div>
 
                     <div className="mt-10">
-                      <h3 className="font-serif text-xl font-bold text-foreground mb-4">What to Expect</h3>
+                      <h3 className="font-serif text-xl font-bold text-[#1B3152] mb-4">What to Expect</h3>
                       <p className="text-muted-foreground mb-4">During your initial consultation, we will:</p>
                       <ul className="space-y-3">
                         {consultationSteps.map((step, index) => (
@@ -344,7 +345,7 @@ export default function Contact() {
                   transition={{ duration: 0.6 }}
                   className="text-center mb-12"
                 >
-                  <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground" data-testid="text-contact-faq-headline">
+                  <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152]" data-testid="text-contact-faq-headline">
                     Contact FAQ
                   </h2>
                 </motion.div>
@@ -358,7 +359,7 @@ export default function Contact() {
                       transition={{ duration: 0.5, delay: index * 0.05 }}
                     >
                       <Card className="p-6 sm:p-8 border-border/50" data-testid={`card-contact-faq-${index}`}>
-                        <h3 className="font-serif text-lg font-bold text-foreground mb-3">{faq.q}</h3>
+                        <h3 className="font-serif text-lg font-bold text-[#1B3152] mb-3">{faq.q}</h3>
                         <p className="text-muted-foreground leading-relaxed">{faq.a}</p>
                       </Card>
                     </motion.div>

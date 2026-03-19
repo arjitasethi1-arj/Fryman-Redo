@@ -258,8 +258,9 @@ export default function FAQ() {
               transition={{ duration: 0.6 }}
               className="text-center mb-16"
             >
-              <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-6" data-testid="text-faq-headline">
-                Frequently Asked Questions
+              <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-[#1B3152] mb-6" data-testid="text-faq-headline">
+                Frequently Asked{" "}
+                <span className="text-[#46b58f]">Questions</span>
               </h1>
               <p className="text-xl text-muted-foreground max-w-2xl mx-auto" data-testid="text-faq-lead">
                 Answers to common questions about commercial litigation, corporate legal services, and working with Fryman PC. If you don't find what you're looking for, contact us at (516) 804-7040 or info@frymanpc.com.
@@ -274,7 +275,7 @@ export default function FAQ() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.2 + sectionIndex * 0.1 }}
                 >
-                  <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-8" data-testid={`text-section-title-${sectionIndex}`}>
+                  <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-8" data-testid={`text-section-title-${sectionIndex}`}>
                     {section.title}
                   </h2>
                   <div className="grid grid-cols-1 gap-6">
@@ -284,7 +285,7 @@ export default function FAQ() {
                         className="p-6 sm:p-8 border-border/50"
                         data-testid={`card-faq-${sectionIndex}-${questionIndex}`}
                       >
-                        <h3 className="font-serif text-lg sm:text-xl font-bold text-foreground mb-3">
+                        <h3 className="font-serif text-lg sm:text-xl font-bold text-[#1B3152] mb-3">
                           {item.q}
                         </h3>
                         <p className="text-muted-foreground leading-relaxed">
@@ -304,7 +305,7 @@ export default function FAQ() {
               className="mt-20 text-center"
             >
               <Card className="p-10 sm:p-14 border-border/50 shadow-xl max-w-2xl mx-auto">
-                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-4" data-testid="text-cta-headline">
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-4" data-testid="text-cta-headline">
                   Still have questions?
                 </h2>
                 <p className="text-lg text-muted-foreground mb-8">

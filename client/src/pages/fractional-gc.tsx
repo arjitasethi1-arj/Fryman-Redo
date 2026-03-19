@@ -266,8 +266,9 @@ export default function FractionalGC() {
               <div className="flex items-center justify-center gap-3 mb-4">
                 <Clock className="h-10 w-10 sm:h-12 sm:w-12 text-primary" />
               </div>
-              <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6" data-testid="text-fgc-headline">
-                Fractional General Counsel for Startups & Small Businesses
+              <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152] mb-6" data-testid="text-fgc-headline">
+                Fractional General Counsel for{" "}
+                <span className="text-[#46b58f]">Startups & Small Businesses</span>
               </h1>
               <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed" data-testid="text-fgc-lead">
                 Fryman PC offers fractional general counsel services for startups and small businesses in New York. As a fractional GC, we serve as your company's ongoing legal team on a part-time retainer basis, providing contract review, legal strategy, and dedicated attorney access at a fraction of the cost of full-time in-house counsel.
@@ -284,7 +285,7 @@ export default function FractionalGC() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-6" data-testid="text-problem-headline">
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-6" data-testid="text-problem-headline">
                 Growing businesses need legal guidance constantly, not just during emergencies.
               </h2>
               <div className="space-y-4 text-lg text-muted-foreground leading-relaxed">
@@ -311,7 +312,7 @@ export default function FractionalGC() {
               transition={{ duration: 0.6 }}
               className="text-center mb-12"
             >
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-4" data-testid="text-tiers-headline">
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-4" data-testid="text-tiers-headline">
                 Service Tiers
               </h2>
             </motion.div>
@@ -356,7 +357,7 @@ export default function FractionalGC() {
               transition={{ duration: 0.6 }}
               className="text-center mb-12"
             >
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground" data-testid="text-who-headline">
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152]" data-testid="text-who-headline">
                 Fractional general counsel is built for:
               </h2>
             </motion.div>
@@ -392,7 +393,7 @@ export default function FractionalGC() {
               transition={{ duration: 0.6 }}
               className="text-center mb-12"
             >
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground" data-testid="text-included-headline">
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152]" data-testid="text-included-headline">
                 What your retainer includes:
               </h2>
             </motion.div>
@@ -457,7 +458,7 @@ export default function FractionalGC() {
               transition={{ duration: 0.6 }}
               className="text-center mb-12"
             >
-              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground" data-testid="text-faq-headline">
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#1B3152]" data-testid="text-faq-headline">
                 Frequently Asked Questions
               </h2>
             </motion.div>
@@ -472,7 +473,7 @@ export default function FractionalGC() {
                   transition={{ duration: 0.5, delay: index * 0.03 }}
                 >
                   <Card className="p-6 sm:p-8 border-border/50" data-testid={`card-faq-${index}`}>
-                    <h3 className="font-serif text-lg sm:text-xl font-bold text-foreground mb-3">{faq.q}</h3>
+                    <h3 className="font-serif text-lg sm:text-xl font-bold text-[#1B3152] mb-3">{faq.q}</h3>
                     <p className="text-muted-foreground leading-relaxed">{faq.a}</p>
                   </Card>
                 </motion.div>
@@ -489,7 +490,7 @@ export default function FractionalGC() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-4" data-testid="text-cta-headline">
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#1B3152] mb-4" data-testid="text-cta-headline">
                 Let's talk about your situation.
               </h2>
               <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">

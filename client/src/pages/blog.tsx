@@ -217,7 +217,7 @@ export default function Blog() {
               transition={{ duration: 0.6 }}
               className="text-center mb-16"
             >
-              <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-6">
+              <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-[#1B3152] mb-6">
                 Blog
               </h1>
               <p className="text-xl text-muted-foreground max-w-2xl mx-auto">

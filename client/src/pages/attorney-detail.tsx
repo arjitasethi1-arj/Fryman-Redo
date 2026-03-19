@@ -435,7 +435,7 @@ export default function AttorneyDetail() {
                 transition={{ duration: 0.6, delay: 0.1 }}
                 className="lg:col-span-2"
               >
-                <h1 className="font-serif text-4xl sm:text-5xl font-bold text-foreground mb-2">
+                <h1 className="font-serif text-4xl sm:text-5xl font-bold text-[#1B3152] mb-2">
                   {attorney.name}
                 </h1>
                 <p className="text-xl text-primary font-medium mb-8">
@@ -452,7 +452,7 @@ export default function AttorneyDetail() {
                 
                 {attorney.experience && attorney.experience.length > 0 && (
                   <Card className="p-6 mb-8 border-border/50">
-                    <h2 className="font-serif text-xl font-bold text-foreground mb-4">
+                    <h2 className="font-serif text-xl font-bold text-[#1B3152] mb-4">
                       Representative Experience
                     </h2>
                     <ul className="space-y-3">
@@ -512,11 +512,11 @@ export default function AttorneyDetail() {
               transition={{ duration: 0.6 }}
               className="mt-16 pt-12 border-t border-border/50"
             >
-              <h3 className="font-serif text-2xl font-bold text-foreground mb-8" data-testid="text-attorney-faq-headline">Attorneys FAQ</h3>
+              <h3 className="font-serif text-2xl font-bold text-[#1B3152] mb-8" data-testid="text-attorney-faq-headline">Attorneys FAQ</h3>
               <div className="grid grid-cols-1 gap-6 mb-16">
                 {attorneyDisplayFaqs.map((faq, index) => (
                   <Card key={index} className="p-6 sm:p-8 border-border/50" data-testid={`card-attorney-faq-${index}`}>
-                    <h4 className="font-serif text-lg font-bold text-foreground mb-3">{faq.q}</h4>
+                    <h4 className="font-serif text-lg font-bold text-[#1B3152] mb-3">{faq.q}</h4>
                     <p className="text-muted-foreground leading-relaxed">{faq.a}</p>
                   </Card>
                 ))}

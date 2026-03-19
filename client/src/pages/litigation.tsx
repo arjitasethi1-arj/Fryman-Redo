@@ -320,7 +320,7 @@ function Hero() {
             Boutique Commercial Litigation
           </motion.div>
           
-          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-foreground leading-[1.1] tracking-tight" data-testid="text-hero-headline">
+          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-[#1B3152] leading-[1.1] tracking-tight" data-testid="text-hero-headline">
             Commercial Litigation for Founders,{" "}
             <span className="text-primary">Entrepreneurs & Investors</span>
           </h1>
@@ -411,7 +411,7 @@ function Statistics() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground" data-testid="text-stats-headline">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152]" data-testid="text-stats-headline">
             "But we have a contract.{" "}
             <span className="text-primary">They can't do this!"</span>
           </h2>
@@ -460,7 +460,7 @@ function ProblemSolution() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground" data-testid="text-problem-headline">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152]" data-testid="text-problem-headline">
             The right legal team lets you focus on{" "}
             <span className="text-primary">running your business.</span>
           </h2>
@@ -523,7 +523,7 @@ function ProblemSolution() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="mt-16 text-center"
         >
-          <p className="text-2xl font-bold text-foreground mb-6" data-testid="text-cta-help">
+          <p className="text-2xl font-bold text-[#1B3152] mb-6" data-testid="text-cta-help">
             We can help.
           </p>
           <Button size="lg" className="shadow-lg shadow-primary/25" asChild data-testid="button-book-consult">
@@ -578,7 +578,7 @@ function About() {
             transition={{ duration: 0.6 }}
           >
             <p className="text-primary font-medium mb-4">About Us</p>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-8" data-testid="text-about-headline">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152] mb-8" data-testid="text-about-headline">
               We are not order-takers.
             </h2>
             <div className="space-y-5 text-muted-foreground leading-relaxed text-lg">
@@ -636,7 +636,7 @@ function Expertise() {
           className="text-center mb-16"
         >
           <p className="text-primary font-medium mb-4">Practice Areas</p>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground" data-testid="text-expertise-headline">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152]" data-testid="text-expertise-headline">
             Our Expertise
           </h2>
         </motion.div>
@@ -695,7 +695,7 @@ function StrategicAdvantages() {
           className="text-center mb-16"
         >
           <p className="text-primary font-medium mb-4">Why Choose Us</p>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground" data-testid="text-advantages-headline">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152]" data-testid="text-advantages-headline">
             Our Strategic Advantage
           </h2>
         </motion.div>
@@ -846,7 +846,7 @@ function ContactSection() {
               <div className="w-20 h-20 mx-auto rounded-full bg-green-500/10 flex items-center justify-center mb-8">
                 <CheckCircle className="h-10 w-10 text-green-500" />
               </div>
-              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground mb-6" data-testid="text-success-headline">
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#1B3152] mb-6" data-testid="text-success-headline">
                 Thank you for reaching out.
               </h2>
               <p className="text-lg text-muted-foreground mb-8" data-testid="text-success-message">
@@ -875,7 +875,7 @@ function ContactSection() {
             transition={{ duration: 0.6 }}
           >
             <p className="text-primary font-medium mb-4">Contact Us</p>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-8" data-testid="text-contact-headline">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152] mb-8" data-testid="text-contact-headline">
               Get in Touch
             </h2>
             <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
@@ -1003,7 +1003,7 @@ function OurApproach() {
           className="text-center mb-16"
         >
           <p className="text-primary font-medium mb-4">Our Approach</p>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground" data-testid="text-approach-headline">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152]" data-testid="text-approach-headline">
             How We Handle Commercial Litigation
           </h2>
         </motion.div>
@@ -1043,7 +1043,7 @@ function LitigationFAQ() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground" data-testid="text-lit-faq-headline">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#1B3152]" data-testid="text-lit-faq-headline">
             Frequently Asked Questions
           </h2>
         </motion.div>
@@ -1058,7 +1058,7 @@ function LitigationFAQ() {
               transition={{ duration: 0.5, delay: index * 0.05 }}
             >
               <Card className="p-6 sm:p-8 border-border/50" data-testid={`card-lit-faq-${index}`}>
-                <h3 className="font-serif text-lg sm:text-xl font-bold text-foreground mb-3">{faq.q}</h3>
+                <h3 className="font-serif text-lg sm:text-xl font-bold text-[#1B3152] mb-3">{faq.q}</h3>
                 <p className="text-muted-foreground leading-relaxed">{faq.a}</p>
               </Card>
             </motion.div>
@@ -1081,7 +1081,7 @@ function PracticeAreasGrid() {
           className="text-center mb-12 sm:mb-16"
         >
           <p className="text-primary font-medium mb-4">Our Services</p>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152] mb-4">
             Litigation Practice Areas
           </h2>
           <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto">
