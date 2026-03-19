@@ -40,7 +40,7 @@ const litigationServiceSchema = {
   "provider": {
     "@type": "LegalService",
     "name": "Fryman PC",
-    "telephone": "(516) 804-7040",
+    "telephone": "516-714-4147",
     "email": "info@frymanpc.com"
   },
   "description": "Commercial litigation representation for founders, entrepreneurs, and investors in New York and New Jersey. Handling contract disputes, business dissolution, IP litigation, breach of fiduciary duty, employment disputes, and civil RICO matters.",
@@ -100,7 +100,7 @@ const litigationFaqSchema = {
       "name": "What should a founder do if facing a business dispute?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Consult with a commercial litigation attorney early, before making decisions that could affect your legal position. Early consultation helps you understand your rights and options, avoid missteps that could harm your case, and develop an informed strategy. Contact Fryman PC at (516) 804-7040 or info@frymanpc.com to schedule a consultation."
+        "text": "Consult with a commercial litigation attorney early, before making decisions that could affect your legal position. Early consultation helps you understand your rights and options, avoid missteps that could harm your case, and develop an informed strategy. Contact Fryman PC at 516-714-4147 or info@frymanpc.com to schedule a consultation."
       }
     }
   ]
@@ -795,7 +795,7 @@ function ContactSection() {
                 Thank you for reaching out.
               </h2>
               <p className="text-lg text-muted-foreground mb-8" data-testid="text-success-message">
-                We have received your message and will be in touch shortly. In the meantime, feel free to call us directly at (516) 804-7040.
+                We have received your message and will be in touch shortly. In the meantime, feel free to call us directly at 516-714-4147.
               </p>
               <Button variant="outline" size="lg" onClick={() => setSubmitted(false)} data-testid="button-send-another">
                 Send another message
@@ -834,7 +834,7 @@ function ContactSection() {
                 </div>
                 <div>
                   <p className="font-semibold text-foreground">Phone</p>
-                  <p className="text-muted-foreground">(516) 804-7040</p>
+                  <p className="text-muted-foreground">516-714-4147</p>
                 </div>
               </div>
               
@@ -1119,7 +1119,7 @@ function Footer() {
             <ul className="space-y-3 text-sm text-background/60">
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4" />
-                (516) 804-7040
+                516-714-4147
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4" />

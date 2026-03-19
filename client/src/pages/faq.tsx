@@ -21,7 +21,7 @@ const faqSections = [
       },
       {
         q: "How do I contact Fryman PC?",
-        a: "Call us at (516) 804-7040, email info@frymanpc.com, or schedule a call through our website.",
+        a: "Call us at 516-714-4147, email info@frymanpc.com, or schedule a call through our website.",
       },
     ],
   },
@@ -94,11 +94,11 @@ const faqSections = [
     questions: [
       {
         q: "Where is Fryman PC located?",
-        a: "Fryman PC is based in Long Island, New York. The firm can be reached at (516) 804-7040 or info@frymanpc.com. We represent clients throughout New York and New Jersey.",
+        a: "Fryman PC is based in Long Island, New York. The firm can be reached at 516-714-4147 or info@frymanpc.com. We represent clients throughout New York and New Jersey.",
       },
       {
         q: "How much does it cost to hire Fryman PC?",
-        a: "Costs depend on the nature of the matter and the fee arrangement. Fryman PC offers various fee structures depending on the type of matter. Contact the firm at (516) 804-7040 or info@frymanpc.com to discuss fees during an initial consultation.",
+        a: "Costs depend on the nature of the matter and the fee arrangement. Fryman PC offers various fee structures depending on the type of matter. Contact the firm at 516-714-4147 or info@frymanpc.com to discuss fees during an initial consultation.",
       },
     ],
   },
@@ -195,7 +195,7 @@ const faqSchema = {
       "name": "How much does it cost to hire Fryman PC?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Costs depend on the nature of the matter and the fee arrangement. Fryman PC offers various fee structures depending on the type of matter. Contact the firm at (516) 804-7040 or info@frymanpc.com to discuss fees during an initial consultation."
+        "text": "Costs depend on the nature of the matter and the fee arrangement. Fryman PC offers various fee structures depending on the type of matter. Contact the firm at 516-714-4147 or info@frymanpc.com to discuss fees during an initial consultation."
       }
     },
     {
@@ -203,7 +203,7 @@ const faqSchema = {
       "name": "Where is Fryman PC located?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fryman PC is based in Long Island, New York. The firm can be reached at (516) 804-7040 or info@frymanpc.com. The firm represents clients throughout New York and New Jersey."
+        "text": "Fryman PC is based in Long Island, New York. The firm can be reached at 516-714-4147 or info@frymanpc.com. The firm represents clients throughout New York and New Jersey."
       }
     },
     {
@@ -211,7 +211,7 @@ const faqSchema = {
       "name": "How do I contact Fryman PC?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Call Fryman PC at (516) 804-7040, email info@frymanpc.com, or schedule a call directly through the firm's website at fryman-pc.replit.app."
+        "text": "Call Fryman PC at 516-714-4147, email info@frymanpc.com, or schedule a call directly through the firm's website at fryman-pc.replit.app."
       }
     }
   ]
@@ -263,7 +263,7 @@ export default function FAQ() {
                 <span className="text-[#46b58f]">Questions</span>
               </h1>
               <p className="text-xl text-muted-foreground max-w-2xl mx-auto" data-testid="text-faq-lead">
-                Answers to common questions about commercial litigation, corporate legal services, and working with Fryman PC. If you don't find what you're looking for, contact us at (516) 804-7040 or info@frymanpc.com.
+                Answers to common questions about commercial litigation, corporate legal services, and working with Fryman PC. If you don't find what you're looking for, contact us at 516-714-4147 or info@frymanpc.com.
               </p>
             </motion.div>
             

@@ -28,7 +28,7 @@ const corporateServiceSchema = {
   "provider": {
     "@type": "LegalService",
     "name": "Fryman PC",
-    "telephone": "(516) 804-7040",
+    "telephone": "516-714-4147",
     "email": "info@frymanpc.com"
   },
   "description": "Corporate legal services for startups, founders, and entrepreneurs. Entity formation, trademark registration, fundraising support, partnership and shareholder agreements, and fractional general counsel services in New York.",
@@ -183,9 +183,9 @@ function Footer() {
             <img src={frymanLogo} alt="Fryman PC" className="h-12 w-auto brightness-0 invert" />
           </Link>
           <div className="flex flex-wrap justify-center gap-6 text-sm text-background/60">
-            <a href="tel:5168047040" className="flex items-center gap-2 hover:text-background/90 transition-colors">
+            <a href="tel:5167144147" className="flex items-center gap-2 hover:text-background/90 transition-colors">
               <Phone className="h-4 w-4" />
-              (516) 804-7040
+              516-714-4147
             </a>
             <a href="mailto:info@frymanpc.com" className="flex items-center gap-2 hover:text-background/90 transition-colors">
               <Mail className="h-4 w-4" />
@@ -394,9 +394,9 @@ export default function Corporate() {
                 </Button>
               </div>
               <div className="flex flex-wrap justify-center gap-6 text-sm text-muted-foreground">
-                <a href="tel:5168047040" className="flex items-center gap-2 hover:text-foreground transition-colors">
+                <a href="tel:5167144147" className="flex items-center gap-2 hover:text-foreground transition-colors">
                   <Phone className="h-4 w-4" />
-                  (516) 804-7040
+                  516-714-4147
                 </a>
                 <a href="mailto:info@frymanpc.com" className="flex items-center gap-2 hover:text-foreground transition-colors">
                   <Mail className="h-4 w-4" />

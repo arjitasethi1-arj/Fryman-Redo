@@ -12,7 +12,6 @@ import { Link } from "wouter";
 import {
   Phone,
   Mail,
-  MapPin,
   ArrowRight,
   CheckCircle,
 } from "lucide-react";
@@ -26,7 +25,7 @@ const contactSchema = {
   "mainEntity": {
     "@type": "LegalService",
     "name": "Fryman PC",
-    "telephone": "(516) 804-7040",
+    "telephone": "516-714-4147",
     "email": "info@frymanpc.com",
     "address": {
       "@type": "PostalAddress",
@@ -42,7 +41,7 @@ const contactSchema = {
     },
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "(516) 804-7040",
+      "telephone": "516-714-4147",
       "email": "info@frymanpc.com",
       "contactType": "Legal Consultation"
     }
@@ -60,11 +59,11 @@ const consultationSteps = [
 const contactFaqs = [
   {
     q: "How do I schedule a consultation with Fryman PC?",
-    a: "Call (516) 804-7040, email info@frymanpc.com, or use the scheduling link on this page to book a call directly.",
+    a: "Call 516-714-4147, email info@frymanpc.com, or use the scheduling link on this page to book a call directly.",
   },
   {
     q: "How quickly does Fryman PC respond to inquiries?",
-    a: "We respond to inquiries promptly. For urgent matters, call us directly at (516) 804-7040.",
+    a: "We respond to inquiries promptly. For urgent matters, call us directly at 516-714-4147.",
   },
   {
     q: "What should I bring to my consultation?",
@@ -135,7 +134,7 @@ export default function Contact() {
     <div className="min-h-screen bg-background flex flex-col">
       <SEO
         title="Contact Fryman PC | Commercial Litigation & Corporate Law"
-        description="Contact Fryman PC to schedule a consultation. Call (516) 804-7040, email info@frymanpc.com, or schedule online. Commercial litigation and corporate legal services for founders and entrepreneurs."
+        description="Contact Fryman PC to schedule a consultation. Call 516-714-4147, email info@frymanpc.com, or schedule online. Commercial litigation and corporate legal services for founders and entrepreneurs."
         canonical="https://fryman-pc.replit.app/contact"
         schema={contactSchema}
       />
@@ -158,7 +157,7 @@ export default function Contact() {
                     Thank you for reaching out.
                   </h2>
                   <p className="text-lg text-muted-foreground mb-8" data-testid="text-success-message">
-                    We have received your message and will be in touch shortly. In the meantime, feel free to call us directly at (516) 804-7040.
+                    We have received your message and will be in touch shortly. In the meantime, feel free to call us directly at 516-714-4147.
                   </p>
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
                     <Button variant="outline" size="lg" onClick={() => setSubmitted(false)} data-testid="button-send-another">
@@ -212,7 +211,7 @@ export default function Contact() {
                         </div>
                         <div>
                           <p className="font-semibold text-foreground">Phone</p>
-                          <p className="text-muted-foreground">(516) 804-7040</p>
+                          <p className="text-muted-foreground">516-714-4147</p>
                         </div>
                       </div>
                       
@@ -226,16 +225,6 @@ export default function Contact() {
                         </div>
                       </div>
                       
-                      <div className="flex items-start gap-4 group">
-                        <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/20 transition-colors">
-                          <MapPin className="h-6 w-6 text-primary" />
-                        </div>
-                        <div>
-                          <p className="font-semibold text-foreground">Location</p>
-                          <p className="text-muted-foreground">Long Island, New York</p>
-                          <p className="text-sm text-muted-foreground mt-1">Licensed in NY, NJ, DE, CA, AZ, MD, USVI</p>
-                        </div>
-                      </div>
                     </div>
                     
                     <div className="mt-10 p-6 bg-muted/50 rounded-xl">

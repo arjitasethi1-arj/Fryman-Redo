@@ -27,7 +27,7 @@ const serviceSchema = {
   "provider": {
     "@type": "LegalService",
     "name": "Fryman PC",
-    "telephone": "(516) 804-7040",
+    "telephone": "516-714-4147",
     "email": "info@frymanpc.com",
     "address": {
       "@type": "PostalAddress",
@@ -106,7 +106,7 @@ const faqSchema = {
       "name": "How much does fractional general counsel cost at Fryman PC?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fryman PC offers two fractional GC tiers: a Startup Tier (4 hours of legal support per month, 3-month commitment) and a Small Business Tier (2 hours per month, 3-month commitment). Additional hours beyond the monthly retainer are available at discounted rates. Contact Fryman PC at (516) 804-7040 or info@frymanpc.com for pricing."
+        "text": "Fryman PC offers two fractional GC tiers: a Startup Tier (4 hours of legal support per month, 3-month commitment) and a Small Business Tier (2 hours per month, 3-month commitment). Additional hours beyond the monthly retainer are available at discounted rates. Contact Fryman PC at 516-714-4147 or info@frymanpc.com for pricing."
       }
     },
     {
@@ -220,9 +220,9 @@ function Footer() {
             <img src={frymanLogo} alt="Fryman PC" className="h-12 w-auto brightness-0 invert" />
           </Link>
           <div className="flex flex-wrap justify-center gap-6 text-sm text-background/60">
-            <a href="tel:5168047040" className="flex items-center gap-2 hover:text-background/90 transition-colors">
+            <a href="tel:5167144147" className="flex items-center gap-2 hover:text-background/90 transition-colors">
               <Phone className="h-4 w-4" />
-              (516) 804-7040
+              516-714-4147
             </a>
             <a href="mailto:info@frymanpc.com" className="flex items-center gap-2 hover:text-background/90 transition-colors">
               <Mail className="h-4 w-4" />
@@ -505,9 +505,9 @@ export default function FractionalGC() {
                 </Button>
               </div>
               <div className="flex flex-wrap justify-center gap-6 text-sm text-muted-foreground">
-                <a href="tel:5168047040" className="flex items-center gap-2 hover:text-foreground transition-colors">
+                <a href="tel:5167144147" className="flex items-center gap-2 hover:text-foreground transition-colors">
                   <Phone className="h-4 w-4" />
-                  (516) 804-7040
+                  516-714-4147
                 </a>
                 <a href="mailto:info@frymanpc.com" className="flex items-center gap-2 hover:text-foreground transition-colors">
                   <Mail className="h-4 w-4" />

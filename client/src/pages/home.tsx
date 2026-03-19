@@ -53,7 +53,7 @@ const homepageFaqs = [
   },
   {
     q: "How do I contact Fryman PC?",
-    a: "Call us at (516) 804-7040, email info@frymanpc.com, or schedule a call directly through our website.",
+    a: "Call us at 516-714-4147, email info@frymanpc.com, or schedule a call directly through our website.",
   },
 ];
 
@@ -112,7 +112,7 @@ export default function Home() {
             "name": "Fryman PC",
             "description": "Boutique New York law firm representing founders, entrepreneurs, and investors in commercial litigation and corporate legal matters including contract disputes, business dissolution, intellectual property litigation, startup formation, and fractional general counsel services.",
             "url": "https://fryman-pc.replit.app",
-            "telephone": "(516) 804-7040",
+            "telephone": "516-714-4147",
             "email": "info@frymanpc.com",
             "address": { "@type": "PostalAddress", "addressLocality": "Long Island", "addressRegion": "NY", "addressCountry": "US" },
             "areaServed": ["New York", "New Jersey", "United States"],
@@ -353,9 +353,9 @@ export default function Home() {
                   </Button>
                 </div>
                 <div className="flex flex-wrap justify-center gap-6 text-sm text-muted-foreground">
-                  <a href="tel:5168047040" className="flex items-center gap-2 hover:text-foreground transition-colors">
+                  <a href="tel:5167144147" className="flex items-center gap-2 hover:text-foreground transition-colors">
                     <Phone className="h-4 w-4" />
-                    (516) 804-7040
+                    516-714-4147
                   </a>
                   <a href="mailto:info@frymanpc.com" className="flex items-center gap-2 hover:text-foreground transition-colors">
                     <Mail className="h-4 w-4" />
@@ -379,9 +379,9 @@ export default function Home() {
               <img src={frymanLogo} alt="Fryman PC" className="h-12 w-auto brightness-0 invert" />
             </Link>
             <div className="flex flex-wrap justify-center gap-6 text-sm text-background/60">
-              <a href="tel:5168047040" className="flex items-center gap-2 hover:text-background/90 transition-colors">
+              <a href="tel:5167144147" className="flex items-center gap-2 hover:text-background/90 transition-colors">
                 <Phone className="h-4 w-4" />
-                (516) 804-7040
+                516-714-4147
               </a>
               <a href="mailto:info@frymanpc.com" className="flex items-center gap-2 hover:text-background/90 transition-colors">
                 <Mail className="h-4 w-4" />
