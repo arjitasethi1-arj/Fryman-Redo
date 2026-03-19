@@ -77,7 +77,7 @@ The schema includes:
   - Corporate: Service + FAQPage (dual schema, expanded serviceType with 8 service types)
   - FAQ: FAQPage (13 questions across 6 categories)
   - Contact: ContactPage with openingHours and contactPoint
-  - Attorney pages: Person schema with alumniOf, knowsAbout, hasCredential per attorney
+  - Attorney pages: Person schema with alumniOf/knowsAbout/hasCredential per attorney + ItemList schema + FAQPage schema (3 questions)
   - Practice area detail pages: individual FAQPage schemas
   - Blog: BlogPosting schema
   - index.html: Global LegalService schema with employee list

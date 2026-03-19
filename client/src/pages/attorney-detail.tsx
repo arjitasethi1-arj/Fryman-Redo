@@ -79,6 +79,124 @@ const attorneySchemaData: Record<string, object> = {
   },
 };
 
+const attorneyItemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Fryman PC Attorneys",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Person",
+        "name": "David J. Fryman",
+        "jobTitle": "Founder & Principal",
+        "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+        "alumniOf": [
+          {"@type": "CollegeOrUniversity", "name": "Fordham University School of Law"},
+          {"@type": "CollegeOrUniversity", "name": "Brandeis University"}
+        ],
+        "knowsAbout": ["Commercial Litigation", "Intellectual Property", "Real Estate Disputes", "Business Dissolution", "Breach of Fiduciary Duty", "Civil RICO", "Franchise Law", "Defamation"],
+        "hasCredential": "Member, New York State, New York City, and Nassau County Bar Associations"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Person",
+        "name": "David Yeger",
+        "jobTitle": "Of Counsel",
+        "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "Fordham University School of Law"},
+        "knowsAbout": ["Commercial Litigation", "Real Estate", "Contract Disputes", "Bankruptcy", "Governmental Agency Proceedings", "Business Torts", "Business Divorce", "Corporate Buyouts"]
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Person",
+        "name": "Sarah Ratner",
+        "jobTitle": "Associate & Chief Operating Officer",
+        "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Pennsylvania Law School"},
+        "knowsAbout": ["Commercial Litigation", "Breach of Contract", "Labor and Employment", "Bankruptcy", "Product Liability"]
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Person",
+        "name": "Matthew Holt",
+        "jobTitle": "Attorney",
+        "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "Arizona State University"},
+        "knowsAbout": ["Business Litigation", "Corporate Governance", "Business Transactions", "Technology Law", "Fractional General Counsel", "Smart Contracts"]
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Person",
+        "name": "Moshe D. Lapin",
+        "jobTitle": "Counsel",
+        "worksFor": {"@type": "LegalService", "name": "Fryman PC"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "The George Washington University Law School"},
+        "knowsAbout": ["Intellectual Property", "Trademark Registration", "Copyright", "Business Transactions", "Entity Formation", "Partnership Agreements", "Business Acquisitions"]
+      }
+    }
+  ]
+};
+
+const attorneyFaqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who are the attorneys at Fryman PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fryman PC's attorneys are David J. Fryman (Founder & Principal), David Yeger (Of Counsel), Sarah Ratner (Associate & COO), Matthew Holt (Attorney), and Moshe D. Lapin (Counsel). The team covers commercial litigation, intellectual property, employment, corporate transactions, technology, and real estate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where are Fryman PC's attorneys licensed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Collectively, Fryman PC's attorneys are licensed in New York, New Jersey, California, Arizona, Maryland, Delaware, and the United States Virgin Islands."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Fryman PC have an intellectual property specialist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Moshe D. Lapin is Counsel at Fryman PC and focuses his practice on intellectual property and business transactions. He has handled over 1,000 trademark and copyright matters and has experience before the USPTO, U.S. Courts of Appeal, and the Trademark Trial and Appeal Board."
+      }
+    }
+  ]
+};
+
+const attorneyDisplayFaqs = [
+  {
+    q: "Who are the attorneys at Fryman PC?",
+    a: "Fryman PC's attorneys are David J. Fryman (Founder & Principal), David Yeger (Of Counsel), Sarah Ratner (Associate & COO), Matthew Holt (Attorney), and Moshe D. Lapin (Counsel). The team covers commercial litigation, intellectual property, employment, corporate transactions, technology, and real estate.",
+  },
+  {
+    q: "Where are Fryman PC's attorneys licensed?",
+    a: "Collectively, Fryman PC's attorneys are licensed in New York, New Jersey, California, Arizona, Maryland, Delaware, and the United States Virgin Islands.",
+  },
+  {
+    q: "Does Fryman PC have an intellectual property specialist?",
+    a: "Yes. Moshe D. Lapin is Counsel at Fryman PC and focuses his practice on intellectual property and business transactions. He has handled over 1,000 trademark and copyright matters and has experience before the USPTO, U.S. Courts of Appeal, and the Trademark Trial and Appeal Board.",
+  },
+];
+
 const attorneysData: Record<string, {
   name: string;
   title: string;
@@ -268,14 +386,18 @@ export default function AttorneyDetail() {
         title={`${attorney.name} - ${attorney.title} | Fryman PC`}
         description={attorney.bio[0]}
         canonical={`https://fryman-pc.replit.app/attorneys/${slug}`}
-        schema={attorneySchemaData[slug] || {
-          "@context": "https://schema.org",
-          "@type": "Person",
-          "name": attorney.name,
-          "jobTitle": attorney.title,
-          "worksFor": { "@type": "LegalService", "name": "Fryman PC" },
-          "email": attorney.email,
-        }}
+        schema={[
+          attorneySchemaData[slug] || {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": attorney.name,
+            "jobTitle": attorney.title,
+            "worksFor": { "@type": "LegalService", "name": "Fryman PC" },
+            "email": attorney.email,
+          },
+          attorneyItemListSchema,
+          attorneyFaqSchema
+        ]}
       />
       <Header />
       
@@ -409,9 +531,27 @@ export default function AttorneyDetail() {
             
             <motion.div
               initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="mt-16 pt-12 border-t border-border/50"
+            >
+              <h3 className="font-serif text-2xl font-bold text-foreground mb-8" data-testid="text-attorney-faq-headline">Attorneys FAQ</h3>
+              <div className="grid grid-cols-1 gap-6 mb-16">
+                {attorneyDisplayFaqs.map((faq, index) => (
+                  <Card key={index} className="p-6 sm:p-8 border-border/50" data-testid={`card-attorney-faq-${index}`}>
+                    <h4 className="font-serif text-lg font-bold text-foreground mb-3">{faq.q}</h4>
+                    <p className="text-muted-foreground leading-relaxed">{faq.a}</p>
+                  </Card>
+                ))}
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              className="mt-16 pt-12 border-t border-border/50"
+              className="pt-12 border-t border-border/50"
             >
               <h3 className="text-lg font-semibold text-foreground mb-6">Meet Our Team</h3>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
