@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "3CcnQTAbL9TlNC6Uga1C_"
+uri = "file://fryman-pc-website-copy.md"
+type = "text"
+title = "Fryman PC - Complete Website Copy (All Pages)"
