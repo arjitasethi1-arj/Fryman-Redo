@@ -50,10 +50,10 @@ export function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md shadow-sm border-b border-border/50">
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Top">
-        <div className="flex h-22 sm:h-28 items-center justify-between">
+        <div className="flex h-28 sm:h-36 items-center justify-between">
           <div className="flex items-center">
             <Link href="/" className="block hover:opacity-80 transition-opacity">
-              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-16 sm:h-20 w-auto" />
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-24 sm:h-32 w-auto" />
             </Link>
           </div>
           

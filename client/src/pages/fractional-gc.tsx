@@ -254,7 +254,7 @@ export default function FractionalGC() {
       />
       <Header />
 
-      <main className="flex-1 pt-28 sm:pt-32">
+      <main className="flex-1 pt-36 sm:pt-40">
         <section className="py-16 sm:py-24 bg-gradient-to-b from-primary/5 to-background">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <motion.div
@@ -263,9 +263,6 @@ export default function FractionalGC() {
               transition={{ duration: 0.6 }}
               className="text-center mb-12 sm:mb-16"
             >
-              <div className="flex items-center justify-center gap-3 mb-4">
-                <Clock className="h-10 w-10 sm:h-12 sm:w-12 text-primary" />
-              </div>
               <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1B3152] mb-6" data-testid="text-fgc-headline">
                 Fractional General Counsel for{" "}
                 <span className="text-[#46b58f]">Startups & Small Businesses</span>
@@ -418,36 +415,6 @@ export default function FractionalGC() {
           </div>
         </section>
 
-        <section className="py-20 sm:py-28 bg-gradient-to-br from-primary via-primary to-primary/90 text-primary-foreground relative overflow-hidden">
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-white/10 via-transparent to-transparent" />
-          <div className="absolute top-0 left-0 w-96 h-96 bg-white/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />
-          <div className="absolute bottom-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl translate-x-1/2 translate-y-1/2" />
-
-          <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-            >
-              <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mb-6" data-testid="text-matthew-headline">
-                Meet your fractional GC.
-              </h2>
-              <p className="text-lg sm:text-xl text-primary-foreground/90 mb-4 max-w-2xl mx-auto leading-relaxed">
-                Matthew Holt, an attorney at Fryman PC licensed in New York, Arizona, California, and Maryland, focuses specifically on providing fractional general counsel services to founders and startups.
-              </p>
-              <p className="text-primary-foreground/75 mb-8 max-w-2xl mx-auto">
-                He has experience in business litigation, corporate governance, business transactions, and technology law.
-              </p>
-              <Button variant="secondary" size="lg" className="shadow-lg" asChild data-testid="button-meet-matthew">
-                <Link href="/attorneys/matthew-holt">
-                  View Matthew's Profile
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
-            </motion.div>
-          </div>
-        </section>
 
         <section className="py-20 sm:py-28 bg-background">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">

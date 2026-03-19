@@ -450,7 +450,7 @@ export default function BlogPost() {
     return (
       <div className="min-h-screen bg-background flex flex-col">
         <Header />
-        <main className="flex-1 pt-28 flex items-center justify-center">
+        <main className="flex-1 pt-36 sm:pt-40 flex items-center justify-center">
           <div className="text-center">
             <h1 className="text-2xl font-bold mb-4">Post Not Found</h1>
             <Link href="/blog">
@@ -485,7 +485,7 @@ export default function BlogPost() {
       />
       <Header />
       
-      <main className="flex-1 pt-28">
+      <main className="flex-1 pt-36 sm:pt-40">
         <article className="py-20 sm:py-28">
           <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
             <motion.div

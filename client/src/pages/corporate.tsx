@@ -217,7 +217,7 @@ export default function Corporate() {
       />
       <Header />
       
-      <main className="pt-28 sm:pt-32">
+      <main className="pt-36 sm:pt-40">
         <section className="py-16 sm:py-24 bg-gradient-to-b from-primary/5 to-background">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <motion.div

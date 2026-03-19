@@ -353,7 +353,7 @@ export default function PracticeAreaDetail() {
     return (
       <div className="min-h-screen bg-background flex flex-col">
         <Header />
-        <main className="flex-1 pt-28 flex items-center justify-center">
+        <main className="flex-1 pt-36 sm:pt-40 flex items-center justify-center">
           <div className="text-center">
             <h1 className="text-2xl font-bold mb-4">Practice Area Not Found</h1>
             <Link href="/practice-areas">
@@ -397,7 +397,7 @@ export default function PracticeAreaDetail() {
       />
       <Header />
       
-      <main className="flex-1 pt-28">
+      <main className="flex-1 pt-36 sm:pt-40">
         <section className="py-20 sm:py-28 bg-gradient-to-b from-muted/30 to-background relative overflow-hidden">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent" />
           
