@@ -1214,7 +1214,7 @@ export default function Litigation() {
         schema={[litigationServiceSchema, litigationFaqSchema]}
       />
       <Header />
-      <main className="pt-20 sm:pt-24">
+      <main className="pt-24 sm:pt-28">
         <Hero />
         <FeaturedTestimonial />
         <Statistics />

@@ -155,7 +155,7 @@ export default function Home() {
       />
       <Header />
       
-      <main className="flex-1 pt-20 sm:pt-24">
+      <main className="flex-1 pt-24 sm:pt-28">
         <div className="w-full">
           <section className="py-12 sm:py-20 lg:py-28">
             <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">

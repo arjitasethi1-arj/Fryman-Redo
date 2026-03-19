@@ -254,7 +254,7 @@ export default function FractionalGC() {
       />
       <Header />
 
-      <main className="flex-1 pt-24 sm:pt-28">
+      <main className="flex-1 pt-28 sm:pt-32">
         <section className="py-16 sm:py-24 bg-gradient-to-b from-primary/5 to-background">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <motion.div
