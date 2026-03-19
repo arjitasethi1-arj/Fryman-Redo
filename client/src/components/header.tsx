@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
-import frymanLogo from "@assets/Gemini_Generated_Image_2t2usq2t2usq2t2u_1773947819888.png";
+import frymanLogo from "@assets/Gemini_Generated_Image_3d8fl23d8fl23d8f_1773955744607.png";
 import {
   Menu,
   X,
@@ -53,7 +53,7 @@ export function Header() {
         <div className="flex h-20 sm:h-24 items-center justify-between">
           <div className="flex items-center">
             <Link href="/" className="block hover:opacity-80 transition-opacity">
-              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-14 sm:h-16 w-auto mix-blend-multiply" />
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-14 sm:h-16 w-auto" />
             </Link>
           </div>
           

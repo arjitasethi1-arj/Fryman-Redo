@@ -3,7 +3,7 @@ import { Card } from "@/components/ui/card";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowRight, ArrowLeft, Calendar, User } from "lucide-react";
-import frymanLogo from "@assets/Gemini_Generated_Image_2t2usq2t2usq2t2u_1773947819888.png";
+import frymanLogo from "@assets/Gemini_Generated_Image_3d8fl23d8fl23d8f_1773955744607.png";
 import { SEO } from "@/components/seo";
 import { Header } from "@/components/header";
 

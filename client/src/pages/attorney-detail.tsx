@@ -10,7 +10,7 @@ import {
   Users,
 } from "lucide-react";
 
-import frymanLogo from "@assets/Gemini_Generated_Image_2t2usq2t2usq2t2u_1773947819888.png";
+import frymanLogo from "@assets/Gemini_Generated_Image_3d8fl23d8fl23d8f_1773955744607.png";
 import davidFrymanImg from "@assets/DavidBlue-web_1769717661579.jpeg";
 import davidYegerImg from "@assets/IMG_0660_1769718809224.jpeg";
 import sarahRatnerImg from "@assets/SarahR-web_1769718800825.jpeg";
