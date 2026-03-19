@@ -465,7 +465,7 @@ export default function FractionalGC() {
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
                 <Button size="lg" className="shadow-lg shadow-primary/25" asChild data-testid="button-cta-schedule">
-                  <a href="https://calendly.com/frymanlaw/intro-call" target="_blank" rel="noopener noreferrer">
+                  <a href="https://calendly.com/frymanlaw/fractional-general-counsel" target="_blank" rel="noopener noreferrer">
                     Schedule a Call
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </a>
