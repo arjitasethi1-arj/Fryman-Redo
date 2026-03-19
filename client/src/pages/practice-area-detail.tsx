@@ -332,10 +332,10 @@ function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md shadow-sm border-b border-border/50">
       <nav className="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8" aria-label="Top">
-        <div className="flex h-16 sm:h-20 items-center justify-between">
+        <div className="flex h-20 sm:h-24 items-center justify-between">
           <div className="flex items-center min-w-0">
             <Link href="/" className="block hover:opacity-80 transition-opacity">
-              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto" />
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-14 sm:h-16 w-auto mix-blend-multiply" />
             </Link>
           </div>
           
@@ -365,7 +365,7 @@ function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <Link href="/" className="block">
-            <img src={frymanLogo} alt="Fryman PC" className="h-10 w-auto" />
+            <img src={frymanLogo} alt="Fryman PC" className="h-12 w-auto brightness-0 invert" />
           </Link>
           <div className="text-sm text-background/50 text-center">
             <p>Attorney Advertising. Prior results do not guarantee a similar outcome.</p>
@@ -386,7 +386,7 @@ export default function PracticeAreaDetail() {
     return (
       <div className="min-h-screen bg-background flex flex-col">
         <Header />
-        <main className="flex-1 pt-20 flex items-center justify-center">
+        <main className="flex-1 pt-24 flex items-center justify-center">
           <div className="text-center">
             <h1 className="text-2xl font-bold mb-4">Practice Area Not Found</h1>
             <Link href="/practice-areas">
@@ -430,7 +430,7 @@ export default function PracticeAreaDetail() {
       />
       <Header />
       
-      <main className="flex-1 pt-20">
+      <main className="flex-1 pt-24">
         <section className="py-20 sm:py-28 bg-gradient-to-b from-muted/30 to-background relative overflow-hidden">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent" />
           

@@ -76,10 +76,10 @@ export default function Home() {
       />
       <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-background/95 backdrop-blur-md shadow-sm border-b border-border/50' : 'bg-background/95 backdrop-blur-md border-b border-border/50'}`}>
         <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Top">
-          <div className="flex h-16 sm:h-20 items-center justify-between">
+          <div className="flex h-20 sm:h-24 items-center justify-between">
             <div className="flex items-center">
               <Link href="/" className="block hover:opacity-80 transition-opacity">
-                <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto" />
+                <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-14 sm:h-16 w-auto mix-blend-multiply" />
               </Link>
             </div>
             
@@ -267,7 +267,7 @@ export default function Home() {
         </nav>
       </header>
 
-      <main className="flex-1 flex items-center justify-center pt-16 sm:pt-20">
+      <main className="flex-1 flex items-center justify-center pt-20 sm:pt-24">
         <div className="w-full">
           <section className="py-12 sm:py-20 lg:py-28">
             <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
@@ -363,7 +363,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <Link href="/" className="block">
-              <img src={frymanLogo} alt="Fryman PC" className="h-10 w-auto" />
+              <img src={frymanLogo} alt="Fryman PC" className="h-12 w-auto brightness-0 invert" />
             </Link>
             <div className="flex flex-wrap justify-center gap-6 text-sm text-background/60">
               <a href="tel:5168047040" className="flex items-center gap-2 hover:text-background/90 transition-colors">

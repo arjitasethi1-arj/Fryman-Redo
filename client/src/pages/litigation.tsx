@@ -166,10 +166,10 @@ function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md shadow-sm border-b border-border/50">
       <nav className="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8" aria-label="Top">
-        <div className="flex h-16 sm:h-20 items-center justify-between">
+        <div className="flex h-20 sm:h-24 items-center justify-between">
           <div className="flex items-center min-w-0">
             <Link href="/" className="block hover:opacity-80 transition-opacity">
-              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-10 sm:h-12 w-auto" />
+              <img src={frymanLogo} alt="Fryman PC - Attorneys at Law" className="h-14 sm:h-16 w-auto mix-blend-multiply" />
             </Link>
           </div>
           
@@ -954,7 +954,7 @@ function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
           <div className="md:col-span-1">
             <Link href="/" className="block">
-              <img src={frymanLogo} alt="Fryman PC" className="h-10 w-auto" />
+              <img src={frymanLogo} alt="Fryman PC" className="h-12 w-auto brightness-0 invert" />
             </Link>
             <p className="mt-4 text-background/70 text-sm leading-relaxed">
               A boutique law firm built for businesses at critical moments.
@@ -1041,7 +1041,7 @@ export default function Litigation() {
         }}
       />
       <Header />
-      <main className="pt-16 sm:pt-20">
+      <main className="pt-20 sm:pt-24">
         <Hero />
         <FeaturedTestimonial />
         <Statistics />
