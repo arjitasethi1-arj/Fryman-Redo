@@ -501,6 +501,7 @@ export default function BlogPost() {
       <SEO
         title={`${post.title} | Fryman PC Blog`}
         description={post.excerpt}
+        canonical={`https://fryman-pc.replit.app/blog/${slug}`}
         schema={{
           "@context": "https://schema.org",
           "@type": "BlogPosting",

@@ -407,6 +407,7 @@ export default function PracticeAreaDetail() {
       <SEO
         title={`${area.title} Attorney | Fryman PC`}
         description={area.overview}
+        canonical={`https://fryman-pc.replit.app/practice-areas/${slug}`}
         schema={[
           {
             "@context": "https://schema.org",

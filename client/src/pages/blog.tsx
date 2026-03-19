@@ -224,6 +224,7 @@ export default function Blog() {
       <SEO
         title="Legal Insights & Blog | Fryman PC"
         description="Legal insights and analysis from Fryman PC on commercial litigation, employment law, business disputes, and corporate legal matters for founders and entrepreneurs."
+        canonical="https://fryman-pc.replit.app/blog"
         schema={{
           "@context": "https://schema.org",
           "@type": "Blog",
